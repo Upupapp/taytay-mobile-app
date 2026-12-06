@@ -386,13 +386,10 @@ void main() {
           if (known.wireValue == entry.key) status = known;
         }
         await tester.pumpWidget(
-          layoutHost(
-            _l10n(StageLine(stage: entry.value.$1, status: status)),
-          ),
+          layoutHost(_l10n(StageLine(stage: entry.value.$1, status: status))),
         );
         expect(find.text(names[entry.key]!), findsOneWidget, reason: entry.key);
-        final bool phrased =
-            entry.key == 'returned' || entry.key == 'rejected';
+        final bool phrased = entry.key == 'returned' || entry.key == 'rejected';
         expect(
           find.text(entry.value.$2),
           phrased || entry.value.$2 == names[entry.key]
