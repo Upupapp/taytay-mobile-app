@@ -4062,7 +4062,7 @@
   "@settingsCloseAction": {
     "description": "Consents page: the account-closing button and its confirm label."
   },
-  "settingsCloseEffects": "Closing your account takes effect at once, and you cannot sign in to it again. Your name, birth date, contact details, address and profile photo are removed from it, your Taytay Digital ID is cancelled, and the ID photos and selfies you sent are deleted. Your phones stop getting notices from this app. If you head a household in the app, that household is removed. Records that Taytay LGU offices keep about you, such as your record at the MSWDO and the requests you filed, stay with those offices. This cannot be undone in the app.",
+  "settingsCloseEffects": "Closing your account takes effect at once, and you cannot sign in to it again. Your name, date of birth, contact details, address and profile photo are removed from it, your Taytay Digital ID is cancelled, and the ID photos and selfies you sent are deleted. Your phones stop getting notices from this app. If you head a household in the app, that household is removed. Records that Taytay LGU offices keep about you, such as your record at the MSWDO and the requests you filed, stay with those offices. This cannot be undone in the app.",
   "@settingsCloseEffects": {
     "description": "Consents page: what closing the account does, shown before the button (D-235)."
   },
@@ -4737,7 +4737,7 @@
   "@verifSupportingDocuments": {
     "description": "Section title."
   },
-  "verifBirthdate": "Birthdate",
+  "verifBirthdate": "Date of birth",
   "@verifBirthdate": {
     "description": "Field label (half-width field)."
   },
@@ -4785,7 +4785,7 @@
   "@verifName": {
     "description": "Review row label: the full name."
   },
-  "verifSexBirthdate": "Sex · Birthdate",
+  "verifSexBirthdate": "Sex · Date of birth",
   "@verifSexBirthdate": {
     "description": "Review row label."
   },
@@ -6062,7 +6062,7 @@
   "@profOfficeRecordName": {
     "description": "Row label in the office's record. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "profOfficeRecordBirthDate": "Birth date",
+  "profOfficeRecordBirthDate": "Date of birth",
   "@profOfficeRecordBirthDate": {
     "description": "Row label in the office's record. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -7218,9 +7218,9 @@
   "@dirFactHours": {
     "description": "Office page: fact label for opening hours."
   },
-  "dirFactPhone": "Phone",
+  "dirFactPhone": "Contact number",
   "@dirFactPhone": {
-    "description": "Office page: fact label for the phone number."
+    "description": "Office page: fact label for the office's contact number."
   },
   "dirFactEmail": "Email",
   "@dirFactEmail": {
@@ -7485,7 +7485,7 @@
   "@tulongContactOther": {
     "description": "Programme page: contact label when the server sent none and the type is unknown."
   },
-  "tulongNoPhone": "This office has not published a phone number.",
+  "tulongNoPhone": "This office has not published a contact number.",
   "@tulongNoPhone": {
     "description": "Programme page: Call pressed with no number."
   },
@@ -7873,7 +7873,7 @@
       }
     }
   },
-  "sharedBiometricInPersonPhone": "Phone: {phone}",
+  "sharedBiometricInPersonPhone": "Contact number: {phone}",
   "@sharedBiometricInPersonPhone": {
     "description": "In-person verification note: the office's phone number.",
     "placeholders": {
