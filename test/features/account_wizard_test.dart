@@ -250,7 +250,7 @@ void main() {
     expect(find.textContaining('Please fix'), findsOneWidget);
     expect(find.text('Required'), findsWidgets);
     expect(
-      find.text('Enter an 11-digit mobile number starting with 09.'),
+      find.text('Enter a mobile number, like 0917 123 4567.'),
       findsOneWidget,
     );
     expect(find.text('Choose your barangay.'), findsOneWidget);

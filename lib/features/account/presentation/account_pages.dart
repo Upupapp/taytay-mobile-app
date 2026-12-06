@@ -946,7 +946,9 @@ class _EditProfileScreenState extends State<EditProfileScreen>
     _suffix = parts.suffix;
     _nameOriginal = parts;
     _nameShown = detail.valueOf(ResidentProfileField.fullName) ?? '';
-    _nameUnsure = detail.namePartsUnsure;
+    // A name with no parts yet is asked for in its parts, as an unsure one.
+    _nameUnsure =
+        detail.namePartsUnsure || (parts.isEmpty && _nameShown.isNotEmpty);
     _nameLock = NameLock.forTier(detail.verificationTier);
     _nameRead = true;
   }

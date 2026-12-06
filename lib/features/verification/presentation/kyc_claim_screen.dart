@@ -91,15 +91,17 @@ class _KycClaimScreenState extends State<KycClaimScreen> {
   }
 
   Future<void> _pickBirthDate() async {
-    final DateTime now = DateTime.now();
+    final DateTime today = ManilaTime.today(
+      now: AppDependencies.of(context).clock(),
+    );
     final DateTime? picked = await showDatePicker(
       context: context,
-      initialDate: _controller.birthDate ?? DateTime(now.year - 30),
-      // A municipal register holds people over a century old. The upper bound is
-      // yesterday, because the server's rule is `before:today` and a form that
-      // offers a date the server refuses is a form that lies.
-      firstDate: DateTime(now.year - 120),
-      lastDate: now.subtract(const Duration(days: 1)),
+      initialDate: _controller.birthDate ?? DateTime(today.year - 30),
+      // The one birth-date rule the server checks everywhere (standards
+      // round): on or after 1 Jan 1900 and not after today in Manila. A form
+      // that offers a date the server refuses is a form that lies.
+      firstDate: DateTime(1900),
+      lastDate: DateTime(today.year, today.month, today.day),
       helpText: AppStrings.of(context).fieldBirthDate,
     );
     if (picked != null) _controller.setBirthDate(picked);

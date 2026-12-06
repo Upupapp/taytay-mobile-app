@@ -3,6 +3,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:go_router/go_router.dart';
 import 'package:taytay_resident/app/app_dependencies.dart';
 import 'package:taytay_resident/core/config/app_config.dart';
+import 'package:taytay_resident/core/forms/person_name.dart';
+
 import 'package:taytay_resident/core/l10n/app_locales.dart';
 import 'package:taytay_resident/core/result/result.dart';
 import 'package:taytay_resident/core/router/app_routes.dart';
@@ -40,7 +42,7 @@ void main() {
 
   group('Edit profile', () {
     for (final String tier in <String>['unverified', 'rejected']) {
-      testWidgets('$tier: the name is a field and a change is sent as name', (
+      testWidgets('$tier: the name is four parts and is sent as parts', (
         tester,
       ) async {
         final _Profile profile = _Profile(<ResidentProfileDetail>[
@@ -48,19 +50,32 @@ void main() {
         ]);
         await _open(tester, profile);
 
-        expect(find.text(NameCheckCopy.fieldLabel), findsOneWidget);
+        // Standards round (TD-01, TD-02): first, middle, last and a suffix
+        // picked from the list; the app never splits a name itself.
+        expect(find.text('First name'), findsOneWidget);
+        expect(find.text('Middle name (optional)'), findsOneWidget);
+        expect(find.text('Last name'), findsOneWidget);
+        expect(find.text('Suffix (optional)'), findsOneWidget);
         expect(find.text(NameCheckCopy.asPrinted), findsOneWidget);
-        expect(find.byType(TextField), findsNWidgets(3));
-        expect(_textField('Juana Dela Cruz'), findsOneWidget);
+        expect(find.byType(TextField), findsNWidgets(5));
+        expect(_textField('Juana'), findsOneWidget);
+        expect(_textField('Dela Cruz'), findsOneWidget);
 
-        await tester.enterText(
-          _textField('Juana Dela Cruz'),
-          '  Juana Santos Dela Cruz ',
-        );
+        await tester.enterText(_textField(''), '  Santos ');
+        await tester.tap(find.text('Suffix (optional)'));
+        await tester.pumpAndSettle();
+        await tester.tap(find.byKey(const ValueKey<String>('suffix-Jr.')));
+        await tester.pumpAndSettle();
+        expect(find.text('Jr.'), findsOneWidget);
         await _save(tester);
 
         expect(profile.changes, <Map<String, Object?>>[
-          <String, Object?>{'name': 'Juana Santos Dela Cruz'},
+          <String, Object?>{
+            'first_name': 'Juana',
+            'middle_name': 'Santos',
+            'last_name': 'Dela Cruz',
+            'suffix': 'Jr.',
+          },
         ]);
         expect(find.text('saved'), findsOneWidget);
       });
@@ -112,7 +127,7 @@ void main() {
         await _save(tester);
 
         expect(profile.changes.single.keys, <String>['mobile']);
-        expect(profile.changes.single.containsKey('name'), isFalse);
+        expect(profile.changes.single.containsKey('first_name'), isFalse);
       });
     }
 
@@ -130,6 +145,32 @@ void main() {
       },
     );
 
+    testWidgets(
+      'a name the server could not split asks for its parts (name_parts_unsure)',
+      (tester) async {
+        final _Profile profile = _Profile(<ResidentProfileDetail>[
+          _detail('unverified', parts: const PersonNameParts(), unsure: true),
+        ]);
+        await _open(tester, profile);
+
+        expect(
+          find.text(
+            'Type your name in its parts, as on your ID: first name, middle '
+            'name, last name and suffix.',
+          ),
+          findsOneWidget,
+        );
+        await tester.enterText(find.byType(TextField).at(0), 'Juana');
+        await tester.enterText(find.byType(TextField).at(2), 'Dela Cruz');
+        await _save(tester);
+
+        expect(profile.changes.single['first_name'], 'Juana');
+        expect(profile.changes.single['middle_name'], isNull);
+        expect(profile.changes.single['last_name'], 'Dela Cruz');
+        expect(profile.changes.single['suffix'], isNull);
+      },
+    );
+
     testWidgets('an emptied or overlong name is refused before sending', (
       tester,
     ) async {
@@ -138,14 +179,15 @@ void main() {
       ]);
       await _open(tester, profile);
 
-      await tester.enterText(_textField('Juana Dela Cruz'), '   ');
+      await tester.enterText(_textField('Dela Cruz'), '   ');
       await _save(tester);
+
       expect(find.text('Nothing was changed'), findsOneWidget);
-      expect(find.text(NameCheckCopy.emptyName), findsOneWidget);
+      expect(find.text('Type your first name and last name.'), findsOneWidget);
       await tester.tap(find.text('OK'));
       await tester.pumpAndSettle();
 
-      await tester.enterText(find.byType(TextField).first, 'J' * 121);
+      await tester.enterText(find.byType(TextField).at(2), 'J' * 121);
       await _save(tester);
       expect(find.text(NameCheckCopy.tooLong), findsOneWidget);
       expect(profile.changes, isEmpty);
@@ -168,11 +210,11 @@ void main() {
         );
         await _open(tester, profile);
 
-        await tester.enterText(_textField('Juana Dela Cruz'), 'Ana Reyes');
+        await tester.enterText(_textField('Juana'), 'Ana');
         await tester.enterText(_textField('09170000000'), '09171111111');
         await _save(tester);
 
-        expect(profile.changes.single['name'], 'Ana Reyes');
+        expect(profile.changes.single['first_name'], 'Ana');
         expect(profile.reads, 2);
         expect(find.text('Your name was not changed'), findsOneWidget);
         expect(
@@ -201,15 +243,16 @@ void main() {
         ], answer: const Err<void>(ConflictFailure()));
         await _open(tester, profile);
 
-        await tester.enterText(_textField('Juana Dela Cruz'), 'Ana Reyes');
+        await tester.enterText(_textField('Juana'), 'Ana');
         await _save(tester);
 
         expect(profile.reads, 2);
         expect(find.text('Nothing was changed'), findsOneWidget);
         expect(find.text('Your name was not changed'), findsNothing);
+
         await tester.tap(find.text('OK'));
         await tester.pumpAndSettle();
-        expect(find.byType(TextField), findsNWidgets(3));
+        expect(find.byType(TextField), findsNWidgets(5));
       },
     );
   });
@@ -265,7 +308,16 @@ void main() {
   });
 }
 
-ResidentProfileDetail _detail(String? tier) => ResidentProfileDetail(
+ResidentProfileDetail _detail(
+  String? tier, {
+  PersonNameParts parts = const PersonNameParts(
+    first: 'Juana',
+    last: 'Dela Cruz',
+  ),
+  bool unsure = false,
+}) => ResidentProfileDetail(
+  nameParts: parts,
+  namePartsUnsure: unsure,
   values: const <ResidentProfileField, String>{
     ResidentProfileField.fullName: 'Juana Dela Cruz',
     ResidentProfileField.mobileNumber: '09170000000',

@@ -885,7 +885,7 @@ void main() {
 
       expect(booted.profile.updates, isEmpty);
       expect(
-        find.text('Enter an 11-digit mobile number starting with 09.'),
+        find.text('Enter a mobile number, like 0917 123 4567.'),
         findsOneWidget,
       );
     });

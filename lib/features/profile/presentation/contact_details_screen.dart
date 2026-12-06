@@ -4,8 +4,8 @@ import 'package:flutter/services.dart';
 import '../../../app/app_dependencies.dart';
 import '../../../core/design/design_tokens.dart';
 import '../../../core/design/taytay_icons.dart';
-import '../../../core/haptics/app_haptics.dart';
 import '../../../core/forms/phone.dart';
+import '../../../core/haptics/app_haptics.dart';
 import '../../../core/l10n/app_locales.dart';
 import '../../../core/motion/motion_tokens.dart';
 import '../../../core/result/result.dart';
@@ -19,7 +19,6 @@ import '../../../shared/widgets/form_support.dart';
 import '../../../shared/widgets/loading_skeleton.dart';
 import '../../../shared/widgets/soft_note.dart';
 import '../../../shared/widgets/taytay_icon.dart';
-import '../../auth/domain/sign_in_challenge.dart';
 import '../domain/profile_fields.dart';
 import '../domain/resident_profile_detail.dart';
 

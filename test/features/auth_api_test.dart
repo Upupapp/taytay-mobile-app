@@ -374,7 +374,7 @@ void main() {
     );
 
     AccountApplication ready({
-      String idType = 'PhilSys National ID',
+      String idType = 'philid',
       String? idempotencyKey,
     }) => AccountApplication(
       email: bare.email,
@@ -383,7 +383,7 @@ void main() {
       givenName: bare.givenName,
       familyName: bare.familyName,
       barangay: bare.barangay,
-      idTypeLabel: idType,
+      idType: idType,
       idFrontBytes: Uint8List.fromList(<int>[1, 2]),
       idFrontName: 'id_front.jpg',
       idFrontMime: 'image/jpeg',
@@ -534,7 +534,7 @@ void main() {
       for (final String wire in verificationIdTypes) {
         transport.responses.add(Ok<ApiHttpResponse>(created()));
         final Result<void> result = await repository.submitProfile(
-          ready(idType: idTypeLabel(wire)),
+          ready(idType: wire),
         );
         expect(result.isOk, isTrue, reason: wire);
         expect(transport.requests.last.body, <String, Object?>{
@@ -598,9 +598,14 @@ void main() {
         final ApiRequest request = transport.requests.single;
         expect(request.method, HttpMethod.patch);
         expect(request.path, 'me');
+        // Standards round: the four name parts (the server writes every
+        // shape of the name), the mobile as typed, the street alone.
         expect(request.body, <String, Object?>{
-          'name': 'Juana Dela Cruz',
-          'mobile': '09171234567',
+          'first_name': 'Juana',
+          'middle_name': null,
+          'last_name': 'Dela Cruz',
+          'suffix': null,
+          'mobile': '0917 123 4567',
           'email': 'juana.delacruz@example.com',
           'barangay_id': '00000000-0000-4000-8000-0000000000a1',
           'street': 'Purok 3',
@@ -609,6 +614,10 @@ void main() {
         // role or an office.
         const Set<String> declared = <String>{
           'name',
+          'first_name',
+          'middle_name',
+          'last_name',
+          'suffix',
           'birthdate',
           'sex',
           'mobile',
