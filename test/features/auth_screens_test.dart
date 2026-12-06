@@ -461,7 +461,8 @@ void main() {
             },
           ),
         ),
-        contains('Humingi ng bagong code'),
+        // English mode shows English (TV-19).
+        contains('Ask for a new code'),
       );
       expect(
         resetSaveFailureWords(const ServerFailure()),

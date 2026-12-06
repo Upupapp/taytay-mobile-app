@@ -142,7 +142,8 @@ void main() {
 
       // Before restore completes, the session is unresolved and the splash holds.
       expect(dependencies.session.state, isA<SessionRestoring>());
-      expect(find.text('Taytay LGU IDS'), findsOneWidget);
+      // The one product name (TV-27).
+      expect(find.text('Taytay Social Welfare'), findsOneWidget);
 
       await _settle(tester);
 

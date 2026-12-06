@@ -235,7 +235,7 @@ void main() {
           'Directory',
           'Balita',
           'Tulong',
-          'My Account',
+          'My account',
         ]),
       );
     });
