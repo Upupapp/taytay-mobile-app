@@ -1035,7 +1035,7 @@ void main() {
         level: AccessLevel.verified,
         location: '/profile/record',
       );
-      expect(find.text('Track your assistance requests'), findsOneWidget);
+      expect(find.text('Track your Tulong requests'), findsOneWidget);
     });
 
     testWidgets('help and privacy are reachable from Profile', (tester) async {

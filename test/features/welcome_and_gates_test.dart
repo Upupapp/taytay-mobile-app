@@ -89,7 +89,7 @@ Future<void> tapVisible(WidgetTester tester, Finder finder) async {
 /// entries now live on the Profile destination. The gate behaviour under test is
 /// unchanged; only the path a resident takes to reach it moved.
 Future<void> openDigitalIdEntry(WidgetTester tester) async {
-  await openProfileShortcut(tester, 'Hold your Taytay digital ID');
+  await openProfileShortcut(tester, 'Hold your Taytay Digital ID');
 }
 
 /// Opens the account entry point, for the same reason.
@@ -400,7 +400,7 @@ void main() {
 
       expect(tester.takeException(), isNull);
       expect(
-        find.bySemanticsLabel('Ang Taytay ID mo, nasa phone mo na.'),
+        find.bySemanticsLabel('Ang Taytay Digital ID mo, nasa phone mo na.'),
         findsOneWidget,
       );
     });
@@ -428,7 +428,7 @@ void main() {
       await openDigitalIdEntry(tester);
 
       expect(find.text('Sign in to continue'), findsOneWidget);
-      expect(find.textContaining('open your digital ID'), findsOneWidget);
+      expect(find.textContaining('open your Taytay Digital ID'), findsOneWidget);
       // The intent is held while they pass the gate.
       expect(
         dependencies.intents.pending?.kind,
@@ -447,7 +447,7 @@ void main() {
       expect(
         find.descendant(
           of: find.byType(Dialog),
-          matching: find.text('Verify your account to open your digital ID'),
+          matching: find.text('Verify your account to open your Taytay Digital ID'),
         ),
         findsOneWidget,
       );
@@ -506,7 +506,7 @@ void main() {
       await openDigitalIdEntry(tester);
 
       expect(find.text('Sign in to continue'), findsNothing);
-      expect(find.text('My Taytay ID'), findsOneWidget);
+      expect(find.text('Taytay Digital ID'), findsOneWidget);
       expect(dependencies.intents.hasPending, isFalse);
     });
 
@@ -530,7 +530,7 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(dependencies.intents.hasPending, isFalse);
-      expect(find.text('My Taytay ID'), findsOneWidget);
+      expect(find.text('Taytay Digital ID'), findsOneWidget);
     });
 
     testWidgets('an intent does not resume on a session that still fails it', (

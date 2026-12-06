@@ -168,7 +168,7 @@ void main() {
         ),
         findsWidgets,
       );
-      expect(find.text('My Taytay ID'), findsOneWidget);
+      expect(find.text('Taytay Digital ID'), findsOneWidget);
       expect(find.text('Resident Sample'), findsOneWidget);
     });
 
@@ -202,7 +202,7 @@ void main() {
       // `.idbtn`: at least 50 tall, the width of the header.
       final Finder id = find.byWidgetPredicate(
         (Widget widget) =>
-            widget is Semantics && widget.properties.label == 'My Taytay ID',
+            widget is Semantics && widget.properties.label == 'Taytay Digital ID',
       );
       expect(
         tester.getSize(id).height,

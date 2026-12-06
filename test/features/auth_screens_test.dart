@@ -570,7 +570,7 @@ void main() {
         ),
       );
       await goTo(tester, 'digital-id');
-      expect(find.text('My Taytay ID'), findsOneWidget);
+      expect(find.text('Taytay Digital ID'), findsOneWidget);
 
       // Simulates a 401 arriving from any in-flight request.
       await dependencies.session.handleUnauthenticated();

@@ -946,8 +946,8 @@ void main() {
         ),
         findsOneWidget,
       );
-      expect(find.text('System reference'), findsOneWidget);
-      expect(find.text('Reference number'), findsNothing);
+      expect(find.text('Reference no.'), findsOneWidget);
+      expect(find.text('System reference'), findsNothing);
       expect(find.text('AR-SAMPLE-ar-1'), findsOneWidget);
       expect(find.text("From the office's records"), findsOneWidget);
     });
@@ -964,7 +964,7 @@ void main() {
       );
       expect(find.byKey(const Key('my-request-control-number')), findsNothing);
       expect(find.textContaining('Control no.'), findsNothing);
-      expect(find.text('Reference number'), findsOneWidget);
+      expect(find.text('Reference no.'), findsOneWidget);
       expect(find.text('Applied in the app'), findsOneWidget);
     });
 
@@ -1046,7 +1046,7 @@ void main() {
       expect(AppRoute.forPath('/my-requests/a-1'), AppRoute.myRequestDetail);
     });
 
-    test('Track your assistance requests opens My requests when signed in', () {
+    test('Track your Tulong requests opens My requests when signed in', () {
       expect(
         ResidentCapability.trackAssistanceRequests.route,
         AppRoute.myRequests,

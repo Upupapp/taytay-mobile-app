@@ -575,11 +575,11 @@
   "@capabilityCompleteVerification": {
     "description": "Heading on the verification gate."
   },
-  "capabilityHoldDigitalId": "Hold your Taytay digital ID",
+  "capabilityHoldDigitalId": "Hold your Taytay Digital ID",
   "@capabilityHoldDigitalId": {
     "description": "Heading on the digital ID gate."
   },
-  "capabilityTrackAssistanceRequests": "Track your assistance requests",
+  "capabilityTrackAssistanceRequests": "Track your Tulong requests",
   "@capabilityTrackAssistanceRequests": {
     "description": "Heading on the assistance requests gate."
   },
@@ -619,7 +619,7 @@
   "@gateSignInApplyForService": {
     "description": "First sentence of the sign-in gate."
   },
-  "gateSignInViewDigitalId": "You need a Taytay LGU account to open your digital ID.",
+  "gateSignInViewDigitalId": "You need a Taytay LGU account to open your Taytay Digital ID.",
   "gateSignInMessageOffice": "You need a Taytay LGU account to message offices.",
   "@gateSignInViewDigitalId": {
     "description": "First sentence of the sign-in gate."
@@ -652,7 +652,7 @@
   "@gateVerifyApplyForService": {
     "description": "First sentence of the verification gate."
   },
-  "gateVerifyViewDigitalId": "Taytay LGU needs to confirm who you are before you can open your digital ID.",
+  "gateVerifyViewDigitalId": "Taytay LGU needs to confirm who you are before you can open your Taytay Digital ID.",
   "gateVerifyMessageOffice": "Taytay LGU needs to confirm who you are before you can message offices.",
   "@gateVerifyViewDigitalId": {
     "description": "First sentence of the verification gate."
@@ -789,7 +789,7 @@
   "@homeVerifiedTitle": {
     "description": "Home next-action card headline for a verified resident."
   },
-  "homeVerifiedBody": "Your Taytay digital ID and service applications are open to you.",
+  "homeVerifiedBody": "Your Taytay Digital ID and service applications are open to you.",
   "@homeVerifiedBody": {
     "description": "Home next-action card body for a verified resident."
   },
@@ -797,11 +797,11 @@
   "@homeOneStepTitle": {
     "description": "Home next-action card headline before verification."
   },
-  "homeOneStepBody": "Verify your identity with Taytay LGU to unlock your digital ID and service applications.",
+  "homeOneStepBody": "Verify your identity with Taytay LGU to unlock your Taytay Digital ID and service applications.",
   "@homeOneStepBody": {
     "description": "Home next-action card body before verification."
   },
-  "homeOpenDigitalId": "Open my digital ID",
+  "homeOpenDigitalId": "Open my Taytay Digital ID",
   "@homeOpenDigitalId": {
     "description": "Home next-action button for a verified resident."
   },
@@ -1026,7 +1026,7 @@
   "@intentResumedApplyForService": {
     "description": "Resident-facing copy."
   },
-  "intentResumedViewDigitalId": "You can now open your digital ID.",
+  "intentResumedViewDigitalId": "You can now open your Taytay Digital ID.",
   "intentResumedMessageOffice": "You can now message offices.",
   "@intentResumedViewDigitalId": {
     "description": "Resident-facing copy."
@@ -1099,15 +1099,15 @@
   "@welcomeServicesCredit": {
     "description": "Photo credit on welcome scene 1."
   },
-  "welcomeIdEyebrow": "Your Taytay ID, on your phone",
+  "welcomeIdEyebrow": "Your Taytay Digital ID, on your phone",
   "@welcomeIdEyebrow": {
     "description": "English eyebrow on welcome scene 2. The English locale matches the design. Filipino translates this line."
   },
-  "welcomeIdTitle": "Ang Taytay ID mo,\nnasa phone mo na.",
+  "welcomeIdTitle": "Ang Taytay Digital ID mo,\nnasa phone mo na.",
   "@welcomeIdTitle": {
     "description": "Filipino title on welcome scene 2. Shown in both locales."
   },
-  "welcomeIdBody": "Apply for and carry your Municipality of Taytay digital ID without queueing at the municipal hall.",
+  "welcomeIdBody": "Apply for and carry your Taytay Digital ID without queueing at the municipal hall.",
   "@welcomeIdBody": {
     "description": "English body on welcome scene 2. The English locale matches the design. Filipino translates this line."
   },
@@ -1195,7 +1195,7 @@
   "@myRequestsTitle": {
     "description": "Title of My requests, the resident's own assistance requests (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "myRequestsSubtitle": "Assistance requests filed with the MSWDO",
+  "myRequestsSubtitle": "Tulong requests filed with the MSWDO",
   "@myRequestsSubtitle": {
     "description": "Subtitle of My requests, and the My account row's line (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -1237,7 +1237,7 @@
       }
     }
   },
-  "myRequestsUnnamedProgramme": "Assistance request",
+  "myRequestsUnnamedProgramme": "Tulong request",
   "@myRequestsUnnamedProgramme": {
     "description": "A My requests row whose programme the API does not name. The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -1285,13 +1285,13 @@
   "@assistanceStageUpdated": {
     "description": "Status of an assistance request this build does not know (D-223): neutral, never a guess. The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "myRequestDetailTitle": "Assistance request",
+  "myRequestDetailTitle": "Tulong request",
   "@myRequestDetailTitle": {
     "description": "Title of one request on My requests (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "myRequestReference": "Reference number",
+  "myRequestReference": "Reference no.",
   "@myRequestReference": {
-    "description": "Label: the request's control number. The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Label: the request's reference no., the system number. The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "myRequestFiledOn": "Filed on",
   "@myRequestFiledOn": {
@@ -1337,7 +1337,7 @@
   "@applyCardTitle": {
     "description": "Title of the card on a Tulong page whose can_apply is true (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "applyCardBody": "Send your application and documents to the MSWDO from your phone. The office reviews it as it does at the counter.",
+  "applyCardBody": "Send your Tulong request and documents to the MSWDO from your phone. The office reviews it as it does at the counter.",
   "@applyCardBody": {
     "description": "Body of the Apply card on a Tulong page (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -1345,7 +1345,7 @@
   "@applyCardButton": {
     "description": "The Apply button on a Tulong page (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "applyTitle": "Apply for assistance",
+  "applyTitle": "Apply for Tulong",
   "@applyTitle": {
     "description": "Title of every step of the Apply wizard (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -1363,11 +1363,11 @@
       }
     }
   },
-  "applyLoading": "Opening the application",
+  "applyLoading": "Opening the form",
   "@applyLoading": {
     "description": "Skeleton label while the Tulong page is read for the wizard (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "applyNotOfferedTitle": "This programme does not take applications in the app",
+  "applyNotOfferedTitle": "This programme does not take Tulong requests in the app",
   "@applyNotOfferedTitle": {
     "description": "The wizard opened for a page whose can_apply is false, or that stopped taking applications (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -1391,7 +1391,7 @@
   "@applyAboutHeading": {
     "description": "Step 1 heading (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "applyAboutBody": "You are applying to the MSWDO for help under this programme. The office reads your application and documents, as it does at the counter, and decides. Sending it does not mean it is approved.",
+  "applyAboutBody": "You are applying to the MSWDO for help under this programme. The office reads your Tulong request and documents, as it does at the counter, and decides. Sending it does not mean it is approved.",
   "@applyAboutBody": {
     "description": "Step 1: what applying in the app is (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -1447,7 +1447,7 @@
   "@applyMessageOffice": {
     "description": "After not linked: opens a message to the programme's office (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "applyUnlinkedBody": "Your account is verified, but the MSWDO has not yet linked it to your record at the office, so an application from the app cannot be sent yet. It does this when it reviews your ID, or at the counter: bring a valid ID to the MSWDO and ask them to link your app account. Once it has, come back to this page to apply.",
+  "applyUnlinkedBody": "Your account is verified, but the MSWDO has not yet linked it to your record at the office, so a Tulong request from the app cannot be sent yet. It does this when it reviews your ID, or at the counter: bring a valid ID to the MSWDO and ask them to link your app account. Once it has, come back to this page to apply.",
   "@applyUnlinkedBody": {
     "description": "The Apply wizard's first step when GET /me said linked_to_office_record is false, under applyNotLinkedTitle and before any form (D-226). Nothing was typed, so it says nothing about answers kept. The Filipino text was written by Claude in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -1459,7 +1459,7 @@
   "@accountNotLinkedNote": {
     "description": "On a Tulong page's Apply card, and under an empty My requests, when GET /me said linked_to_office_record is false (D-226). Never shown when the flag is unknown. The Filipino text was written by Claude in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "applyDetailsHeading": "Your application",
+  "applyDetailsHeading": "Your Tulong request",
   "@applyDetailsHeading": {
     "description": "Step 2 heading (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -1613,7 +1613,7 @@
   "@applyNoPicker": {
     "description": "The source sheet when the phone offers no picker (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "applyReviewHeading": "Check your application",
+  "applyReviewHeading": "Check your Tulong request",
   "@applyReviewHeading": {
     "description": "Step 4 heading (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -1673,7 +1673,7 @@
   "@applyReviewNote": {
     "description": "Review: what happens after sending (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "applySend": "Send application",
+  "applySend": "Send Tulong request",
   "@applySend": {
     "description": "Review: the send button (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -1685,7 +1685,7 @@
   "@applyUnconfirmedTitle": {
     "description": "A send whose answer never came (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "applyUnconfirmedBody": "We could not confirm that your application was received. Sending it again is safe: it will not be filed twice. You can also check My requests.",
+  "applyUnconfirmedBody": "We could not confirm that your Tulong request was received. Sending it again is safe: it will not be filed twice. You can also check My requests.",
   "@applyUnconfirmedBody": {
     "description": "Under applyUnconfirmedTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -1721,7 +1721,7 @@
   "@applyRateBody": {
     "description": "Under applyRateTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "applyClosedBody": "Nothing was sent. The office stopped taking applications for this programme in the app. Visit or contact the MSWDO to apply.",
+  "applyClosedBody": "Nothing was sent. The office stopped taking Tulong requests for this programme in the app. Visit or contact the MSWDO to apply.",
   "@applyClosedBody": {
     "description": "A 422 keyed by service_slug, under applyNotOfferedTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -1759,17 +1759,17 @@
       }
     }
   },
-  "applyDoneTitle": "The MSWDO has your application",
+  "applyDoneTitle": "The MSWDO has your Tulong request",
   "@applyDoneTitle": {
-    "description": "Done: the control number follows (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Done: the reference no. follows (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "applyDoneMessage": "Keep this control number. The office uses it when you ask about your application.",
+  "applyDoneMessage": "Keep this reference no. The office uses it when you ask about your Tulong request.",
   "@applyDoneMessage": {
     "description": "Done (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "applyDoneControlNumber": "Control number",
+  "applyDoneControlNumber": "Reference no.",
   "@applyDoneControlNumber": {
-    "description": "Done: the label of the control number (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Done: the label of the reference no., the system number (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "applyDoneNote": "The office reviews it at intake. Where your requests stand is shown in My requests. Some requests are discussed only in person at the MSWDO.",
   "@applyDoneNote": {
@@ -1867,7 +1867,7 @@
       }
     }
   },
-  "myRequestSystemReference": "System reference",
+  "myRequestSystemReference": "Reference no.",
   "@myRequestSystemReference": {
     "description": "One imported request: label of this system's own reference number, shown below the control number on her papers (D-227). The Filipino text was written by Claude for D-227 in D-217's terms (\"tanggapan\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -1891,11 +1891,11 @@
   "@myRequestDocumentsSentOn": {
     "description": "One returned request: label of the date she last sent documents from the app since the office returned it (documents_sent_at, ADR 0009). The Filipino text was written by Claude for D-230 in D-217's terms (\"tanggapan\", \"MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "verifiedLinkNote": "One more step happens at the office: the MSWDO links your account to your record there, usually when it reviews your ID, or at the counter. Once it has, My requests shows your assistance requests and you can apply for Tulong in the app.",
+  "verifiedLinkNote": "One more step happens at the office: the MSWDO links your account to your record there, usually when it reviews your ID, or at the counter. Once it has, My requests shows your Tulong requests and you can apply for Tulong in the app.",
   "@verifiedLinkNote": {
     "description": "The Verified status page: the account link that makes My requests and Apply work (ADR 0004 decision 1, D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "verifiedLinkedNote": "Your account is linked to your MSWDO record. My requests shows your assistance requests, and you can apply for Tulong in the app.",
+  "verifiedLinkedNote": "Your account is linked to your MSWDO record. My requests shows your Tulong requests, and you can apply for Tulong in the app.",
   "@verifiedLinkedNote": {
     "description": "The Verified status page in place of verifiedLinkNote when GET /me said linked_to_office_record is true (D-226). The Filipino text was written by Claude in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -1907,7 +1907,7 @@
   "@verifiedApplyStepDetail": {
     "description": "Under verifiedApplyStep (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "verifiedRequestsStep": "Follow your assistance requests",
+  "verifiedRequestsStep": "Follow your Tulong requests",
   "@verifiedRequestsStep": {
     "description": "Verified page: a 'You can now' line (D-226). The Filipino text was written by Claude for D-226 in D-217's terms (\"hiling\", \"tanggapan ng MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -3086,7 +3086,7 @@
   "@acctLoadingAccount": {
     "description": "Screen-reader label of the skeleton while My account loads."
   },
-  "acctMyTaytayId": "My Taytay ID",
+  "acctMyTaytayId": "Taytay Digital ID",
   "@acctMyTaytayId": {
     "description": "Gold button on My account that opens the digital ID."
   },
@@ -4062,7 +4062,7 @@
   "@settingsCloseAction": {
     "description": "Consents page: the account-closing button and its confirm label."
   },
-  "settingsCloseEffects": "Closing your account takes effect at once, and you cannot sign in to it again. Your name, birth date, contact details, address and profile photo are removed from it, your digital ID is cancelled, and the ID photos and selfies you sent are deleted. Your phones stop getting notices from this app. If you head a household in the app, that household is removed. Records that Taytay LGU offices keep about you, such as your record at the MSWDO and the requests you filed, stay with those offices. This cannot be undone in the app.",
+  "settingsCloseEffects": "Closing your account takes effect at once, and you cannot sign in to it again. Your name, birth date, contact details, address and profile photo are removed from it, your Taytay Digital ID is cancelled, and the ID photos and selfies you sent are deleted. Your phones stop getting notices from this app. If you head a household in the app, that household is removed. Records that Taytay LGU offices keep about you, such as your record at the MSWDO and the requests you filed, stay with those offices. This cannot be undone in the app.",
   "@settingsCloseEffects": {
     "description": "Consents page: what closing the account does, shown before the button (D-235)."
   },
@@ -4074,7 +4074,7 @@
   "@settingsCloseConfirm": {
     "description": "Consents page: account-closing confirmation consequence."
   },
-  "settingsClosed": "Your account is closed. You cannot sign in to it again, and your digital ID is cancelled. Records that Taytay LGU offices keep about you stay with them.",
+  "settingsClosed": "Your account is closed. You cannot sign in to it again, and your Taytay Digital ID is cancelled. Records that Taytay LGU offices keep about you stay with them.",
   "@settingsClosed": {
     "description": "Consents page: after the account was closed."
   },
@@ -4507,7 +4507,7 @@
   "@verifCanMessageDetail": {
     "description": "Item detail."
   },
-  "verifCanUseId": "Use your Taytay digital ID",
+  "verifCanUseId": "Use your Taytay Digital ID",
   "@verifCanUseId": {
     "description": "Item under \"You can now\"."
   },
@@ -4577,7 +4577,7 @@
   "@verifGateNotVerifiedYet": {
     "description": "Second sentence of the verified-only gate."
   },
-  "verifGateTitleDigitalId": "Verify your account to open your digital ID",
+  "verifGateTitleDigitalId": "Verify your account to open your Taytay Digital ID",
   "@verifGateTitleDigitalId": {
     "description": "Gate dialog title."
   },
@@ -4593,7 +4593,7 @@
   "@verifGateLeadMessage": {
     "description": "First sentence of the gate."
   },
-  "verifGateLeadDigitalId": "Your Taytay digital ID is for verified Taytay residents.",
+  "verifGateLeadDigitalId": "Your Taytay Digital ID is for verified Taytay residents.",
   "@verifGateLeadDigitalId": {
     "description": "First sentence of the gate."
   },
@@ -4657,7 +4657,7 @@
   "@verifKycWhyWho": {
     "description": "Why-we-ask: who sees it."
   },
-  "verifKycWhyDecline": "You can keep using this app to browse municipal services and announcements. You will not be able to hold a digital ID until Taytay LGU confirms who you are. Programme pages are information only.",
+  "verifKycWhyDecline": "You can keep using this app to browse municipal services and announcements. You will not be able to hold a Taytay Digital ID until Taytay LGU confirms who you are. Programme pages are information only.",
   "@verifKycWhyDecline": {
     "description": "Why-we-ask: if you decline."
   },
@@ -5044,7 +5044,7 @@
   "@issuanceHowToClaim": {
     "description": "Card title: collecting the document."
   },
-  "issuanceBringId": "Bring a valid ID and your reference number.",
+  "issuanceBringId": "Bring a valid ID and your reference no.",
   "@issuanceBringId": {
     "description": "Fact line when ready to claim."
   },
@@ -5489,11 +5489,11 @@
       }
     }
   },
-  "digitalIdTitle": "My Taytay ID",
+  "digitalIdTitle": "Taytay Digital ID",
   "@digitalIdTitle": {
     "description": "Header of the digital ID page."
   },
-  "digitalIdLoading": "Loading your digital ID",
+  "digitalIdLoading": "Loading your Taytay Digital ID",
   "@digitalIdLoading": {
     "description": "Screen-reader label of the loading skeleton."
   },
@@ -5634,7 +5634,7 @@
   "@digitalIdAboutTitle": {
     "description": "About card heading."
   },
-  "digitalIdAboutWhat": "It is Taytay's own resident card, not a national government ID. The card shows the date it expires.",
+  "digitalIdAboutWhat": "The Taytay Digital ID is Taytay's own card, not a national government ID. The card shows the date it expires.",
   "@digitalIdAboutWhat": {
     "description": "About card fact."
   },
@@ -5766,7 +5766,7 @@
   "@profGuestTitle": {
     "description": "Identity card heading on My account for a guest. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "profGuestBody": "Sign in with your mobile number to hold your digital ID. Browsing stays open either way. Programme pages are information only.",
+  "profGuestBody": "Sign in with your mobile number to hold your Taytay Digital ID. Browsing stays open either way. Programme pages are information only.",
   "@profGuestBody": {
     "description": "Identity card body on My account for a guest. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -5774,7 +5774,7 @@
   "@profYourAccount": {
     "description": "My account: section heading above the shortcuts, and the identity card heading for an unverified resident whose name is not known. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "profUnverifiedBody": "Taytay LGU has not confirmed your identity yet. Verifying unlocks your digital ID and applying for Tulong in the app.",
+  "profUnverifiedBody": "Taytay LGU has not confirmed your identity yet. Verifying unlocks your Taytay Digital ID and applying for Tulong in the app.",
   "@profUnverifiedBody": {
     "description": "Identity card body on My account for a signed-in resident who is not verified. 'Tulong' is the name of the app's assistance section. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -6604,7 +6604,7 @@
   "@eventsLguDecides": {
     "description": "Event page: under the register button."
   },
-  "eventsReference": "Reference",
+  "eventsReference": "Reference no.",
   "@eventsReference": {
     "description": "Event page: label of the registration's reference."
   },
@@ -6707,7 +6707,7 @@
   "@eventsBlockedAlreadyTitle": {
     "description": "Registration blocked: a place is held."
   },
-  "eventsBlockedAlreadyBody": "Taytay LGU has your place for this event. Your reference is on the event page.",
+  "eventsBlockedAlreadyBody": "Taytay LGU has your place for this event. Your reference no. is on the event page.",
   "@eventsBlockedAlreadyBody": {
     "description": "Registration blocked: a place is held."
   },
@@ -6838,7 +6838,7 @@
   "@eventsCannotRegisterHere": {
     "description": "Registration unavailable heading."
   },
-  "eventsOutcomeRegisteredBody": "Taytay LGU has your place. Quote your reference at the door.",
+  "eventsOutcomeRegisteredBody": "Taytay LGU has your place. Quote your reference no. at the door.",
   "@eventsOutcomeRegisteredBody": {
     "description": "Registration outcome: a place is held. English is registrationHeldCopy."
   },
@@ -7355,11 +7355,11 @@
   "@tulongSubtitleMswdo": {
     "description": "Tulong offline: header subtitle."
   },
-  "tulongNoteInformationOnly": "Information on municipal programmes. These are information pages, not applications.",
+  "tulongNoteInformationOnly": "Information on municipal programmes. These are information pages; they do not take Tulong requests.",
   "@tulongNoteInformationOnly": {
     "description": "Tulong: note under a list where no page takes applications in the app."
   },
-  "tulongNoteSomeApply": "Information on municipal programmes. Some pages also take applications in the app: open a page to see whether it does.",
+  "tulongNoteSomeApply": "Information on municipal programmes. Some pages also take Tulong requests in the app: open a page to see whether it does.",
   "@tulongNoteSomeApply": {
     "description": "Tulong: note under a list where at least one page takes applications."
   },
@@ -7811,7 +7811,7 @@
   "@sharedBiometricWhatHeading": {
     "description": "Selfie consent dialog: heading over what is collected and why."
   },
-  "sharedBiometricWhat": "A selfie: a photo of your face. Taytay LGU staff compare it with the photo on your ID to confirm that this account is yours, and it is the photo on your Taytay digital ID once you are verified. A photo of a face used to confirm who someone is counts as biometric data, so the app asks for your consent before the camera opens.",
+  "sharedBiometricWhat": "A selfie: a photo of your face. Taytay LGU staff compare it with the photo on your ID to confirm that this account is yours, and it is the photo on your Taytay Digital ID once you are verified. A photo of a face used to confirm who someone is counts as biometric data, so the app asks for your consent before the camera opens.",
   "@sharedBiometricWhat": {
     "description": "Selfie consent dialog: what is collected and why (RA 10173 informed consent). Legal wording: meaning must stay exact."
   },
@@ -7906,7 +7906,7 @@
   "@sharedBiometricNotConfirmed": {
     "description": "Selfie consent dialog: the outcome of recording is unknown; retry is idempotent."
   },
-  "sharedBiometricWithdrawEffects": "Withdrawing erases every selfie you sent, in the same moment. A verification request still waiting for review then needs a new selfie before staff can approve it, and a Taytay digital ID loses its photo. What was already done stays as it is: a withdrawal is not backdated.",
+  "sharedBiometricWithdrawEffects": "Withdrawing erases every selfie you sent, in the same moment. A verification request still waiting for review then needs a new selfie before staff can approve it, and a Taytay Digital ID loses its photo. What was already done stays as it is: a withdrawal is not backdated.",
   "@sharedBiometricWithdrawEffects": {
     "description": "Privacy controls: what withdrawing the selfie consent does, shown before the button (NPC Circular 2023-04). Legal wording: meaning must stay exact."
   },

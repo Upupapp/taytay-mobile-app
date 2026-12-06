@@ -147,7 +147,7 @@ void main() {
 
       // Heading, message and buttons all came from the .arb, so a resident sees
       // one language rather than a Filipino headline over English controls.
-      expect(find.text('Magkaroon ng iyong Taytay digital ID'), findsOneWidget);
+      expect(find.text('Magkaroon ng iyong Taytay Digital ID'), findsOneWidget);
       expect(
         find.text(
           'Kailangang kumpirmahin ng Taytay LGU ang iyong pagkakakilanlan '
@@ -160,7 +160,7 @@ void main() {
 
       // And none of the English fallbacks leaked through.
       for (final String english in <String>[
-        'Hold your Taytay digital ID',
+        'Hold your Taytay Digital ID',
         'Verify my identity',
         'Back to Home',
         CapabilityService.explain(const CapabilityNeedsVerification()),

@@ -62,7 +62,7 @@ Future<AppDependencies> _pumpApp(
 /// entries now live on the Profile destination. The gate behaviour under test is
 /// unchanged; only the path a resident takes to reach it moved.
 Future<void> openDigitalIdEntry(WidgetTester tester) async {
-  await openProfileShortcut(tester, 'Hold your Taytay digital ID');
+  await openProfileShortcut(tester, 'Hold your Taytay Digital ID');
 }
 
 /// Opens the account entry point, for the same reason.
@@ -221,7 +221,7 @@ void main() {
       expect(
         find.descendant(
           of: find.byType(Dialog),
-          matching: find.text('Verify your account to open your digital ID'),
+          matching: find.text('Verify your account to open your Taytay Digital ID'),
         ),
         findsOneWidget,
       );
@@ -253,7 +253,7 @@ void main() {
 
       await openDigitalIdEntry(tester);
 
-      expect(find.text('My Taytay ID'), findsOneWidget);
+      expect(find.text('Taytay Digital ID'), findsOneWidget);
     });
 
     testWidgets('signing out moves the resident off a protected screen', (
@@ -313,13 +313,13 @@ void main() {
       await _settle(tester);
 
       await openDigitalIdEntry(tester);
-      expect(find.text('My Taytay ID'), findsOneWidget);
+      expect(find.text('Taytay Digital ID'), findsOneWidget);
 
       // Simulates a 401 arriving from any in-flight request.
       await dependencies.session.handleUnauthenticated();
       await tester.pumpAndSettle();
 
-      expect(find.text('My Taytay ID'), findsNothing);
+      expect(find.text('Taytay Digital ID'), findsNothing);
       // The resident is told why, rather than silently finding a sign-in form.
       expect(
         find.textContaining('Your session ended for your security'),
