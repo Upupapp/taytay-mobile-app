@@ -34,7 +34,8 @@ SocialService? decodeSocialService(
     ),
     contacts: _contacts(json['contacts']),
     locations: _locations(json['locations']),
-    category: _text(json['category']),
+    // The category's label (TD-15); the key on an older API.
+    category: _text(json['category_label']) ?? _text(json['category']),
     officeId: _text(json['office_id']),
     officeSlug: officeSlug,
     featured: json['featured'] == true,

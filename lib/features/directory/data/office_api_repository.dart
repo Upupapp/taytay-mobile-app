@@ -95,7 +95,11 @@ class OfficeApiRepository {
     final String hours = _text(json['hours']);
     final String address = _text(json['address']);
     final String head = _text(json['head']);
-    final String category = _text(json['category']);
+    // The one category list (owner decision TD-15): `category` is the key,
+    // `category_label` the words to show. An older answer has the words in
+    // `category`.
+    final String label = _text(json['category_label']);
+    final String category = label.isNotEmpty ? label : _text(json['category']);
     final String? shortName = _optional(json['short_name']);
     return Office(
       id: slug,

@@ -164,7 +164,10 @@ abstract final class HomeCatalogue {
                 id: _s(row['id']),
                 name: _s(row['name']),
                 number: _s(row['number']),
-                category: _s(row['category']),
+                // The category's label (TD-15); the key on an older API.
+                category: _s(row['category_label']).isNotEmpty
+                    ? _s(row['category_label'])
+                    : _s(row['category']),
                 kind: HotlineKind.parse(row['kind']),
               ),
         ]
