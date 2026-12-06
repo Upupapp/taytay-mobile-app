@@ -45,6 +45,7 @@ class ApplyController extends ChangeNotifier {
     required bool verified,
     bool? linkedToOfficeRecord,
     SendKey? sendKey,
+    this.amountMaxCentavos = applicationAmountMaxCentavos,
   }) : _repository = repository,
        _picker = picker,
        _key = sendKey ?? SendKey(),
@@ -81,7 +82,11 @@ class ApplyController extends ChangeNotifier {
 
   String _amountText = '';
   String get amountText => _amountText;
-  ApplicationAmount get amount => ApplicationAmount.parse(_amountText);
+  ApplicationAmount get amount =>
+      ApplicationAmount.parse(_amountText, maxCentavos: amountMaxCentavos);
+
+  /// The server's maximum for a Tulong request (its vocabulary).
+  final int amountMaxCentavos;
 
   final Map<String, CapturedDocument> _files = <String, CapturedDocument>{};
   Map<String, CapturedDocument> get files =>

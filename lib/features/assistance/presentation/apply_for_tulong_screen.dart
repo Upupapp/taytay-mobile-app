@@ -82,9 +82,13 @@ class _ApplyForTulongScreenState extends State<ApplyForTulongScreen> {
     final Future<Result<ResidentProfileDetail>>? me = verified
         ? dependencies.residentProfileRepository.loadOwnDetail()
         : null;
+    // The server's maximum for a Tulong request, read beside the page; a
+    // failed read answers the bundled one, so it never holds the form up.
+    final vocabulary = dependencies.vocabulary.load();
     final Result<SocialService> result = await dependencies
         .socialServiceRepository
         .loadService(widget.serviceSlug);
+    final int amountMax = (await vocabulary).assistanceMaxCentavos;
     final bool? linked = me == null
         ? null
         : switch (await me) {
@@ -102,6 +106,7 @@ class _ApplyForTulongScreenState extends State<ApplyForTulongScreen> {
             service: value,
             verified: verified,
             linkedToOfficeRecord: linked,
+            amountMaxCentavos: amountMax,
           )..addListener(_changed);
         case Ok():
           _notOffered = true;

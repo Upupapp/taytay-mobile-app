@@ -638,7 +638,9 @@ void main() {
       expect(centavos('1,500.50'), 150050);
       expect(centavos('₱ 2,000'), 200000);
       expect(centavos('PHP 0.10'), 10);
-      expect(centavos('99999999.99'), 9999999999);
+      // The server's one maximum for assistance: ₱20,000,000.00 (TD-21).
+      expect(centavos('20,000,000'), 2000000000);
+      expect(problem('20000000.01'), ApplicationAmountProblem.tooLarge);
       expect(problem('1,50'), ApplicationAmountProblem.unreadable);
       expect(problem('-5'), ApplicationAmountProblem.unreadable);
       expect(problem('1.234'), ApplicationAmountProblem.unreadable);

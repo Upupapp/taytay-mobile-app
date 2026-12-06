@@ -17,9 +17,11 @@ import '../../tulong/domain/social_service.dart';
 const int applicationPurposeMin = 12;
 const int applicationPurposeMax = 2000;
 
-/// `requested_amount_centavos` is at most ten digits on the wire
-/// (`^[0-9]{1,10}$`): ₱99,999,999.99.
-const int applicationAmountMaxCentavos = 9999999999;
+/// The most a Tulong request may ask for: the server's one maximum for
+/// assistance (`amount_max_centavos.assistance` in `GET /vocabularies`,
+/// standards round TD-21), ₱20,000,000.00. The screen passes the one it read;
+/// this is the one the server publishes today.
+const int applicationAmountMaxCentavos = 2000000000;
 
 /// Why a purpose cannot be sent.
 enum ApplicationPurposeProblem { empty, tooShort, tooLong }
@@ -44,7 +46,10 @@ enum ApplicationAmountProblem { unreadable, zero, tooLarge }
 sealed class ApplicationAmount {
   const ApplicationAmount();
 
-  static ApplicationAmount parse(String typed) {
+  static ApplicationAmount parse(
+    String typed, {
+    int maxCentavos = applicationAmountMaxCentavos,
+  }) {
     String text = typed.trim();
     if (text.isEmpty) return const AmountNotGiven();
     text = text
@@ -70,7 +75,7 @@ sealed class ApplicationAmount {
     if (centavos == 0) {
       return const AmountRefused(ApplicationAmountProblem.zero);
     }
-    if (centavos > applicationAmountMaxCentavos) {
+    if (centavos > maxCentavos) {
       return const AmountRefused(ApplicationAmountProblem.tooLarge);
     }
     return AmountGiven(centavos);
