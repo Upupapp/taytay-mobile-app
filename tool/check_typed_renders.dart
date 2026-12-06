@@ -68,6 +68,7 @@ const Set<String> localisedEnums = <String>{
   'ServiceCategory',
   'HouseholdCorrectionKind',
   'HouseholdRole',
+  'HouseholdRelationship',
   'ReportReason',
   'NotificationCategory',
   'InboxGroup',

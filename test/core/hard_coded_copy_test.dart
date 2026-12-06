@@ -62,7 +62,10 @@ void main() {
   const Map<String, int> ceilings = <String, int>{
     'lib/app/firebase_startup.dart': 3,
     'lib/features/account/presentation/account_canvas.dart': 44,
-    'lib/features/account/presentation/account_copy.dart': 30,
+    // +1 each (6 Dec 2026 standards round): the same English fallbacks,
+    // re-wrapped around the longer "Taytay Social Welfare" and "Tulong
+    // requests"; no new sentence.
+    'lib/features/account/presentation/account_copy.dart': 31,
     'lib/features/account/presentation/account_home_screen.dart': 1,
     'lib/features/account/presentation/change_password_form.dart': 5,
     'lib/features/auth/presentation/account_wizard_screen.dart': 23,
@@ -85,7 +88,7 @@ void main() {
     'lib/features/settings/presentation/settings_screen.dart': 3,
     'lib/features/shell/presentation/shell_destinations.dart': 3,
     'lib/features/splash/presentation/splash_screen.dart': 1,
-    'lib/features/tulong/presentation/tulong_canvas.dart': 9,
+    'lib/features/tulong/presentation/tulong_canvas.dart': 10,
     'lib/features/verification/presentation/kyc_claim_screen.dart': 1,
     'lib/features/verification/presentation/manila_stamp.dart': 12,
     'lib/features/verification/presentation/profile_wizard_page.dart': 3,
@@ -94,7 +97,7 @@ void main() {
     'lib/shared/illustrations/illustration.dart': 3,
     'lib/shared/widgets/app_dialog.dart': 1,
     'lib/shared/widgets/barangay_picker.dart': 1,
-    'lib/shared/widgets/biometric_consent_dialog.dart': 41,
+    'lib/shared/widgets/biometric_consent_dialog.dart': 42,
     'lib/shared/widgets/blue_header.dart': 1,
     'lib/shared/widgets/form_page.dart': 1,
     'lib/shared/widgets/legal_text_sheet.dart': 7,

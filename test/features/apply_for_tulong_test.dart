@@ -1393,7 +1393,8 @@ void main() {
             final _Assistance assistance = _Assistance()
               ..failures.add(const NetworkFailure());
             final ApplyController c = _controller(assistance);
-            await _toReview(c, amount: '99,999,999.99');
+            // The longest amount the server's maximum allows (TD-21).
+            await _toReview(c, amount: '20,000,000.00');
             await c.submit();
             return c;
           },

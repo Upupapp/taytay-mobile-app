@@ -1,7 +1,7 @@
-import '../api/api_client.dart';
-import '../api/api_transport.dart';
-import '../result/result.dart';
-import 'vocabulary.dart';
+import '../../api/api_client.dart';
+import '../../api/api_transport.dart';
+import '../../result/result.dart';
+import '../vocabulary.dart';
 
 /// `GET /vocabularies` (public, standards round 6 Dec 2026), read once per
 /// launch and kept in memory. A list or limit the answer lacks keeps its

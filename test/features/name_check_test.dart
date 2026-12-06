@@ -62,7 +62,8 @@ void main() {
         expect(_textField('Dela Cruz'), findsOneWidget);
 
         await tester.enterText(_textField(''), '  Santos ');
-        await tester.tap(find.text('Suffix (optional)'));
+        // The suffix row is a picker: its value opens the list.
+        await tester.tap(find.text('None'));
         await tester.pumpAndSettle();
         await tester.tap(find.byKey(const ValueKey<String>('suffix-Jr.')));
         await tester.pumpAndSettle();

@@ -358,13 +358,48 @@ void main() {
       }
     });
 
+    // TV-08/TV-10: the pill names the status as the console does, in English
+    // in both languages; the resident phrase sits under it only where it
+    // says more than the name.
+    const Map<String, String> names = <String, String>{
+      'submitted': 'Submitted',
+      'intake-review': 'Intake review',
+      'assessment': 'Assessment',
+      'endorsed': 'Endorsed',
+      'approved': 'Approved',
+      'scheduled': 'Scheduled',
+      'released': 'Released',
+      'completed': 'Completed',
+      'returned': 'Returned',
+      'rejected': 'Rejected',
+      'cancelled': 'Cancelled',
+      'expired': 'Expired',
+      'something-new': 'Updated',
+    };
+
     testWidgets('and the words a resident reads', (tester) async {
       for (final MapEntry<String, (AssistanceStage, String)> entry
           in words.entries) {
+        AssistanceRequestStatus? status;
+        for (final AssistanceRequestStatus known
+            in AssistanceRequestStatus.values) {
+          if (known.wireValue == entry.key) status = known;
+        }
         await tester.pumpWidget(
-          layoutHost(_l10n(StageLine(stage: entry.value.$1))),
+          layoutHost(
+            _l10n(StageLine(stage: entry.value.$1, status: status)),
+          ),
         );
-        expect(find.text(entry.value.$2), findsOneWidget, reason: entry.key);
+        expect(find.text(names[entry.key]!), findsOneWidget, reason: entry.key);
+        final bool phrased =
+            entry.key == 'returned' || entry.key == 'rejected';
+        expect(
+          find.text(entry.value.$2),
+          phrased || entry.value.$2 == names[entry.key]
+              ? findsOneWidget
+              : findsNothing,
+          reason: entry.key,
+        );
       }
     });
   });

@@ -2,8 +2,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:taytay_resident/core/forms/address.dart';
 import 'package:taytay_resident/core/forms/person_name.dart';
 import 'package:taytay_resident/core/forms/phone.dart';
+import 'package:taytay_resident/core/vocabulary/data/vocabulary_api.dart';
 import 'package:taytay_resident/core/vocabulary/vocabulary.dart';
-import 'package:taytay_resident/core/vocabulary/vocabulary_api.dart';
 import 'package:taytay_resident/features/household/domain/household_summary.dart';
 
 // The 6 Dec 2026 standards round: one helper per kind of value (names,

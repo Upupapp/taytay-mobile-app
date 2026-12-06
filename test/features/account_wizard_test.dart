@@ -135,10 +135,12 @@ Future<void> _fillPersonal(
   String barangayId = _sanJuanId,
 }) async {
   final fields = find.byType(TextFormField);
+  // First, middle (left empty), last, mobile, street; the suffix and the
+  // barangay are pickers.
   await tester.enterText(fields.at(0), 'Juana');
-  await tester.enterText(fields.at(1), 'Dela Cruz');
-  await tester.enterText(fields.at(2), '0917 123 4567');
-  await tester.enterText(fields.at(3), 'Purok 3');
+  await tester.enterText(fields.at(2), 'Dela Cruz');
+  await tester.enterText(fields.at(3), '0917 123 4567');
+  await tester.enterText(fields.at(4), 'Purok 3');
   await _chooseBarangay(tester, barangayId);
 }
 
@@ -380,7 +382,8 @@ void main() {
       expect(saved?.familyName, 'Dela Cruz');
       expect(saved?.middleName, '');
       expect(saved?.suffix, '');
-      expect(saved?.mobile, '09171234567');
+      // As typed: the server saves it 09XXXXXXXXX.
+      expect(saved?.mobile, '0917 123 4567');
       expect(saved?.email, 'juana.delacruz@example.com');
       expect(saved?.barangayId, _doloresId);
       expect(saved?.street, 'Purok 3');
