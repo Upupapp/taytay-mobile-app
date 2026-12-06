@@ -221,7 +221,9 @@ void main() {
       expect(
         find.descendant(
           of: find.byType(Dialog),
-          matching: find.text('Verify your account to open your Taytay Digital ID'),
+          matching: find.text(
+            'Verify your account to open your Taytay Digital ID',
+          ),
         ),
         findsOneWidget,
       );

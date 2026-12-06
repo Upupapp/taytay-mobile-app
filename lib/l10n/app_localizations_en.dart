@@ -9,7 +9,7 @@ class AppStringsEn extends AppStrings {
   AppStringsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'Taytay LGU IDS';
+  String get appTitle => 'Taytay Social Welfare';
 
   @override
   String get navHome => 'Home';
@@ -24,7 +24,7 @@ class AppStringsEn extends AppStrings {
   String get navTulong => 'Tulong';
 
   @override
-  String get navProfile => 'My Account';
+  String get navProfile => 'My account';
 
   @override
   String get actionTryAgain => 'Try again';
@@ -111,7 +111,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get updateRequiredBody =>
-      'This version of the Taytay LGU app is no longer supported. Please update it from your app store, then open it again.';
+      'This version of the Taytay Social Welfare app is no longer supported. Please update it from your app store, then open it again.';
 
   @override
   String get maintenanceTitle => 'The LGU system is down for maintenance';
@@ -168,7 +168,7 @@ class AppStringsEn extends AppStrings {
       'That file could not be read as a photo or a PDF. Take a photo of the document instead.';
 
   @override
-  String get onboardingOfficeTitle => 'Accounts are made at the MSWDO office';
+  String get onboardingOfficeTitle => 'Accounts are made at the MSWDO';
 
   @override
   String get onboardingOfficeBody =>
@@ -184,7 +184,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get correctionNotByMessage =>
-      'This one cannot be corrected by message — bring the document to the MSWDO office, or upload it again when the office asks.';
+      'This one cannot be corrected by message — bring the document to the MSWDO, or upload it again when the office asks.';
 
   @override
   String get fieldFirstName => 'First name';
@@ -227,7 +227,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get sessionEndedBody =>
-      'For your security, Taytay LGU IDS signed you out on this device. This happens after a period of time, or when the LGU ends a session.';
+      'For your security, Taytay Social Welfare signed you out on this device. This happens after a period of time, or when the LGU ends a session.';
 
   @override
   String get sessionEndedUnsent =>
@@ -472,11 +472,10 @@ class AppStringsEn extends AppStrings {
   String get capabilityCompleteVerification => 'Verify your identity';
 
   @override
-  String get capabilityHoldDigitalId => 'Hold your Taytay digital ID';
+  String get capabilityHoldDigitalId => 'Hold your Taytay Digital ID';
 
   @override
-  String get capabilityTrackAssistanceRequests =>
-      'Track your assistance requests';
+  String get capabilityTrackAssistanceRequests => 'Track your Tulong requests';
 
   @override
   String get capabilityApplyForAssistance => 'Apply for a municipal service';
@@ -514,7 +513,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get gateSignInViewDigitalId =>
-      'You need a Taytay LGU account to open your digital ID.';
+      'You need a Taytay LGU account to open your Taytay Digital ID.';
 
   @override
   String get gateSignInMessageOffice =>
@@ -550,7 +549,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get gateVerifyViewDigitalId =>
-      'Taytay LGU needs to confirm who you are before you can open your digital ID.';
+      'Taytay LGU needs to confirm who you are before you can open your Taytay Digital ID.';
 
   @override
   String get gateVerifyMessageOffice =>
@@ -663,17 +662,17 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get homeVerifiedBody =>
-      'Your Taytay digital ID and service applications are open to you.';
+      'Your Taytay Digital ID and service applications are open to you.';
 
   @override
   String get homeOneStepTitle => 'One step to go';
 
   @override
   String get homeOneStepBody =>
-      'Verify your identity with Taytay LGU to unlock your digital ID and service applications.';
+      'Verify your identity with Taytay LGU to unlock your Taytay Digital ID and service applications.';
 
   @override
-  String get homeOpenDigitalId => 'Open my digital ID';
+  String get homeOpenDigitalId => 'Open my Taytay Digital ID';
 
   @override
   String get homeCheckStatus => 'Check my status';
@@ -851,7 +850,8 @@ class AppStringsEn extends AppStrings {
       'You can now apply for this service.';
 
   @override
-  String get intentResumedViewDigitalId => 'You can now open your digital ID.';
+  String get intentResumedViewDigitalId =>
+      'You can now open your Taytay Digital ID.';
 
   @override
   String get intentResumedMessageOffice => 'You can now message offices.';
@@ -906,14 +906,14 @@ class AppStringsEn extends AppStrings {
   String get welcomeServicesCredit => 'Photo: Ramon FVelasquez · CC BY-SA 3.0';
 
   @override
-  String get welcomeIdEyebrow => 'Your Taytay ID, on your phone';
+  String get welcomeIdEyebrow => 'Your Taytay Digital ID, on your phone';
 
   @override
-  String get welcomeIdTitle => 'Ang Taytay ID mo,\nnasa phone mo na.';
+  String get welcomeIdTitle => 'Ang Taytay Digital ID mo,\nnasa phone mo na.';
 
   @override
   String get welcomeIdBody =>
-      'Apply for and carry your Municipality of Taytay digital ID without queueing at the municipal hall.';
+      'Apply for and carry your Taytay Digital ID without queueing at the municipal hall.';
 
   @override
   String get welcomeIdChipDigital => 'Digital ID';
@@ -973,7 +973,7 @@ class AppStringsEn extends AppStrings {
   String get myRequestsTitle => 'My requests';
 
   @override
-  String get myRequestsSubtitle => 'Assistance requests filed with the MSWDO';
+  String get myRequestsSubtitle => 'Tulong requests filed with the MSWDO';
 
   @override
   String get myRequestsInPerson =>
@@ -1004,7 +1004,7 @@ class AppStringsEn extends AppStrings {
   }
 
   @override
-  String get myRequestsUnnamedProgramme => 'Assistance request';
+  String get myRequestsUnnamedProgramme => 'Tulong request';
 
   @override
   String get assistanceStageReceived => 'Received';
@@ -1043,10 +1043,10 @@ class AppStringsEn extends AppStrings {
   String get assistanceStageUpdated => 'Status: updated';
 
   @override
-  String get myRequestDetailTitle => 'Assistance request';
+  String get myRequestDetailTitle => 'Tulong request';
 
   @override
-  String get myRequestReference => 'Reference number';
+  String get myRequestReference => 'Reference no.';
 
   @override
   String get myRequestFiledOn => 'Filed on';
@@ -1084,13 +1084,13 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get applyCardBody =>
-      'Send your application and documents to the MSWDO from your phone. The office reviews it as it does at the counter.';
+      'Send your Tulong request and documents to the MSWDO from your phone. The office reviews it as it does at the counter.';
 
   @override
   String get applyCardButton => 'Apply';
 
   @override
-  String get applyTitle => 'Apply for assistance';
+  String get applyTitle => 'Apply for Tulong';
 
   @override
   String applyStepOf(int step, int total) {
@@ -1098,11 +1098,11 @@ class AppStringsEn extends AppStrings {
   }
 
   @override
-  String get applyLoading => 'Opening the application';
+  String get applyLoading => 'Opening the form';
 
   @override
   String get applyNotOfferedTitle =>
-      'This programme does not take applications in the app';
+      'This programme does not take Tulong requests in the app';
 
   @override
   String get applyNotOfferedMessage =>
@@ -1122,7 +1122,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get applyAboutBody =>
-      'You are applying to the MSWDO for help under this programme. The office reads your application and documents, as it does at the counter, and decides. Sending it does not mean it is approved.';
+      'You are applying to the MSWDO for help under this programme. The office reads your Tulong request and documents, as it does at the counter, and decides. Sending it does not mean it is approved.';
 
   @override
   String get applyWhoHeading => 'Who can apply in the app';
@@ -1169,7 +1169,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get applyUnlinkedBody =>
-      'Your account is verified, but the MSWDO has not yet linked it to your record at the office, so an application from the app cannot be sent yet. It does this when it reviews your ID, or at the counter: bring a valid ID to the MSWDO and ask them to link your app account. Once it has, come back to this page to apply.';
+      'Your account is verified, but the MSWDO has not yet linked it to your record at the office, so a Tulong request from the app cannot be sent yet. It does this when it reviews your ID, or at the counter: bring a valid ID to the MSWDO and ask them to link your app account. Once it has, come back to this page to apply.';
 
   @override
   String get accountLinkedNote =>
@@ -1180,7 +1180,7 @@ class AppStringsEn extends AppStrings {
       'Your account is not yet linked to your MSWDO record. The MSWDO links it when it reviews your ID, or at the counter.';
 
   @override
-  String get applyDetailsHeading => 'Your application';
+  String get applyDetailsHeading => 'Your Tulong request';
 
   @override
   String get applyPurposeLabel => 'What do you need help with?';
@@ -1290,7 +1290,7 @@ class AppStringsEn extends AppStrings {
       'This phone cannot pick a file. You can apply in person at the MSWDO instead.';
 
   @override
-  String get applyReviewHeading => 'Check your application';
+  String get applyReviewHeading => 'Check your Tulong request';
 
   @override
   String get applyReviewProgramme => 'Programme';
@@ -1325,7 +1325,7 @@ class AppStringsEn extends AppStrings {
       'The office reads it and may call or message you. You cannot change it after sending. If the office needs more, it returns the request and says what.';
 
   @override
-  String get applySend => 'Send application';
+  String get applySend => 'Send Tulong request';
 
   @override
   String get applySending => 'Sending…';
@@ -1335,7 +1335,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get applyUnconfirmedBody =>
-      'We could not confirm that your application was received. Sending it again is safe: it will not be filed twice. You can also check My requests.';
+      'We could not confirm that your Tulong request was received. Sending it again is safe: it will not be filed twice. You can also check My requests.';
 
   @override
   String get applyOfflineTitle => 'You are offline';
@@ -1367,7 +1367,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get applyClosedBody =>
-      'Nothing was sent. The office stopped taking applications for this programme in the app. Visit or contact the MSWDO to apply.';
+      'Nothing was sent. The office stopped taking Tulong requests for this programme in the app. Visit or contact the MSWDO to apply.';
 
   @override
   String get applySessionTitle => 'Please sign in again';
@@ -1396,14 +1396,14 @@ class AppStringsEn extends AppStrings {
   }
 
   @override
-  String get applyDoneTitle => 'The MSWDO has your application';
+  String get applyDoneTitle => 'The MSWDO has your Tulong request';
 
   @override
   String get applyDoneMessage =>
-      'Keep this control number. The office uses it when you ask about your application.';
+      'Keep this reference no. The office uses it when you ask about your Tulong request.';
 
   @override
-  String get applyDoneControlNumber => 'Control number';
+  String get applyDoneControlNumber => 'Reference no.';
 
   @override
   String get applyDoneNote =>
@@ -1478,7 +1478,7 @@ class AppStringsEn extends AppStrings {
   }
 
   @override
-  String get myRequestSystemReference => 'System reference';
+  String get myRequestSystemReference => 'Reference no.';
 
   @override
   String get myRequestChannel => 'How it was filed';
@@ -1497,11 +1497,11 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get verifiedLinkNote =>
-      'One more step happens at the office: the MSWDO links your account to your record there, usually when it reviews your ID, or at the counter. Once it has, My requests shows your assistance requests and you can apply for Tulong in the app.';
+      'One more step happens at the office: the MSWDO links your account to your record there, usually when it reviews your ID, or at the counter. Once it has, My requests shows your Tulong requests and you can apply for Tulong in the app.';
 
   @override
   String get verifiedLinkedNote =>
-      'Your account is linked to your MSWDO record. My requests shows your assistance requests, and you can apply for Tulong in the app.';
+      'Your account is linked to your MSWDO record. My requests shows your Tulong requests, and you can apply for Tulong in the app.';
 
   @override
   String get verifiedApplyStep => 'Apply for Tulong';
@@ -1511,7 +1511,7 @@ class AppStringsEn extends AppStrings {
       'From a programme page that offers Apply';
 
   @override
-  String get verifiedRequestsStep => 'Follow your assistance requests';
+  String get verifiedRequestsStep => 'Follow your Tulong requests';
 
   @override
   String get verifiedRequestsStepDetail =>
@@ -1594,7 +1594,7 @@ class AppStringsEn extends AppStrings {
   String get authBackToSignIn => 'Back to sign in';
 
   @override
-  String get authLockTitle => 'Taytay LGU IDS is locked';
+  String get authLockTitle => 'Taytay Social Welfare is locked';
 
   @override
   String get authLockUnlock => 'Unlock';
@@ -1604,7 +1604,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get authLockExplainIdle =>
-      'You turned on the app lock, so Taytay LGU IDS asks for your fingerprint, face or screen lock before showing your details again.';
+      'You turned on the app lock, so Taytay Social Welfare asks for your fingerprint, face or screen lock before showing your details again.';
 
   @override
   String get authLockExplainUnlocking => 'Unlocking…';
@@ -1621,13 +1621,13 @@ class AppStringsEn extends AppStrings {
       'Your device could not show the unlock prompt. You can sign out and sign back in instead — nothing is wrong with your account.';
 
   @override
-  String get authSignInTitle => 'Maligayang pagbabalik!';
+  String get authSignInTitle => 'Welcome back!';
 
   @override
   String get authSignInSubtitle => 'Sign in to your Taytay resident account.';
 
   @override
-  String get authSignInNewHere => 'Bago rito?';
+  String get authSignInNewHere => 'New here?';
 
   @override
   String get authSignInIncorrectTitle => 'Incorrect email or password. ';
@@ -1692,117 +1692,117 @@ class AppStringsEn extends AppStrings {
   String get authYourEmail => 'your email';
 
   @override
-  String get authResetCodeTitle => 'Ilagay ang 6-digit na code';
+  String get authResetCodeTitle => 'Enter the 6-digit code';
 
   @override
   String authResetCodeSubtitle(String email) {
-    return 'Nagpadala kami ng code sa $email.';
+    return 'We sent a code to $email.';
   }
 
   @override
-  String get authResetSendNewCode => 'Magpadala ng bagong code';
+  String get authResetSendNewCode => 'Send a new code';
 
   @override
-  String get authResetVerifyCode => 'I-verify ang code';
+  String get authResetVerifyCode => 'Verify code';
 
   @override
   String get authResetCodeRules =>
-      'Valid ang code nang 10 minuto. May 5 subok ka bawat code.';
+      'The code is valid for 10 minutes. You have 5 tries per code.';
 
   @override
-  String get authResetBackToSignIn => 'Bumalik sa sign in';
+  String get authResetBackToSignIn => 'Back to sign in';
 
   @override
-  String get authResetWrongTitle => 'Mali ang code. ';
+  String get authResetWrongTitle => 'Wrong code. ';
 
   @override
   String authResetAttemptsLeft(int remaining, int total) {
-    return '$remaining sa $total subok na lang ang natitira.';
+    return '$remaining of $total tries left.';
   }
 
   @override
   String authResetAttemptsPerCode(int total) {
-    return 'May $total subok ka bawat code.';
+    return 'You have $total tries per code.';
   }
 
   @override
-  String get authResetExpiredTitle => 'Nag-expire na ang code. ';
+  String get authResetExpiredTitle => 'The code has expired. ';
 
   @override
   String authResetExpiredBody(int count) {
-    return 'Magpadala ng bago. May $count subok ka ulit.';
+    return 'Send a new one. You will have $count tries on it.';
   }
 
   @override
-  String get authResetUnavailableTitle => 'Subukang muli. ';
+  String get authResetUnavailableTitle => 'Try again. ';
 
   @override
   String get authCodeServiceUnavailable =>
-      'Hindi available ang serbisyo ngayon. Subukang muli.';
+      'The service is not available right now. Try again.';
 
   @override
   String authResetExpiresIn(String time) {
-    return 'Mag-e-expire sa $time';
+    return 'Expires in $time';
   }
 
   @override
-  String get authResetResend => 'Ipadala muli';
+  String get authResetResend => 'Resend';
 
   @override
   String authResetResendIn(String time) {
-    return 'Ipadala muli sa $time';
+    return 'Resend in $time';
   }
 
   @override
-  String get authResetMismatch => 'Hindi tugma ang password. Pakiulit.';
+  String get authResetMismatch => 'The passwords do not match. Type it again.';
 
   @override
-  String get authResetNewPasswordTitle => 'Gumawa ng bagong password';
+  String get authResetNewPasswordTitle => 'Create a new password';
 
   @override
   String authResetNewPasswordSubtitle(String email) {
-    return 'Para sa $email. Gamitin ito sa susunod mong pag-sign in.';
+    return 'For $email. Use it the next time you sign in.';
   }
 
   @override
-  String get authRequestNewCode => 'Humingi ng bagong code';
+  String get authRequestNewCode => 'Ask for a new code';
 
   @override
-  String get authResetSavePassword => 'I-save ang password';
+  String get authResetSavePassword => 'Save password';
 
   @override
-  String get authResetNotChangedTitle => 'Hindi pa napalitan ang password. ';
+  String get authResetNotChangedTitle => 'The password was not changed. ';
 
   @override
-  String get authResetLinkExpiredTitle => 'Nag-expire na ang reset link mo. ';
+  String get authResetLinkExpiredTitle => 'Your reset link has expired. ';
 
   @override
   String get authResetLinkExpiredBody =>
-      'Valid lang ito nang 15 minuto. Humingi ng bagong code para makapagpatuloy.';
+      'It is valid for 15 minutes only. Ask for a new code to continue.';
 
   @override
-  String get authResetNewPasswordLabel => 'Bagong password *';
+  String get authResetNewPasswordLabel => 'New password *';
 
   @override
-  String get authResetConfirmLabel => 'Ulitin ang bagong password *';
+  String get authResetConfirmLabel => 'Repeat the new password *';
 
   @override
-  String get authResetMatched => 'Tugma ang password';
+  String get authResetMatched => 'Passwords match';
 
   @override
-  String get authResetShowPassword => 'Ipakita';
+  String get authResetShowPassword => 'Show';
 
   @override
-  String get authResetHidePassword => 'Itago';
+  String get authResetHidePassword => 'Hide';
 
   @override
-  String get authResetRuleLength => 'Hindi bababa sa 8 character';
+  String get authResetRuleLength => 'At least 8 characters';
 
   @override
-  String get authResetRuleDigit => 'May numero';
+  String get authResetRuleDigit => 'Has a number';
 
   @override
-  String get authResetRuleLetter => 'May letra';
+  String get authResetRuleLetter => 'Has a letter';
 
   @override
   String authPasswordRuleMet(String rule) {
@@ -1816,81 +1816,81 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get authResetFailOffline =>
-      'Walang koneksyon. Ikonekta ang telepono at subukang muli.';
+      'No connection. Connect the phone and try again.';
 
   @override
   String get authResetFailRateLimited =>
-      'Masyadong maraming subok. Maghintay nang ilang minuto bago subukang muli.';
+      'Too many tries. Wait a few minutes before trying again.';
 
   @override
   String get authResetFailLinkUsed =>
-      'Hindi na magagamit ang reset link na ito. Humingi ng bagong code.';
+      'This reset link can no longer be used. Ask for a new code.';
 
   @override
   String get authResetFailWeak =>
-      'Kailangan ng password na may 8 o higit pang titik, may letra at numero.';
+      'The password needs 8 or more characters, with a letter and a number.';
 
   @override
   String get authResetFailOther =>
-      'Hindi ito natapos ngayon. Subukang muli mamaya.';
+      'This could not be finished now. Try again later.';
 
   @override
-  String get authResetDoneTitle => 'Na-update na ang password mo';
+  String get authResetDoneTitle => 'Your password is updated';
 
   @override
   String get authResetDoneBody =>
-      'Gamitin ang bagong password sa susunod mong pag-sign in sa Taytay LGUIDS.';
+      'Use the new password the next time you sign in to Taytay Social Welfare.';
 
   @override
-  String get authResetDoneSecurityTitle => 'Para sa iyong seguridad. ';
+  String get authResetDoneSecurityTitle => 'For your security. ';
 
   @override
   String get authResetDoneSecurityBody =>
-      'Kung hindi ikaw ang nagpalit ng password, tumawag sa Municipal Hall o pumunta sa MSWDO.';
+      'If you did not change the password, call the Municipal Hall or go to the MSWDO.';
 
   @override
-  String get authResetDoneSignIn => 'Mag-sign in';
+  String get authResetDoneSignIn => 'Sign in';
 
   @override
   String get authHoldLeadReady =>
-      'Puwede ka nang humingi ng bagong code. Ipapadala namin ito sa ';
+      'You can now ask for a new code. We will send it to ';
 
   @override
   String get authHoldLeadLocked =>
-      'Para protektahan ang account mo, pansamantala naming itinigil ang pagpapadala at pag-verify ng code para sa ';
+      'To protect your account, we have paused sending and checking codes for ';
 
   @override
-  String get authHoldTitleReady => 'Subukan ulit ngayon';
+  String get authHoldTitleReady => 'Try again now';
 
   @override
-  String get authHoldTitleLocked => 'Masyadong maraming subok';
+  String get authHoldTitleLocked => 'Too many tries';
 
   @override
-  String get authHoldSubtitleReady => 'Puwede na ulit';
+  String get authHoldSubtitleReady => 'You can try again';
 
   @override
-  String get authHoldSubtitleLocked => 'Pansamantalang naka-lock';
+  String get authHoldSubtitleLocked => 'Locked for now';
 
   @override
-  String get authHoldWhyHeading => 'Bakit ito nangyari?';
+  String get authHoldWhyHeading => 'Why did this happen?';
 
   @override
   String get authHoldWhyBody =>
-      'Masyadong maraming maling code o hiling ng bagong code sa maikling oras. Hindi mo kailangang gumawa ng bagong account.';
+      'Too many wrong codes or requests for a new code in a short time. You do not need to make a new account.';
 
   @override
-  String get authHoldSpokenReady => 'Tapos na ang paghihintay. 00:00';
+  String get authHoldSpokenReady => 'The wait is over. 00:00';
 
   @override
   String authHoldSpokenWaiting(String time) {
-    return 'Subukang muli sa $time';
+    return 'Try again in $time';
   }
 
   @override
-  String get authHoldClockReady => 'Tapos na ang paghihintay';
+  String get authHoldClockReady => 'The wait is over';
 
   @override
-  String get authHoldClockWaiting => 'Subukang muli sa';
+  String get authHoldClockWaiting => 'Try again in';
 
   @override
   String get authMobileShape =>
@@ -2020,11 +2020,11 @@ class AppStringsEn extends AppStrings {
   String get authWizardProgressLabel => 'Create account progress';
 
   @override
-  String get authWizardPersonalTitle => 'Tungkol sa iyo';
+  String get authWizardPersonalTitle => 'About you';
 
   @override
   String get authWizardPersonalSubtitle =>
-      'Basic details only. You can complete your Resident Profile once your account is verified.';
+      'Basic details only. You can complete your Resident profile once your account is verified.';
 
   @override
   String get authWizardAccountCreatedTitle => 'Account created';
@@ -2041,7 +2041,7 @@ class AppStringsEn extends AppStrings {
       'You sign in with this email and password. Next we send a 6-digit code to the email.';
 
   @override
-  String get authWizardCodeExpiredTitle => 'Nag-expire na ang code';
+  String get authWizardCodeExpiredTitle => 'The code has expired';
 
   @override
   String authWizardCodeExpiredSubtitle(String address) {
@@ -2199,7 +2199,7 @@ class AppStringsEn extends AppStrings {
   String get authWizardRowAddress => 'Address';
 
   @override
-  String get authWizardRowTerms => 'Terms & Privacy Notice';
+  String get authWizardRowTerms => 'Terms & privacy notice';
 
   @override
   String get authWizardTermsAgreed => 'Agreed · consent given';
@@ -2341,7 +2341,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get acctRevokeOneBody =>
-      'That device will be signed out of your Taytay LGU IDS account. Whoever is using it will need a new one-time code sent to your mobile number to sign in again. This device stays signed in.';
+      'That device will be signed out of your Taytay Social Welfare account. Whoever is using it will need a new one-time code sent to your mobile number to sign in again. This device stays signed in.';
 
   @override
   String get acctRevokeOneAction => 'Sign out that device';
@@ -2351,7 +2351,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get acctRevokeOthersBody =>
-      'Every other phone, tablet or computer signed in to your Taytay LGU IDS account will be signed out. This device stays signed in. Anyone using the others will need a new one-time code sent to your mobile number.';
+      'Every other phone, tablet or computer signed in to your Taytay Social Welfare account will be signed out. This device stays signed in. Anyone using the others will need a new one-time code sent to your mobile number.';
 
   @override
   String get acctRevokeOthersAction => 'Sign out the others';
@@ -2413,7 +2413,7 @@ class AppStringsEn extends AppStrings {
   String get acctLoadingAccount => 'Loading your account';
 
   @override
-  String get acctMyTaytayId => 'My Taytay ID';
+  String get acctMyTaytayId => 'Taytay Digital ID';
 
   @override
   String get acctMore => 'More';
@@ -2471,7 +2471,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get acctLegalNameNote =>
-      'Legal name changes go through Resident Profile and re-verification.';
+      'Legal name changes go through Resident profile and re-verification.';
 
   @override
   String get acctNotificationSettings => 'Notification settings';
@@ -2656,7 +2656,7 @@ class AppStringsEn extends AppStrings {
   String get acctVerifiedResident => 'Verified resident';
 
   @override
-  String get acctMenuProfile => 'Resident Profile';
+  String get acctMenuProfile => 'Resident profile';
 
   @override
   String get acctMenuProfileDetail => 'Name, contact, barangay';
@@ -2793,11 +2793,11 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get acctSignInsErrorBody =>
-      'We could not reach Taytay LGU IDS to list where your account is signed in. Try again in a moment. Signing out here always ends this device\'s session.';
+      'We could not reach Taytay Social Welfare to list where your account is signed in. Try again in a moment. Signing out here always ends this device\'s session.';
 
   @override
   String get acctCheckDevicesLede =>
-      'Check the devices your Taytay LGU IDS account is currently signed in on.';
+      'Check the devices your Taytay Social Welfare account is currently signed in on.';
 
   @override
   String get acctCheckMyDevices => 'Check my devices';
@@ -2979,7 +2979,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get settingsAboutBody =>
-      'Taytay LGU IDS is the resident app for the Municipality of Taytay, Rizal. It is published by the municipal government.';
+      'Taytay Social Welfare is the resident app for the Municipality of Taytay, Rizal. It is published by the municipal government.';
 
   @override
   String get settingsAboutReach =>
@@ -3174,7 +3174,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get settingsCloseEffects =>
-      'Closing your account takes effect at once, and you cannot sign in to it again. Your name, birth date, contact details, address and profile photo are removed from it, your digital ID is cancelled, and the ID photos and selfies you sent are deleted. Your phones stop getting notices from this app. If you head a household in the app, that household is removed. Records that Taytay LGU offices keep about you, such as your record at the MSWDO office and the requests you filed, stay with those offices. This cannot be undone in the app.';
+      'Closing your account takes effect at once, and you cannot sign in to it again. Your name, date of birth, contact details, address and profile photo are removed from it, your Taytay Digital ID is cancelled, and the ID photos and selfies you sent are deleted. Your phones stop getting notices from this app. If you head a household in the app, that household is removed. Records that Taytay LGU offices keep about you, such as your record at the MSWDO and the requests you filed, stay with those offices. This cannot be undone in the app.';
 
   @override
   String get settingsCloseConfirmTitle => 'Close your account?';
@@ -3185,7 +3185,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get settingsClosed =>
-      'Your account is closed. You cannot sign in to it again, and your digital ID is cancelled. Records that Taytay LGU offices keep about you stay with them.';
+      'Your account is closed. You cannot sign in to it again, and your Taytay Digital ID is cancelled. Records that Taytay LGU offices keep about you stay with them.';
 
   @override
   String get settingsCloseAlreadyClosed =>
@@ -3528,13 +3528,13 @@ class AppStringsEn extends AppStrings {
   String get verifCanMessageDetail => 'Ask questions and follow up requests';
 
   @override
-  String get verifCanUseId => 'Use your Taytay digital ID';
+  String get verifCanUseId => 'Use your Taytay Digital ID';
 
   @override
   String get verifCanUseIdDetail => 'Show it at the municipal hall';
 
   @override
-  String get verifCompleteProfile => 'Complete your Resident Profile';
+  String get verifCompleteProfile => 'Complete your Resident profile';
 
   @override
   String verifPercentComplete(int percent) {
@@ -3580,7 +3580,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get verifGateTitleDigitalId =>
-      'Verify your account to open your digital ID';
+      'Verify your account to open your Taytay Digital ID';
 
   @override
   String get verifGateTitleMessage => 'Verify your account to message offices';
@@ -3594,7 +3594,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get verifGateLeadDigitalId =>
-      'Your Taytay digital ID is for verified Taytay residents.';
+      'Your Taytay Digital ID is for verified Taytay residents.';
 
   @override
   String get verifGateLeadOther =>
@@ -3647,7 +3647,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get verifKycWhyDecline =>
-      'You can keep using this app to browse municipal services and announcements. You will not be able to hold a digital ID until Taytay LGU confirms who you are. Programme pages are information only.';
+      'You can keep using this app to browse municipal services and announcements. You will not be able to hold a Taytay Digital ID until Taytay LGU confirms who you are. Programme pages are information only.';
 
   @override
   String get verifKycSaveContinue => 'Save and continue';
@@ -3666,7 +3666,7 @@ class AppStringsEn extends AppStrings {
   String get verifProfileLoading => 'Loading your profile';
 
   @override
-  String get verifProfileTitle => 'Resident Profile';
+  String get verifProfileTitle => 'Resident profile';
 
   @override
   String get verifProfileSubmittedTitle => 'Profile submitted';
@@ -3710,7 +3710,7 @@ class AppStringsEn extends AppStrings {
   String get verifSupportingDocuments => 'Supporting documents';
 
   @override
-  String get verifBirthdate => 'Birthdate';
+  String get verifBirthdate => 'Date of birth';
 
   @override
   String get verifAge => 'Age';
@@ -3746,7 +3746,7 @@ class AppStringsEn extends AppStrings {
   String get verifName => 'Name';
 
   @override
-  String get verifSexBirthdate => 'Sex · Birthdate';
+  String get verifSexBirthdate => 'Sex · Date of birth';
 
   @override
   String get verifMobile => 'Mobile';
@@ -3948,7 +3948,7 @@ class AppStringsEn extends AppStrings {
   String get issuanceHowToClaim => 'How to claim it';
 
   @override
-  String get issuanceBringId => 'Bring a valid ID and your reference number.';
+  String get issuanceBringId => 'Bring a valid ID and your reference no.';
 
   @override
   String get issuanceRefusalLabel => 'The office\'s reason';
@@ -4292,10 +4292,10 @@ class AppStringsEn extends AppStrings {
   }
 
   @override
-  String get digitalIdTitle => 'My Taytay ID';
+  String get digitalIdTitle => 'Taytay Digital ID';
 
   @override
-  String get digitalIdLoading => 'Loading your digital ID';
+  String get digitalIdLoading => 'Loading your Taytay Digital ID';
 
   @override
   String get digitalIdUnknownStatus =>
@@ -4405,7 +4405,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get digitalIdAboutWhat =>
-      'It is Taytay\'s own resident card, not a national government ID. The card shows the date it expires.';
+      'The Taytay Digital ID is Taytay\'s own card, not a national government ID. The card shows the date it expires.';
 
   @override
   String get digitalIdAboutStops =>
@@ -4517,14 +4517,14 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get profGuestBody =>
-      'Sign in with your mobile number to hold your digital ID. Browsing stays open either way. Programme pages are information only.';
+      'Sign in with your mobile number to hold your Taytay Digital ID. Browsing stays open either way. Programme pages are information only.';
 
   @override
   String get profYourAccount => 'Your account';
 
   @override
   String get profUnverifiedBody =>
-      'Taytay LGU has not confirmed your identity yet. Verifying unlocks your digital ID and applying for Tulong in the app.';
+      'Taytay LGU has not confirmed your identity yet. Verifying unlocks your Taytay Digital ID and applying for Tulong in the app.';
 
   @override
   String get profVerifiedResident => 'Verified resident';
@@ -4540,7 +4540,7 @@ class AppStringsEn extends AppStrings {
       'What Taytay LGU holds, why, and your rights over it.';
 
   @override
-  String get profHelpRow => 'Help and support';
+  String get profHelpRow => 'Help & Support';
 
   @override
   String get profHelpRowDetail => 'Trouble signing in, and where to get help.';
@@ -4748,30 +4748,30 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get profBarangayHeldNote =>
-      'To change your barangay, visit the MSWDO office with proof of your new address.';
+      'To change your barangay, visit the MSWDO with proof of your new address.';
 
   @override
   String get profBarangayRefusedTitle => 'Your barangay was not changed';
 
   @override
   String get profBarangayRefused =>
-      'Your account is verified, so your barangay is changed at the MSWDO office. To change your barangay, visit the MSWDO office with proof of your new address.';
+      'Your account is verified, so your barangay is changed at the MSWDO. To change your barangay, visit the MSWDO with proof of your new address.';
 
   @override
-  String get profOfficeRecordTitle => 'Your record at the MSWDO office';
+  String get profOfficeRecordTitle => 'Your record at the MSWDO';
 
   @override
   String get profOfficeRecordKeptByOffice =>
-      'The office keeps this record. If something here is wrong, visit the MSWDO office with your ID.';
+      'The office keeps this record. If something here is wrong, visit the MSWDO with your ID.';
 
   @override
   String get profOfficeRecordName => 'Name';
 
   @override
-  String get profOfficeRecordBirthDate => 'Birth date';
+  String get profOfficeRecordBirthDate => 'Date of birth';
 
   @override
-  String get profOfficeRecordNotShown => 'Ask the MSWDO office';
+  String get profOfficeRecordNotShown => 'Ask the MSWDO';
 
   @override
   String get profSexFemale => 'Female';
@@ -5189,7 +5189,7 @@ class AppStringsEn extends AppStrings {
       'Taytay LGU decides whether a place is available.';
 
   @override
-  String get eventsReference => 'Reference';
+  String get eventsReference => 'Reference no.';
 
   @override
   String get eventsWaitlistPosition => 'Waitlist position';
@@ -5263,7 +5263,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get eventsBlockedAlreadyBody =>
-      'Taytay LGU has your place for this event. Your reference is on the event page.';
+      'Taytay LGU has your place for this event. Your reference no. is on the event page.';
 
   @override
   String get eventsBackToEvent => 'Back to the event';
@@ -5363,7 +5363,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get eventsOutcomeRegisteredBody =>
-      'Taytay LGU has your place. Quote your reference at the door.';
+      'Taytay LGU has your place. Quote your reference no. at the door.';
 
   @override
   String get eventsOutcomeWaitlistedBody =>
@@ -5660,7 +5660,7 @@ class AppStringsEn extends AppStrings {
   String get dirFactHours => 'Office hours';
 
   @override
-  String get dirFactPhone => 'Phone';
+  String get dirFactPhone => 'Contact number';
 
   @override
   String get dirFactEmail => 'Email';
@@ -5733,7 +5733,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get dirMessageSentBody =>
-      'We\'ll notify you, and the conversation is saved in My Account › Messages.';
+      'We\'ll notify you, and the conversation is saved in My account › Messages.';
 
   @override
   String get dirGoToMessages => 'Go to Messages';
@@ -5761,11 +5761,11 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get tulongNoteInformationOnly =>
-      'Information on municipal programmes. These are information pages, not applications.';
+      'Information on municipal programmes. These are information pages; they do not take Tulong requests.';
 
   @override
   String get tulongNoteSomeApply =>
-      'Information on municipal programmes. Some pages also take applications in the app: open a page to see whether it does.';
+      'Information on municipal programmes. Some pages also take Tulong requests in the app: open a page to see whether it does.';
 
   @override
   String get tulongStaleHeading => 'Couldn\'t refresh the list';
@@ -5860,7 +5860,7 @@ class AppStringsEn extends AppStrings {
   String get tulongContactOther => 'Contact';
 
   @override
-  String get tulongNoPhone => 'This office has not published a phone number.';
+  String get tulongNoPhone => 'This office has not published a contact number.';
 
   @override
   String get tulongNoCalling => 'Calling is not available on this device.';
@@ -6040,7 +6040,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get coreFailureBarangayHeldByOffice =>
-      'Your account is verified, so your barangay is changed at the MSWDO office. To change your barangay, visit the MSWDO office with proof of your new address.';
+      'Your account is verified, so your barangay is changed at the MSWDO. To change your barangay, visit the MSWDO with proof of your new address.';
 
   @override
   String coreFailureRateLimitedFor(int seconds) {
@@ -6092,7 +6092,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get coreDeepLinkActionRefused =>
-      'That link tried to do something on your behalf. Taytay LGU IDS never acts from a link — open the item and choose for yourself.';
+      'That link tried to do something on your behalf. Taytay Social Welfare never acts from a link — open the item and choose for yourself.';
 
   @override
   String get coreRouteNotFoundTitle => 'Page not found';
@@ -6109,7 +6109,7 @@ class AppStringsEn extends AppStrings {
       'Confirm it is you before turning on the app lock';
 
   @override
-  String get coreAppLockUnlockReason => 'Unlock Taytay LGU IDS';
+  String get coreAppLockUnlockReason => 'Unlock Taytay Social Welfare';
 
   @override
   String get coreSealSemanticLabel =>
@@ -6133,7 +6133,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get sharedBiometricWhat =>
-      'A selfie: a photo of your face. Taytay LGU staff compare it with the photo on your ID to confirm that this account is yours, and it is the photo on your Taytay digital ID once you are verified. A photo of a face used to confirm who someone is counts as biometric data, so the app asks for your consent before the camera opens.';
+      'A selfie: a photo of your face. Taytay LGU staff compare it with the photo on your ID to confirm that this account is yours, and it is the photo on your Taytay Digital ID once you are verified. A photo of a face used to confirm who someone is counts as biometric data, so the app asks for your consent before the camera opens.';
 
   @override
   String get sharedBiometricTextHeading => 'The consent Taytay LGU published';
@@ -6182,7 +6182,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String sharedBiometricInPersonPhone(String phone) {
-    return 'Phone: $phone';
+    return 'Contact number: $phone';
   }
 
   @override
@@ -6210,7 +6210,7 @@ class AppStringsEn extends AppStrings {
 
   @override
   String get sharedBiometricWithdrawEffects =>
-      'Withdrawing erases every selfie you sent, in the same moment. A verification request still waiting for review then needs a new selfie before staff can approve it, and a Taytay digital ID loses its photo. What was already done stays as it is: a withdrawal is not backdated.';
+      'Withdrawing erases every selfie you sent, in the same moment. A verification request still waiting for review then needs a new selfie before staff can approve it, and a Taytay Digital ID loses its photo. What was already done stays as it is: a withdrawal is not backdated.';
 
   @override
   String get sharedBiometricWithdrawButton => 'Withdraw the selfie consent';

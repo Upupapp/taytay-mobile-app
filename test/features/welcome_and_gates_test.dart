@@ -428,7 +428,10 @@ void main() {
       await openDigitalIdEntry(tester);
 
       expect(find.text('Sign in to continue'), findsOneWidget);
-      expect(find.textContaining('open your Taytay Digital ID'), findsOneWidget);
+      expect(
+        find.textContaining('open your Taytay Digital ID'),
+        findsOneWidget,
+      );
       // The intent is held while they pass the gate.
       expect(
         dependencies.intents.pending?.kind,
@@ -447,7 +450,9 @@ void main() {
       expect(
         find.descendant(
           of: find.byType(Dialog),
-          matching: find.text('Verify your account to open your Taytay Digital ID'),
+          matching: find.text(
+            'Verify your account to open your Taytay Digital ID',
+          ),
         ),
         findsOneWidget,
       );

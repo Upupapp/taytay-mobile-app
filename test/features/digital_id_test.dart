@@ -397,13 +397,19 @@ void main() {
     await tester.pump();
     expect(repository.cardLoads, 2, reason: 'a second tap sends nothing');
     expect(find.text('Try again'), findsNothing);
-    expect(find.bySemanticsLabel('Loading your Taytay Digital ID'), findsOneWidget);
+    expect(
+      find.bySemanticsLabel('Loading your Taytay Digital ID'),
+      findsOneWidget,
+    );
 
     repository.gate?.complete();
     await tester.pump();
     await tester.pump();
     expect(find.text(const ServerFailure().residentMessage), findsNothing);
-    expect(find.bySemanticsLabel('Loading your Taytay Digital ID'), findsNothing);
+    expect(
+      find.bySemanticsLabel('Loading your Taytay Digital ID'),
+      findsNothing,
+    );
   });
 
   testWidgets('a 404 from /me/digital-id shows the card being prepared', (

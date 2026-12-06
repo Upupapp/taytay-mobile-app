@@ -56,11 +56,15 @@ void main() {
       );
       expect(
         source,
-        contains('resValue("string", "app_name", "Taytay Social Welfare (dev)")'),
+        contains(
+          'resValue("string", "app_name", "Taytay Social Welfare (dev)")',
+        ),
       );
       expect(
         source,
-        contains('resValue("string", "app_name", "Taytay Social Welfare (staging)")'),
+        contains(
+          'resValue("string", "app_name", "Taytay Social Welfare (staging)")',
+        ),
       );
 
       final plist = File('ios/Runner/Info.plist').readAsStringSync();

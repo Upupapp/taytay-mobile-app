@@ -224,12 +224,7 @@ void main() {
     frame = await _until(tester, out, frame, find.text('Get started'));
     frame = await _hold(tester, out, frame, 20);
     await tester.tap(find.text('Get started'));
-    frame = await _until(
-      tester,
-      out,
-      frame,
-      find.text('Welcome back!'),
-    );
+    frame = await _until(tester, out, frame, find.text('Welcome back!'));
     frame = await _hold(tester, out, frame, 24);
     await tester.tap(find.text('Create an account'));
     frame = await _until(tester, out, frame, find.text('About you'));

@@ -101,7 +101,7 @@ abstract class AppStrings {
   /// The app's name. Not translated — it is the municipality's own identity.
   ///
   /// In en, this message translates to:
-  /// **'Taytay LGU IDS'**
+  /// **'Taytay Social Welfare'**
   String get appTitle;
 
   /// Shell destination: the resident's dashboard.
@@ -131,7 +131,7 @@ abstract class AppStrings {
   /// Shell destination: the resident's own account.
   ///
   /// In en, this message translates to:
-  /// **'My Account'**
+  /// **'My account'**
   String get navProfile;
 
   /// Retries whatever just failed.
@@ -275,7 +275,7 @@ abstract class AppStrings {
   /// No description provided for @updateRequiredBody.
   ///
   /// In en, this message translates to:
-  /// **'This version of the Taytay LGU app is no longer supported. Please update it from your app store, then open it again.'**
+  /// **'This version of the Taytay Social Welfare app is no longer supported. Please update it from your app store, then open it again.'**
   String get updateRequiredBody;
 
   /// No description provided for @maintenanceTitle.
@@ -365,7 +365,7 @@ abstract class AppStrings {
   /// Heading of the panel shown when onboarding is staff-mediated.
   ///
   /// In en, this message translates to:
-  /// **'Accounts are made at the MSWDO office'**
+  /// **'Accounts are made at the MSWDO'**
   String get onboardingOfficeTitle;
 
   /// Body of the staff-mediated onboarding panel. Says what to do and what to bring.
@@ -389,7 +389,7 @@ abstract class AppStrings {
   /// Correction flow copy.
   ///
   /// In en, this message translates to:
-  /// **'This one cannot be corrected by message — bring the document to the MSWDO office, or upload it again when the office asks.'**
+  /// **'This one cannot be corrected by message — bring the document to the MSWDO, or upload it again when the office asks.'**
   String get correctionNotByMessage;
 
   /// Resident-facing label for a correctable profile field.
@@ -473,7 +473,7 @@ abstract class AppStrings {
   /// Session-ending copy (TAB 06 / F22).
   ///
   /// In en, this message translates to:
-  /// **'For your security, Taytay LGU IDS signed you out on this device. This happens after a period of time, or when the LGU ends a session.'**
+  /// **'For your security, Taytay Social Welfare signed you out on this device. This happens after a period of time, or when the LGU ends a session.'**
   String get sessionEndedBody;
 
   /// Session-ending copy (TAB 06 / F22).
@@ -875,13 +875,13 @@ abstract class AppStrings {
   /// Heading on the digital ID gate.
   ///
   /// In en, this message translates to:
-  /// **'Hold your Taytay digital ID'**
+  /// **'Hold your Taytay Digital ID'**
   String get capabilityHoldDigitalId;
 
   /// Heading on the assistance requests gate.
   ///
   /// In en, this message translates to:
-  /// **'Track your assistance requests'**
+  /// **'Track your Tulong requests'**
   String get capabilityTrackAssistanceRequests;
 
   /// Heading on the assistance application gate.
@@ -941,7 +941,7 @@ abstract class AppStrings {
   /// First sentence of the sign-in gate.
   ///
   /// In en, this message translates to:
-  /// **'You need a Taytay LGU account to open your digital ID.'**
+  /// **'You need a Taytay LGU account to open your Taytay Digital ID.'**
   String get gateSignInViewDigitalId;
 
   /// No description provided for @gateSignInMessageOffice.
@@ -995,7 +995,7 @@ abstract class AppStrings {
   /// First sentence of the verification gate.
   ///
   /// In en, this message translates to:
-  /// **'Taytay LGU needs to confirm who you are before you can open your digital ID.'**
+  /// **'Taytay LGU needs to confirm who you are before you can open your Taytay Digital ID.'**
   String get gateVerifyViewDigitalId;
 
   /// No description provided for @gateVerifyMessageOffice.
@@ -1205,7 +1205,7 @@ abstract class AppStrings {
   /// Home next-action card body for a verified resident.
   ///
   /// In en, this message translates to:
-  /// **'Your Taytay digital ID and service applications are open to you.'**
+  /// **'Your Taytay Digital ID and service applications are open to you.'**
   String get homeVerifiedBody;
 
   /// Home next-action card headline before verification.
@@ -1217,13 +1217,13 @@ abstract class AppStrings {
   /// Home next-action card body before verification.
   ///
   /// In en, this message translates to:
-  /// **'Verify your identity with Taytay LGU to unlock your digital ID and service applications.'**
+  /// **'Verify your identity with Taytay LGU to unlock your Taytay Digital ID and service applications.'**
   String get homeOneStepBody;
 
   /// Home next-action button for a verified resident.
   ///
   /// In en, this message translates to:
-  /// **'Open my digital ID'**
+  /// **'Open my Taytay Digital ID'**
   String get homeOpenDigitalId;
 
   /// Home next-action fallback button.
@@ -1553,7 +1553,7 @@ abstract class AppStrings {
   /// Resident-facing copy.
   ///
   /// In en, this message translates to:
-  /// **'You can now open your digital ID.'**
+  /// **'You can now open your Taytay Digital ID.'**
   String get intentResumedViewDigitalId;
 
   /// No description provided for @intentResumedMessageOffice.
@@ -1655,19 +1655,19 @@ abstract class AppStrings {
   /// English eyebrow on welcome scene 2. The English locale matches the design. Filipino translates this line.
   ///
   /// In en, this message translates to:
-  /// **'Your Taytay ID, on your phone'**
+  /// **'Your Taytay Digital ID, on your phone'**
   String get welcomeIdEyebrow;
 
   /// Filipino title on welcome scene 2. Shown in both locales.
   ///
   /// In en, this message translates to:
-  /// **'Ang Taytay ID mo,\nnasa phone mo na.'**
+  /// **'Ang Taytay Digital ID mo,\nnasa phone mo na.'**
   String get welcomeIdTitle;
 
   /// English body on welcome scene 2. The English locale matches the design. Filipino translates this line.
   ///
   /// In en, this message translates to:
-  /// **'Apply for and carry your Municipality of Taytay digital ID without queueing at the municipal hall.'**
+  /// **'Apply for and carry your Taytay Digital ID without queueing at the municipal hall.'**
   String get welcomeIdBody;
 
   /// Chip on welcome scene 2.
@@ -1754,10 +1754,10 @@ abstract class AppStrings {
   /// **'My requests'**
   String get myRequestsTitle;
 
-  /// Subtitle of My requests, and the My Account row's line (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Subtitle of My requests, and the My account row's line (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Assistance requests filed with the MSWDO'**
+  /// **'Tulong requests filed with the MSWDO'**
   String get myRequestsSubtitle;
 
   /// Shown on My requests to every resident, whatever the list holds, so an empty list reveals nothing about anyone (D-223, ADR 0003 C: VAWC and CICL). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
@@ -1811,7 +1811,7 @@ abstract class AppStrings {
   /// A My requests row whose programme the API does not name. The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Assistance request'**
+  /// **'Tulong request'**
   String get myRequestsUnnamedProgramme;
 
   /// Status of an assistance request: submitted or intake-review (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
@@ -1883,13 +1883,13 @@ abstract class AppStrings {
   /// Title of one request on My requests (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Assistance request'**
+  /// **'Tulong request'**
   String get myRequestDetailTitle;
 
-  /// Label: the request's control number. The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Label: the request's reference no., the system number. The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Reference number'**
+  /// **'Reference no.'**
   String get myRequestReference;
 
   /// Label: when the request was filed. The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
@@ -1952,751 +1952,751 @@ abstract class AppStrings {
   /// **'See all my requests'**
   String get myRequestsSeeAll;
 
-  /// Title of the card on a Tulong page whose can_apply is true (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Title of the card on a Tulong page whose can_apply is true (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Apply in the app'**
   String get applyCardTitle;
 
-  /// Body of the Apply card on a Tulong page (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Body of the Apply card on a Tulong page (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Send your application and documents to the MSWDO from your phone. The office reviews it as it does at the counter.'**
+  /// **'Send your Tulong request and documents to the MSWDO from your phone. The office reviews it as it does at the counter.'**
   String get applyCardBody;
 
-  /// The Apply button on a Tulong page (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// The Apply button on a Tulong page (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Apply'**
   String get applyCardButton;
 
-  /// Title of every step of the Apply wizard (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Title of every step of the Apply wizard (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Apply for assistance'**
+  /// **'Apply for Tulong'**
   String get applyTitle;
 
-  /// The Apply wizard's step counter (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// The Apply wizard's step counter (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Step {step} of {total}'**
   String applyStepOf(int step, int total);
 
-  /// Skeleton label while the Tulong page is read for the wizard (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Skeleton label while the Tulong page is read for the wizard (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Opening the application'**
+  /// **'Opening the form'**
   String get applyLoading;
 
-  /// The wizard opened for a page whose can_apply is false, or that stopped taking applications (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// The wizard opened for a page whose can_apply is false, or that stopped taking applications (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'This programme does not take applications in the app'**
+  /// **'This programme does not take Tulong requests in the app'**
   String get applyNotOfferedTitle;
 
-  /// Under applyNotOfferedTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Under applyNotOfferedTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Visit or contact the MSWDO to apply. The programme page says how.'**
   String get applyNotOfferedMessage;
 
-  /// Button back to the Tulong page (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Button back to the Tulong page (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Back to the programme'**
   String get applyBackToProgramme;
 
-  /// The wizard's back button on a step (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// The wizard's back button on a step (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Back'**
   String get applyBack;
 
-  /// Moves to the next step of the Apply wizard (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Moves to the next step of the Apply wizard (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Next'**
   String get applyNext;
 
-  /// Step 1 heading (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Step 1 heading (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'What this is'**
   String get applyAboutHeading;
 
-  /// Step 1: what applying in the app is (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Step 1: what applying in the app is (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'You are applying to the MSWDO for help under this programme. The office reads your application and documents, as it does at the counter, and decides. Sending it does not mean it is approved.'**
+  /// **'You are applying to the MSWDO for help under this programme. The office reads your Tulong request and documents, as it does at the counter, and decides. Sending it does not mean it is approved.'**
   String get applyAboutBody;
 
-  /// Step 1 heading (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Step 1 heading (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Who can apply in the app'**
   String get applyWhoHeading;
 
-  /// Step 1: who may apply, and the account link (ADR 0004 decision 1, D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Step 1: who may apply, and the account link (ADR 0004 decision 1, D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'A resident whose account Taytay LGU has verified, and whom the MSWDO has linked to their record at the office. The MSWDO links your account when it reviews your ID, or at the counter.'**
   String get applyWhoBody;
 
-  /// Step 1 heading over the document list (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Step 1 heading over the document list (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'What the office asks for'**
   String get applyNeedsHeading;
 
-  /// Step 1 when application_requirements is empty (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Step 1 when application_requirements is empty (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'The office asks for no documents in the app for this programme.'**
   String get applyNeedsNone;
 
-  /// Step 1 and the blocked states: the counter is always another way (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Step 1 and the blocked states: the counter is always another way (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'You can also apply in person at the MSWDO.'**
   String get applyInPersonAlso;
 
-  /// Step 1 button (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Step 1 button (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Start'**
   String get applyStart;
 
-  /// Shown instead of the wizard to a resident who is not verified, or when the server says VERIFICATION_REQUIRED (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Shown instead of the wizard to a resident who is not verified, or when the server says VERIFICATION_REQUIRED (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Finish verifying your account first'**
   String get applyNotVerifiedTitle;
 
-  /// Under applyNotVerifiedTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Under applyNotVerifiedTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Only a resident whose identity Taytay LGU has verified can apply in the app. Send your valid ID and selfie in the app, or verify in person at the Municipal Hall.'**
   String get applyNotVerifiedBody;
 
-  /// Button to verification (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Button to verification (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Go to verification'**
   String get applyGoToVerification;
 
-  /// After the server's 409: the verified account is not linked to a registry record (ADR 0004, D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// After the server's 409: the verified account is not linked to a registry record (ADR 0004, D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'The MSWDO needs to link your account'**
   String get applyNotLinkedTitle;
 
-  /// Under applyNotLinkedTitle. Never a dead end: the counter, messaging the office and sending again are offered (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Under applyNotLinkedTitle. Never a dead end: the counter, messaging the office and sending again are offered (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Nothing was sent. Your account is verified, but the MSWDO has not yet linked it to your record at the office. It does this when it reviews your ID, or at the counter: bring a valid ID to the MSWDO and ask them to link your app account. Your answers stay here until you leave this page.'**
   String get applyNotLinkedBody;
 
-  /// After not linked: sends the same application again (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// After not linked: sends the same application again (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Try sending again'**
   String get applyTryAgain;
 
-  /// After not linked: opens a message to the programme's office (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// After not linked: opens a message to the programme's office (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Message the office'**
   String get applyMessageOffice;
 
-  /// The Apply wizard's first step when GET /me said linked_to_office_record is false, under applyNotLinkedTitle and before any form (D-226). Nothing was typed, so it says nothing about answers kept. The Filipino text was written by Claude in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// The Apply wizard's first step when GET /me said linked_to_office_record is false, under applyNotLinkedTitle and before any form (D-226). Nothing was typed, so it says nothing about answers kept. The Filipino text was written by Claude in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Your account is verified, but the MSWDO has not yet linked it to your record at the office, so an application from the app cannot be sent yet. It does this when it reviews your ID, or at the counter: bring a valid ID to the MSWDO and ask them to link your app account. Once it has, come back to this page to apply.'**
+  /// **'Your account is verified, but the MSWDO has not yet linked it to your record at the office, so a Tulong request from the app cannot be sent yet. It does this when it reviews your ID, or at the counter: bring a valid ID to the MSWDO and ask them to link your app account. Once it has, come back to this page to apply.'**
   String get applyUnlinkedBody;
 
-  /// On a Tulong page's Apply card when GET /me said linked_to_office_record is true (D-226). The Filipino text was written by Claude in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// On a Tulong page's Apply card when GET /me said linked_to_office_record is true (D-226). The Filipino text was written by Claude in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Your account is linked to your MSWDO record.'**
   String get accountLinkedNote;
 
-  /// On a Tulong page's Apply card, and under an empty My requests, when GET /me said linked_to_office_record is false (D-226). Never shown when the flag is unknown. The Filipino text was written by Claude in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// On a Tulong page's Apply card, and under an empty My requests, when GET /me said linked_to_office_record is false (D-226). Never shown when the flag is unknown. The Filipino text was written by Claude in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Your account is not yet linked to your MSWDO record. The MSWDO links it when it reviews your ID, or at the counter.'**
   String get accountNotLinkedNote;
 
-  /// Step 2 heading (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Step 2 heading (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Your application'**
+  /// **'Your Tulong request'**
   String get applyDetailsHeading;
 
-  /// Label of the purpose field (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Label of the purpose field (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'What do you need help with?'**
   String get applyPurposeLabel;
 
-  /// Hint in the purpose field. Synthetic example (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Hint in the purpose field. Synthetic example (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'For example: medicines for my mother after her operation'**
   String get applyPurposeHint;
 
-  /// Helper under the purpose field (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Helper under the purpose field (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'In your own words. The office reads this.'**
   String get applyPurposeHelp;
 
-  /// Purpose left empty (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Purpose left empty (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Say what the assistance is for.'**
   String get applyPurposeEmpty;
 
-  /// Purpose shorter than the server's minimum (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Purpose shorter than the server's minimum (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Say a little more: at least {min} characters.'**
   String applyPurposeTooShort(int min);
 
-  /// Purpose longer than the server's maximum (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Purpose longer than the server's maximum (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Keep it to {max} characters or fewer.'**
   String applyPurposeTooLong(int max);
 
-  /// Label of the amount field (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Label of the amount field (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Amount you are asking for (optional)'**
   String get applyAmountLabel;
 
-  /// Hint in the amount field (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Hint in the amount field (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'For example: 5,000'**
   String get applyAmountHint;
 
-  /// Helper under the amount field (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Helper under the amount field (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'In pesos. Leave it blank if you are not sure. The office decides the amount.'**
   String get applyAmountHelp;
 
-  /// An amount that cannot be read (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// An amount that cannot be read (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Write the amount in pesos, like 5000 or 5,000.50.'**
   String get applyAmountUnreadable;
 
-  /// A zero amount (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A zero amount (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Write an amount above zero, or leave it blank.'**
   String get applyAmountZero;
 
-  /// An amount above ten digits of centavos (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// An amount above ten digits of centavos (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'That amount is too large. Leave it blank if you are not sure.'**
   String get applyAmountTooLarge;
 
-  /// A field the server named in a 422 (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A field the server named in a 422 (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'The office could not accept this. Check what you wrote.'**
   String get applyServerFlagged;
 
-  /// Step 3 heading (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Step 3 heading (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Documents'**
   String get applyDocumentsHeading;
 
-  /// Step 3: the size limit said before any pick (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Step 3: the size limit said before any pick (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'One file for each: a photo (JPEG or PNG) or a PDF, up to {limit} MB each. Lay paper flat, fill the frame, and make every word readable.'**
   String applyDocumentsIntro(int limit);
 
-  /// A required document (DL-76, D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A required document (DL-76, D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Required'**
   String get applyObligationRequired;
 
-  /// An optional document (DL-76, D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// An optional document (DL-76, D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Optional'**
   String get applyObligationOptional;
 
-  /// A conditional document (DL-76, D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A conditional document (DL-76, D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Only if this applies to you'**
   String get applyObligationConditional;
 
-  /// A conditional document whose condition the office did not write (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A conditional document whose condition the office did not write (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'The office will tell you if you need this.'**
   String get applyConditionUnstated;
 
-  /// An empty document slot (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// An empty document slot (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Add file'**
   String get applyAddFile;
 
-  /// Removes a chosen file (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Removes a chosen file (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Remove'**
   String get applyRemoveFile;
 
-  /// The kind of a chosen file (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// The kind of a chosen file (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Photo'**
   String get applyFilePhoto;
 
-  /// The kind of a chosen file (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// The kind of a chosen file (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'PDF'**
   String get applyFilePdf;
 
-  /// A chosen file's line (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A chosen file's line (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'{kind} added · {size}'**
   String applyFileAdded(String kind, String size);
 
-  /// A required document with no file, after Next (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A required document with no file, after Next (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Add this file to continue.'**
   String get applyMissingFile;
 
-  /// A document the server named in a 422 (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A document the server named in a 422 (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'The office could not accept this file. Choose it again, or choose another.'**
   String get applyFileFlagged;
 
-  /// Under the slots when a required document has no file (ADR 0004: an online applicant cannot excuse one, D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Under the slots when a required document has no file (ADR 0004: an online applicant cannot excuse one, D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Add the documents marked Required. If you do not have one, you can still apply in person at the MSWDO.'**
   String get applyRequiredMissing;
 
-  /// Title of the sheet that asks camera, photo or file (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Title of the sheet that asks camera, photo or file (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Add: {name}'**
   String applyChooseSource(String name);
 
-  /// The source sheet when the phone offers no picker (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// The source sheet when the phone offers no picker (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'This phone cannot pick a file. You can apply in person at the MSWDO instead.'**
   String get applyNoPicker;
 
-  /// Step 4 heading (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Step 4 heading (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Check your application'**
+  /// **'Check your Tulong request'**
   String get applyReviewHeading;
 
-  /// Review and done: the programme (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Review and done: the programme (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Programme'**
   String get applyReviewProgramme;
 
-  /// Review: the purpose (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Review: the purpose (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'What it is for'**
   String get applyReviewPurpose;
 
-  /// Review: the amount (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Review: the amount (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Amount asked for'**
   String get applyReviewAmount;
 
-  /// Review: no amount typed (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Review: no amount typed (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'None given'**
   String get applyReviewNoAmount;
 
-  /// Review: the documents (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Review: the documents (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Documents you are sending'**
   String get applyReviewDocuments;
 
-  /// Review: a document with a file (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Review: a document with a file (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'{name}: {kind}, {size}'**
   String applyReviewFile(String name, String kind, String size);
 
-  /// Review: a document with no file (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Review: a document with no file (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'{name}: not sent'**
   String applyReviewNotSent(String name);
 
-  /// Review: goes back to a step to change it (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Review: goes back to a step to change it (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Change'**
   String get applyEdit;
 
-  /// Review: what happens after sending (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Review: what happens after sending (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'The office reads it and may call or message you. You cannot change it after sending. If the office needs more, it returns the request and says what.'**
   String get applyReviewNote;
 
-  /// Review: the send button (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Review: the send button (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Send application'**
+  /// **'Send Tulong request'**
   String get applySend;
 
-  /// The send button while sending (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// The send button while sending (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Sending…'**
   String get applySending;
 
-  /// A send whose answer never came (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A send whose answer never came (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Not confirmed yet'**
   String get applyUnconfirmedTitle;
 
-  /// Under applyUnconfirmedTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Under applyUnconfirmedTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'We could not confirm that your application was received. Sending it again is safe: it will not be filed twice. You can also check My requests.'**
+  /// **'We could not confirm that your Tulong request was received. Sending it again is safe: it will not be filed twice. You can also check My requests.'**
   String get applyUnconfirmedBody;
 
-  /// A send that could not leave the phone (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A send that could not leave the phone (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'You are offline'**
   String get applyOfflineTitle;
 
-  /// Under applyOfflineTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Under applyOfflineTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Nothing was sent. Your answers are still here on the phone. Connect to the internet and try again.'**
   String get applyOfflineBody;
 
-  /// A 422 on the send (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A 422 on the send (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Something needs another look'**
   String get applyCheckTitle;
 
-  /// Under applyCheckTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Under applyCheckTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Nothing was sent. The office could not accept part of it. The items marked need checking.'**
   String get applyCheckBody;
 
-  /// A 413 or refused upload (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A 413 or refused upload (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'A file could not be accepted'**
   String get applyFileTitle;
 
-  /// Under applyFileTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Under applyFileTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Nothing was sent. A file was too large or could not be read. Choose a smaller photo or another file, and try again.'**
   String get applyFileBody;
 
-  /// A 429 (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A 429 (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Too many tries'**
   String get applyRateTitle;
 
-  /// Under applyRateTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Under applyRateTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Nothing was sent. Wait a few minutes, then try again.'**
   String get applyRateBody;
 
-  /// A 422 keyed by service_slug, under applyNotOfferedTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A 422 keyed by service_slug, under applyNotOfferedTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Nothing was sent. The office stopped taking applications for this programme in the app. Visit or contact the MSWDO to apply.'**
+  /// **'Nothing was sent. The office stopped taking Tulong requests for this programme in the app. Visit or contact the MSWDO to apply.'**
   String get applyClosedBody;
 
-  /// A 401 on the send (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A 401 on the send (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Please sign in again'**
   String get applySessionTitle;
 
-  /// Under applySessionTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Under applySessionTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Nothing was sent. Your session ended. Sign in, then try again.'**
   String get applySessionBody;
 
-  /// A plain 403 (a staff account) (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A plain 403 (a staff account) (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Not available for this account'**
   String get applyNotAllowedTitle;
 
-  /// Under applyNotAllowedTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Under applyNotAllowedTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Nothing was sent. Applying in the app is not open to this account. The MSWDO can tell you more.'**
   String get applyNotAllowedBody;
 
-  /// Any other refusal (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Any other refusal (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'It did not go through'**
   String get applyServerTitle;
 
-  /// Under applyServerTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Under applyServerTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Nothing was sent. Something went wrong on our side. Try again in a moment.'**
   String get applyServerBody;
 
-  /// The request id of a failed send, to quote at the support desk (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// The request id of a failed send, to quote at the support desk (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Reference: {reference}'**
   String applyFailureReference(String reference);
 
-  /// Done: the control number follows (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Done: the reference no. follows (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'The MSWDO has your application'**
+  /// **'The MSWDO has your Tulong request'**
   String get applyDoneTitle;
 
-  /// Done (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Done (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Keep this control number. The office uses it when you ask about your application.'**
+  /// **'Keep this reference no. The office uses it when you ask about your Tulong request.'**
   String get applyDoneMessage;
 
-  /// Done: the label of the control number (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Done: the label of the reference no., the system number (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Control number'**
+  /// **'Reference no.'**
   String get applyDoneControlNumber;
 
-  /// Done: the same for every resident, so nothing reveals that a request will not be listed (ADR 0004, VAWC and CICL; D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Done: the same for every resident, so nothing reveals that a request will not be listed (ADR 0004, VAWC and CICL; D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'The office reviews it at intake. Where your requests stand is shown in My requests. Some requests are discussed only in person at the MSWDO.'**
   String get applyDoneNote;
 
-  /// Done: primary button (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Done: primary button (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Open My requests'**
   String get applyOpenMyRequests;
 
-  /// Done: secondary button (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Done: secondary button (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Back to Tulong'**
   String get applyBackToTulong;
 
-  /// Title of the screen that sends documents to a returned request (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Title of the screen that sends documents to a returned request (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Add documents'**
   String get addDocsTitle;
 
-  /// Add documents: what and the size limit, said before any pick (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Add documents: what and the size limit, said before any pick (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'The office returned this request and needs the documents below. Send a photo (JPEG or PNG) or a PDF of each, up to {limit} MB each.'**
   String addDocsIntro(int limit);
 
-  /// missing_documents state not-sent (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// missing_documents state not-sent (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Not sent yet'**
   String get addDocsStateNotSent;
 
-  /// missing_documents state send-again (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// missing_documents state send-again (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Send it again'**
   String get addDocsStateSendAgain;
 
-  /// A missing_documents state this build does not know (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A missing_documents state this build does not know (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Needed'**
   String get addDocsStateOther;
 
-  /// Add documents: the send button (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Add documents: the send button (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Send documents'**
   String get addDocsSend;
 
-  /// Add documents: send with no file (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Add documents: send with no file (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Add at least one document to send.'**
   String get addDocsNothingChosen;
 
-  /// Add documents: done (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Add documents: done (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Documents sent'**
   String get addDocsDoneTitle;
 
-  /// Add documents, done, when the office names nothing more: what happens next (D-226, D-231). No time is promised (D-37). The Filipino text was written by Claude for D-231 in D-217's terms ("hiling", "tanggapan", "MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Add documents, done, when the office names nothing more: what happens next (D-226, D-231). No time is promised (D-37). The Filipino text was written by Claude for D-231 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "office", "MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'The MSWDO will review what you sent. Until then, your request shows that it is waiting for the office.'**
   String get addDocsDoneMessage;
 
-  /// Add documents: back (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Add documents: back (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Back to the request'**
   String get addDocsBackToRequest;
 
-  /// A 409: the request is no longer returned (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A 409: the request is no longer returned (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'The request has moved on'**
   String get addDocsMovedTitle;
 
-  /// Under addDocsMovedTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Under addDocsMovedTitle (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Nothing was sent. The office is no longer waiting for documents on this request. Open it again to see where it stands.'**
   String get addDocsMovedBody;
 
-  /// Add documents: a send whose answer never came (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Add documents: a send whose answer never came (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'We could not confirm that your documents were received. Sending them again is safe: they will not be added twice. You can also open the request to check.'**
   String get addDocsUnconfirmedBody;
 
-  /// Add documents opened for a request with nothing missing (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Add documents opened for a request with nothing missing (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'The office is not waiting for documents on this request.'**
   String get addDocsNoneNeeded;
 
-  /// A request filed from this app (channel online, D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A request filed from this app (channel online, D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Applied in the app'**
   String get myRequestsChannelOnline;
 
-  /// A request filed at the office (channel office, D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A request filed at the office (channel office, D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Filed at the office'**
   String get myRequestsChannelOffice;
 
-  /// A request imported from the office's old paper records (channel imported, D-227). The Filipino text was written by Claude for D-227 in D-217's terms ("tanggapan"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A request imported from the office's old paper records (channel imported, D-227). The Filipino text was written by Claude for D-227 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("office"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'From the office\'s records'**
   String get myRequestsChannelImported;
 
-  /// An imported request: the control or voucher number printed on the office's old paper records she holds (source_reference, D-227), shown before this system's reference. The Filipino text was written by Claude for D-227 in D-217's terms ("tanggapan"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// An imported request: the control or voucher number printed on the office's old paper records she holds (source_reference, D-227), shown before this system's reference. The Filipino text was written by Claude for D-227 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("office"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Control no. {number}'**
   String myRequestControlNumber(String number);
 
-  /// One imported request: label of this system's own reference number, shown below the control number on her papers (D-227). The Filipino text was written by Claude for D-227 in D-217's terms ("tanggapan"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// One imported request: label of this system's own reference number, shown below the control number on her papers (D-227). The Filipino text was written by Claude for D-227 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("office"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'System reference'**
+  /// **'Reference no.'**
   String get myRequestSystemReference;
 
-  /// One request: label of the channel fact (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// One request: label of the channel fact (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'How it was filed'**
   String get myRequestChannel;
 
-  /// One returned request: the missing documents (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// One returned request: the missing documents (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Documents the office needs'**
   String get myRequestMissingHeading;
 
-  /// One returned request: opens Add documents (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// One returned request: opens Add documents (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Add documents'**
   String get myRequestAddDocuments;
 
-  /// A returned request's document, in the request and in Add documents: heading of the note an officer wrote for the resident about that document (missing_documents[].applicant_note, ADR 0009). The note below it is the office's own words, shown exactly; never the office's remarks. The Filipino text was written by Claude for D-230 in D-217's terms ("tanggapan", "MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A returned request's document, in the request and in Add documents: heading of the note an officer wrote for the resident about that document (missing_documents[].applicant_note, ADR 0009). The note below it is the office's own words, shown exactly; never the office's remarks. The Filipino text was written by Claude for D-230 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("office", "MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'From the MSWDO:'**
   String get myRequestApplicantNoteFrom;
 
-  /// One returned request: label of the date she last sent documents from the app since the office returned it (documents_sent_at, ADR 0009). The Filipino text was written by Claude for D-230 in D-217's terms ("tanggapan", "MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// One returned request: label of the date she last sent documents from the app since the office returned it (documents_sent_at, ADR 0009). The Filipino text was written by Claude for D-230 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("office", "MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Documents sent on'**
   String get myRequestDocumentsSentOn;
 
-  /// The Verified status page: the account link that makes My requests and Apply work (ADR 0004 decision 1, D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// The Verified status page: the account link that makes My requests and Apply work (ADR 0004 decision 1, D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'One more step happens at the office: the MSWDO links your account to your record there, usually when it reviews your ID, or at the counter. Once it has, My requests shows your assistance requests and you can apply for Tulong in the app.'**
+  /// **'One more step happens at the office: the MSWDO links your account to your record there, usually when it reviews your ID, or at the counter. Once it has, My requests shows your Tulong requests and you can apply for Tulong in the app.'**
   String get verifiedLinkNote;
 
-  /// The Verified status page in place of verifiedLinkNote when GET /me said linked_to_office_record is true (D-226). The Filipino text was written by Claude in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// The Verified status page in place of verifiedLinkNote when GET /me said linked_to_office_record is true (D-226). The Filipino text was written by Claude in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Your account is linked to your MSWDO record. My requests shows your assistance requests, and you can apply for Tulong in the app.'**
+  /// **'Your account is linked to your MSWDO record. My requests shows your Tulong requests, and you can apply for Tulong in the app.'**
   String get verifiedLinkedNote;
 
-  /// Verified page: a 'You can now' line (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Verified page: a 'You can now' line (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Apply for Tulong'**
   String get verifiedApplyStep;
 
-  /// Under verifiedApplyStep (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Under verifiedApplyStep (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'From a programme page that offers Apply'**
   String get verifiedApplyStepDetail;
 
-  /// Verified page: a 'You can now' line (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Verified page: a 'You can now' line (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Follow your assistance requests'**
+  /// **'Follow your Tulong requests'**
   String get verifiedRequestsStep;
 
-  /// Under verifiedRequestsStep (D-226). The Filipino text was written by Claude for D-226 in D-217's terms ("hiling", "tanggapan ng MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Under verifiedRequestsStep (D-226). The Filipino text was written by Claude for D-226 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "the MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'In My requests, once the MSWDO has linked your account'**
@@ -2708,25 +2708,25 @@ abstract class AppStrings {
   /// **'The office still needs: {documents}. Send them from the request when you have them.'**
   String addDocsDoneStillNeeded(String documents);
 
-  /// Add documents, done: the value beside a document's name, what file was sent for it (applyFilePhoto or applyFilePdf, then its size) (D-231). Filipino joins the two with the linker "na" ("Litrato na 1.2 MB"). The Filipino text was written by Claude for D-231 in D-217's terms ("hiling", "tanggapan", "MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Add documents, done: the value beside a document's name, what file was sent for it (applyFilePhoto or applyFilePdf, then its size) (D-231). Filipino joins the two with the linker "na" ("Litrato na 1.2 MB"). The Filipino text was written by Claude for D-231 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "office", "MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'{kind}, {size}'**
   String addDocsDoneFile(String kind, String size);
 
-  /// Add documents, done: label of when the API recorded the send (documents_sent_at, ADR 0009), as a Manila date and time (D-231). The Filipino text was written by Claude for D-231 in D-217's terms ("hiling", "tanggapan", "MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Add documents, done: label of when the API recorded the send (documents_sent_at, ADR 0009), as a Manila date and time (D-231). The Filipino text was written by Claude for D-231 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "office", "MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Sent on'**
   String get addDocsDoneSentOn;
 
-  /// Add documents, done: the note under the receipt (D-231). No time is promised (D-37). The Filipino text was written by Claude for D-231 in D-217's terms ("hiling", "tanggapan", "MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Add documents, done: the note under the receipt (D-231). No time is promised (D-37). The Filipino text was written by Claude for D-231 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "office", "MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Open the request any time to see where it stands. If the office needs anything more, the request will say so.'**
   String get addDocsDoneNote;
 
-  /// My Account: the line under Sectors and benefits. A general list of the sectors the page takes applications for, worded so it is never read as the resident's own sectors (D-231). The Filipino text was written by Claude for D-231 in D-217's terms ("hiling", "tanggapan", "MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// My account: the line under Sectors and benefits. A general list of the sectors the page takes applications for, worded so it is never read as the resident's own sectors (D-231). The Filipino text was written by Claude for D-231 in D-217's terms, moved to everyday Taglish in the 6 Dec 2026 standards round ("request", "office", "MSWDO"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Who it can help: senior citizens, PWDs and solo parents'**
@@ -2831,7 +2831,7 @@ abstract class AppStrings {
   /// App lock screen: heading.
   ///
   /// In en, this message translates to:
-  /// **'Taytay LGU IDS is locked'**
+  /// **'Taytay Social Welfare is locked'**
   String get authLockTitle;
 
   /// App lock screen: button that asks for the fingerprint, face or screen lock.
@@ -2849,7 +2849,7 @@ abstract class AppStrings {
   /// App lock screen: why the app is locked.
   ///
   /// In en, this message translates to:
-  /// **'You turned on the app lock, so Taytay LGU IDS asks for your fingerprint, face or screen lock before showing your details again.'**
+  /// **'You turned on the app lock, so Taytay Social Welfare asks for your fingerprint, face or screen lock before showing your details again.'**
   String get authLockExplainIdle;
 
   /// App lock screen: the unlock prompt succeeded.
@@ -2876,10 +2876,10 @@ abstract class AppStrings {
   /// **'Your device could not show the unlock prompt. You can sign out and sign back in instead — nothing is wrong with your account.'**
   String get authLockExplainUnavailable;
 
-  /// Sign-in: the wave header's greeting. The design writes it in Filipino in both languages, like the welcome titles.
+  /// Sign-in: the wave header's greeting. The design wrote it in Filipino for both languages; since the 6 Dec 2026 standards round English mode shows English (the welcome titles stay Filipino in both).
   ///
   /// In en, this message translates to:
-  /// **'Maligayang pagbabalik!'**
+  /// **'Welcome back!'**
   String get authSignInTitle;
 
   /// Sign-in: line under the greeting.
@@ -2891,7 +2891,7 @@ abstract class AppStrings {
   /// Sign-in: words before the Create an account link.
   ///
   /// In en, this message translates to:
-  /// **'Bago rito?'**
+  /// **'New here?'**
   String get authSignInNewHere;
 
   /// Sign-in: bold start of the refusal note; the attempts sentence follows it. Keep the trailing space.
@@ -2999,193 +2999,193 @@ abstract class AppStrings {
   /// Reset code (02-02b): page title.
   ///
   /// In en, this message translates to:
-  /// **'Ilagay ang 6-digit na code'**
+  /// **'Enter the 6-digit code'**
   String get authResetCodeTitle;
 
   /// Reset code: where the code went.
   ///
   /// In en, this message translates to:
-  /// **'Nagpadala kami ng code sa {email}.'**
+  /// **'We sent a code to {email}.'**
   String authResetCodeSubtitle(String email);
 
   /// Reset code: button once the code expired.
   ///
   /// In en, this message translates to:
-  /// **'Magpadala ng bagong code'**
+  /// **'Send a new code'**
   String get authResetSendNewCode;
 
   /// Reset code: main button.
   ///
   /// In en, this message translates to:
-  /// **'I-verify ang code'**
+  /// **'Verify code'**
   String get authResetVerifyCode;
 
   /// Reset code: how long a code lasts and how many tries it allows.
   ///
   /// In en, this message translates to:
-  /// **'Valid ang code nang 10 minuto. May 5 subok ka bawat code.'**
+  /// **'The code is valid for 10 minutes. You have 5 tries per code.'**
   String get authResetCodeRules;
 
   /// Reset flow and too-many-attempts: link back to sign-in.
   ///
   /// In en, this message translates to:
-  /// **'Bumalik sa sign in'**
+  /// **'Back to sign in'**
   String get authResetBackToSignIn;
 
   /// Reset code: bold start of the wrong-code note; keep the trailing space.
   ///
   /// In en, this message translates to:
-  /// **'Mali ang code. '**
+  /// **'Wrong code. '**
   String get authResetWrongTitle;
 
   /// Reset code: tries left on this code.
   ///
   /// In en, this message translates to:
-  /// **'{remaining} sa {total} subok na lang ang natitira.'**
+  /// **'{remaining} of {total} tries left.'**
   String authResetAttemptsLeft(int remaining, int total);
 
   /// Reset code: tries per code when the server named no count.
   ///
   /// In en, this message translates to:
-  /// **'May {total} subok ka bawat code.'**
+  /// **'You have {total} tries per code.'**
   String authResetAttemptsPerCode(int total);
 
   /// Reset code: bold start of the expired note; keep the trailing space.
   ///
   /// In en, this message translates to:
-  /// **'Nag-expire na ang code. '**
+  /// **'The code has expired. '**
   String get authResetExpiredTitle;
 
   /// Reset code: send a new code; tries on it.
   ///
   /// In en, this message translates to:
-  /// **'Magpadala ng bago. May {count} subok ka ulit.'**
+  /// **'Send a new one. You will have {count} tries on it.'**
   String authResetExpiredBody(int count);
 
   /// Reset code: bold start of the service-unavailable note; keep the trailing space.
   ///
   /// In en, this message translates to:
-  /// **'Subukang muli. '**
+  /// **'Try again. '**
   String get authResetUnavailableTitle;
 
   /// Reset code and too-many-attempts: the code service is down. Same words as CodeAttemptView.unavailableCopy.
   ///
   /// In en, this message translates to:
-  /// **'Hindi available ang serbisyo ngayon. Subukang muli.'**
+  /// **'The service is not available right now. Try again.'**
   String get authCodeServiceUnavailable;
 
-  /// Reset code: countdown chip, e.g. 'Mag-e-expire sa 8:42'.
+  /// Reset code: countdown chip, e.g. 'Expires in 8:42'.
   ///
   /// In en, this message translates to:
-  /// **'Mag-e-expire sa {time}'**
+  /// **'Expires in {time}'**
   String authResetExpiresIn(String time);
 
   /// Reset code: resend button when it works.
   ///
   /// In en, this message translates to:
-  /// **'Ipadala muli'**
+  /// **'Resend'**
   String get authResetResend;
 
-  /// Reset code: resend button while waiting, e.g. 'Ipadala muli sa 0:42'.
+  /// Reset code: resend button while waiting, e.g. 'Resend in 0:42'.
   ///
   /// In en, this message translates to:
-  /// **'Ipadala muli sa {time}'**
+  /// **'Resend in {time}'**
   String authResetResendIn(String time);
 
   /// New password: the two passwords differ.
   ///
   /// In en, this message translates to:
-  /// **'Hindi tugma ang password. Pakiulit.'**
+  /// **'The passwords do not match. Type it again.'**
   String get authResetMismatch;
 
   /// New password (02-12): page title.
   ///
   /// In en, this message translates to:
-  /// **'Gumawa ng bagong password'**
+  /// **'Create a new password'**
   String get authResetNewPasswordTitle;
 
   /// New password: whose password, and when it is used.
   ///
   /// In en, this message translates to:
-  /// **'Para sa {email}. Gamitin ito sa susunod mong pag-sign in.'**
+  /// **'For {email}. Use it the next time you sign in.'**
   String authResetNewPasswordSubtitle(String email);
 
   /// New password (link expired) and too-many-attempts: ask for a new code.
   ///
   /// In en, this message translates to:
-  /// **'Humingi ng bagong code'**
+  /// **'Ask for a new code'**
   String get authRequestNewCode;
 
   /// New password: main button.
   ///
   /// In en, this message translates to:
-  /// **'I-save ang password'**
+  /// **'Save password'**
   String get authResetSavePassword;
 
   /// New password: bold start of the save-failure note; keep the trailing space.
   ///
   /// In en, this message translates to:
-  /// **'Hindi pa napalitan ang password. '**
+  /// **'The password was not changed. '**
   String get authResetNotChangedTitle;
 
   /// New password (02-12b): bold start of the expired note; keep the trailing space.
   ///
   /// In en, this message translates to:
-  /// **'Nag-expire na ang reset link mo. '**
+  /// **'Your reset link has expired. '**
   String get authResetLinkExpiredTitle;
 
   /// New password (02-12b): the reset link lasts 15 minutes.
   ///
   /// In en, this message translates to:
-  /// **'Valid lang ito nang 15 minuto. Humingi ng bagong code para makapagpatuloy.'**
+  /// **'It is valid for 15 minutes only. Ask for a new code to continue.'**
   String get authResetLinkExpiredBody;
 
   /// New password: first field label (the star marks it required).
   ///
   /// In en, this message translates to:
-  /// **'Bagong password *'**
+  /// **'New password *'**
   String get authResetNewPasswordLabel;
 
   /// New password: second field label.
   ///
   /// In en, this message translates to:
-  /// **'Ulitin ang bagong password *'**
+  /// **'Repeat the new password *'**
   String get authResetConfirmLabel;
 
   /// New password: the two passwords match.
   ///
   /// In en, this message translates to:
-  /// **'Tugma ang password'**
+  /// **'Passwords match'**
   String get authResetMatched;
 
   /// New password: button that shows the password.
   ///
   /// In en, this message translates to:
-  /// **'Ipakita'**
+  /// **'Show'**
   String get authResetShowPassword;
 
   /// New password: button that hides the password.
   ///
   /// In en, this message translates to:
-  /// **'Itago'**
+  /// **'Hide'**
   String get authResetHidePassword;
 
   /// New password: rule chip, at least 8 characters.
   ///
   /// In en, this message translates to:
-  /// **'Hindi bababa sa 8 character'**
+  /// **'At least 8 characters'**
   String get authResetRuleLength;
 
   /// New password: rule chip, has a number.
   ///
   /// In en, this message translates to:
-  /// **'May numero'**
+  /// **'Has a number'**
   String get authResetRuleDigit;
 
   /// New password: rule chip, has a letter.
   ///
   /// In en, this message translates to:
-  /// **'May letra'**
+  /// **'Has a letter'**
   String get authResetRuleLetter;
 
   /// Screen-reader label for a password rule that is met.
@@ -3203,133 +3203,133 @@ abstract class AppStrings {
   /// New password save failed: no connection.
   ///
   /// In en, this message translates to:
-  /// **'Walang koneksyon. Ikonekta ang telepono at subukang muli.'**
+  /// **'No connection. Connect the phone and try again.'**
   String get authResetFailOffline;
 
   /// New password save failed: rate limited.
   ///
   /// In en, this message translates to:
-  /// **'Masyadong maraming subok. Maghintay nang ilang minuto bago subukang muli.'**
+  /// **'Too many tries. Wait a few minutes before trying again.'**
   String get authResetFailRateLimited;
 
   /// New password save failed: the reset token is no longer valid.
   ///
   /// In en, this message translates to:
-  /// **'Hindi na magagamit ang reset link na ito. Humingi ng bagong code.'**
+  /// **'This reset link can no longer be used. Ask for a new code.'**
   String get authResetFailLinkUsed;
 
   /// New password save failed: the password is too weak.
   ///
   /// In en, this message translates to:
-  /// **'Kailangan ng password na may 8 o higit pang titik, may letra at numero.'**
+  /// **'The password needs 8 or more characters, with a letter and a number.'**
   String get authResetFailWeak;
 
   /// New password save failed: any other reason.
   ///
   /// In en, this message translates to:
-  /// **'Hindi ito natapos ngayon. Subukang muli mamaya.'**
+  /// **'This could not be finished now. Try again later.'**
   String get authResetFailOther;
 
   /// Password updated (02-13): title.
   ///
   /// In en, this message translates to:
-  /// **'Na-update na ang password mo'**
+  /// **'Your password is updated'**
   String get authResetDoneTitle;
 
   /// Password updated: what next.
   ///
   /// In en, this message translates to:
-  /// **'Gamitin ang bagong password sa susunod mong pag-sign in sa Taytay LGUIDS.'**
+  /// **'Use the new password the next time you sign in to Taytay Social Welfare.'**
   String get authResetDoneBody;
 
   /// Password updated: bold start of the security note; keep the trailing space.
   ///
   /// In en, this message translates to:
-  /// **'Para sa iyong seguridad. '**
+  /// **'For your security. '**
   String get authResetDoneSecurityTitle;
 
   /// Password updated: what to do if the resident did not change it.
   ///
   /// In en, this message translates to:
-  /// **'Kung hindi ikaw ang nagpalit ng password, tumawag sa Municipal Hall o pumunta sa MSWDO.'**
+  /// **'If you did not change the password, call the Municipal Hall or go to the MSWDO.'**
   String get authResetDoneSecurityBody;
 
   /// Password updated: main button.
   ///
   /// In en, this message translates to:
-  /// **'Mag-sign in'**
+  /// **'Sign in'**
   String get authResetDoneSignIn;
 
   /// Too many attempts (02-14b): sentence start; the email follows in bold, then a full stop. Keep the trailing space.
   ///
   /// In en, this message translates to:
-  /// **'Puwede ka nang humingi ng bagong code. Ipapadala namin ito sa '**
+  /// **'You can now ask for a new code. We will send it to '**
   String get authHoldLeadReady;
 
   /// Too many attempts (02-14): sentence start; the email follows in bold, then a full stop. Keep the trailing space.
   ///
   /// In en, this message translates to:
-  /// **'Para protektahan ang account mo, pansamantala naming itinigil ang pagpapadala at pag-verify ng code para sa '**
+  /// **'To protect your account, we have paused sending and checking codes for '**
   String get authHoldLeadLocked;
 
   /// Too many attempts: title once the hold is over.
   ///
   /// In en, this message translates to:
-  /// **'Subukan ulit ngayon'**
+  /// **'Try again now'**
   String get authHoldTitleReady;
 
   /// Too many attempts: title while held.
   ///
   /// In en, this message translates to:
-  /// **'Masyadong maraming subok'**
+  /// **'Too many tries'**
   String get authHoldTitleLocked;
 
   /// Too many attempts: line under the title once the hold is over.
   ///
   /// In en, this message translates to:
-  /// **'Puwede na ulit'**
+  /// **'You can try again'**
   String get authHoldSubtitleReady;
 
   /// Too many attempts: line under the title while held.
   ///
   /// In en, this message translates to:
-  /// **'Pansamantalang naka-lock'**
+  /// **'Locked for now'**
   String get authHoldSubtitleLocked;
 
   /// Too many attempts: note heading.
   ///
   /// In en, this message translates to:
-  /// **'Bakit ito nangyari?'**
+  /// **'Why did this happen?'**
   String get authHoldWhyHeading;
 
   /// Too many attempts: why the hold happened.
   ///
   /// In en, this message translates to:
-  /// **'Masyadong maraming maling code o hiling ng bagong code sa maikling oras. Hindi mo kailangang gumawa ng bagong account.'**
+  /// **'Too many wrong codes or requests for a new code in a short time. You do not need to make a new account.'**
   String get authHoldWhyBody;
 
   /// Too many attempts: screen-reader sentence once the wait is over.
   ///
   /// In en, this message translates to:
-  /// **'Tapos na ang paghihintay. 00:00'**
+  /// **'The wait is over. 00:00'**
   String get authHoldSpokenReady;
 
   /// Too many attempts: screen-reader sentence with the time left, e.g. 14:32.
   ///
   /// In en, this message translates to:
-  /// **'Subukang muli sa {time}'**
+  /// **'Try again in {time}'**
   String authHoldSpokenWaiting(String time);
 
   /// Too many attempts: label over the clock once the wait is over.
   ///
   /// In en, this message translates to:
-  /// **'Tapos na ang paghihintay'**
+  /// **'The wait is over'**
   String get authHoldClockReady;
 
   /// Too many attempts: label over the countdown (the time is shown below it).
   ///
   /// In en, this message translates to:
-  /// **'Subukang muli sa'**
+  /// **'Try again in'**
   String get authHoldClockWaiting;
 
   /// Create account: a mobile number that is not 11 digits starting with 09.
@@ -3542,16 +3542,16 @@ abstract class AppStrings {
   /// **'Create account progress'**
   String get authWizardProgressLabel;
 
-  /// Create account, step 1: wave header title, written in Filipino by the design.
+  /// Create account, step 1: wave header title. The design wrote it in Filipino; English mode shows English since the 6 Dec 2026 standards round.
   ///
   /// In en, this message translates to:
-  /// **'Tungkol sa iyo'**
+  /// **'About you'**
   String get authWizardPersonalTitle;
 
-  /// Create account, step 1: subtitle. 'Resident Profile' names a page.
+  /// Create account, step 1: subtitle. 'Resident profile' names a page.
   ///
   /// In en, this message translates to:
-  /// **'Basic details only. You can complete your Resident Profile once your account is verified.'**
+  /// **'Basic details only. You can complete your Resident profile once your account is verified.'**
   String get authWizardPersonalSubtitle;
 
   /// Create account, account step once the account exists.
@@ -3578,10 +3578,10 @@ abstract class AppStrings {
   /// **'You sign in with this email and password. Next we send a 6-digit code to the email.'**
   String get authWizardAccountSubtitle;
 
-  /// Create account, email code expired (02-04b): title, written in Filipino by the design.
+  /// Create account, email code expired (02-04b): title. The design wrote it in Filipino; English mode shows English since the 6 Dec 2026 standards round.
   ///
   /// In en, this message translates to:
-  /// **'Nag-expire na ang code'**
+  /// **'The code has expired'**
   String get authWizardCodeExpiredTitle;
 
   /// Create account, email code expired: subtitle.
@@ -3851,7 +3851,7 @@ abstract class AppStrings {
   /// Create account, review row label.
   ///
   /// In en, this message translates to:
-  /// **'Terms & Privacy Notice'**
+  /// **'Terms & privacy notice'**
   String get authWizardRowTerms;
 
   /// Create account, review: consent recorded.
@@ -4091,7 +4091,7 @@ abstract class AppStrings {
   /// Confirmation body before signing out one other device.
   ///
   /// In en, this message translates to:
-  /// **'That device will be signed out of your Taytay LGU IDS account. Whoever is using it will need a new one-time code sent to your mobile number to sign in again. This device stays signed in.'**
+  /// **'That device will be signed out of your Taytay Social Welfare account. Whoever is using it will need a new one-time code sent to your mobile number to sign in again. This device stays signed in.'**
   String get acctRevokeOneBody;
 
   /// Confirm button: sign out one other device.
@@ -4109,7 +4109,7 @@ abstract class AppStrings {
   /// Confirmation body before signing out every other device.
   ///
   /// In en, this message translates to:
-  /// **'Every other phone, tablet or computer signed in to your Taytay LGU IDS account will be signed out. This device stays signed in. Anyone using the others will need a new one-time code sent to your mobile number.'**
+  /// **'Every other phone, tablet or computer signed in to your Taytay Social Welfare account will be signed out. This device stays signed in. Anyone using the others will need a new one-time code sent to your mobile number.'**
   String get acctRevokeOthersBody;
 
   /// Confirm button: sign out every other device.
@@ -4208,16 +4208,16 @@ abstract class AppStrings {
   /// **'Notifications'**
   String get acctNotifications;
 
-  /// Screen-reader label of the skeleton while My Account loads.
+  /// Screen-reader label of the skeleton while My account loads.
   ///
   /// In en, this message translates to:
   /// **'Loading your account'**
   String get acctLoadingAccount;
 
-  /// Gold button on My Account that opens the digital ID.
+  /// Gold button on My account that opens the digital ID.
   ///
   /// In en, this message translates to:
-  /// **'My Taytay ID'**
+  /// **'Taytay Digital ID'**
   String get acctMyTaytayId;
 
   /// Screen-reader label of the thread's three-dot menu button.
@@ -4319,7 +4319,7 @@ abstract class AppStrings {
   /// Design line under the display name on Edit profile.
   ///
   /// In en, this message translates to:
-  /// **'Legal name changes go through Resident Profile and re-verification.'**
+  /// **'Legal name changes go through Resident profile and re-verification.'**
   String get acctLegalNameNote;
 
   /// Settings row that opens the notification settings.
@@ -4643,16 +4643,16 @@ abstract class AppStrings {
   /// Menu row.
   ///
   /// In en, this message translates to:
-  /// **'Resident Profile'**
+  /// **'Resident profile'**
   String get acctMenuProfile;
 
-  /// Detail under Resident Profile before the record loads.
+  /// Detail under Resident profile before the record loads.
   ///
   /// In en, this message translates to:
   /// **'Name, contact, barangay'**
   String get acctMenuProfileDetail;
 
-  /// Detail under Resident Profile: how much of the profile is filled.
+  /// Detail under Resident profile: how much of the profile is filled.
   ///
   /// In en, this message translates to:
   /// **'{percent}% complete'**
@@ -4889,13 +4889,13 @@ abstract class AppStrings {
   /// Error message when the device list could not be read.
   ///
   /// In en, this message translates to:
-  /// **'We could not reach Taytay LGU IDS to list where your account is signed in. Try again in a moment. Signing out here always ends this device\'s session.'**
+  /// **'We could not reach Taytay Social Welfare to list where your account is signed in. Try again in a moment. Signing out here always ends this device\'s session.'**
   String get acctSignInsErrorBody;
 
   /// Explains the Check my devices button.
   ///
   /// In en, this message translates to:
-  /// **'Check the devices your Taytay LGU IDS account is currently signed in on.'**
+  /// **'Check the devices your Taytay Social Welfare account is currently signed in on.'**
   String get acctCheckDevicesLede;
 
   /// Button.
@@ -5225,7 +5225,7 @@ abstract class AppStrings {
   /// Settings: about card, first paragraph.
   ///
   /// In en, this message translates to:
-  /// **'Taytay LGU IDS is the resident app for the Municipality of Taytay, Rizal. It is published by the municipal government.'**
+  /// **'Taytay Social Welfare is the resident app for the Municipality of Taytay, Rizal. It is published by the municipal government.'**
   String get settingsAboutBody;
 
   /// Settings: about card, second paragraph.
@@ -5537,7 +5537,7 @@ abstract class AppStrings {
   /// Consents page: what closing the account does, shown before the button (D-235).
   ///
   /// In en, this message translates to:
-  /// **'Closing your account takes effect at once, and you cannot sign in to it again. Your name, birth date, contact details, address and profile photo are removed from it, your digital ID is cancelled, and the ID photos and selfies you sent are deleted. Your phones stop getting notices from this app. If you head a household in the app, that household is removed. Records that Taytay LGU offices keep about you, such as your record at the MSWDO office and the requests you filed, stay with those offices. This cannot be undone in the app.'**
+  /// **'Closing your account takes effect at once, and you cannot sign in to it again. Your name, date of birth, contact details, address and profile photo are removed from it, your Taytay Digital ID is cancelled, and the ID photos and selfies you sent are deleted. Your phones stop getting notices from this app. If you head a household in the app, that household is removed. Records that Taytay LGU offices keep about you, such as your record at the MSWDO and the requests you filed, stay with those offices. This cannot be undone in the app.'**
   String get settingsCloseEffects;
 
   /// Consents page: account-closing confirmation title.
@@ -5555,7 +5555,7 @@ abstract class AppStrings {
   /// Consents page: after the account was closed.
   ///
   /// In en, this message translates to:
-  /// **'Your account is closed. You cannot sign in to it again, and your digital ID is cancelled. Records that Taytay LGU offices keep about you stay with them.'**
+  /// **'Your account is closed. You cannot sign in to it again, and your Taytay Digital ID is cancelled. Records that Taytay LGU offices keep about you stay with them.'**
   String get settingsClosed;
 
   /// Consents page: the account was closed by an earlier try.
@@ -6143,7 +6143,7 @@ abstract class AppStrings {
   /// Item under "You can now".
   ///
   /// In en, this message translates to:
-  /// **'Use your Taytay digital ID'**
+  /// **'Use your Taytay Digital ID'**
   String get verifCanUseId;
 
   /// Item detail.
@@ -6155,7 +6155,7 @@ abstract class AppStrings {
   /// Row that opens the resident profile.
   ///
   /// In en, this message translates to:
-  /// **'Complete your Resident Profile'**
+  /// **'Complete your Resident profile'**
   String get verifCompleteProfile;
 
   /// How complete the resident profile is.
@@ -6233,7 +6233,7 @@ abstract class AppStrings {
   /// Gate dialog title.
   ///
   /// In en, this message translates to:
-  /// **'Verify your account to open your digital ID'**
+  /// **'Verify your account to open your Taytay Digital ID'**
   String get verifGateTitleDigitalId;
 
   /// Gate dialog title.
@@ -6257,7 +6257,7 @@ abstract class AppStrings {
   /// First sentence of the gate.
   ///
   /// In en, this message translates to:
-  /// **'Your Taytay digital ID is for verified Taytay residents.'**
+  /// **'Your Taytay Digital ID is for verified Taytay residents.'**
   String get verifGateLeadDigitalId;
 
   /// First sentence of the gate.
@@ -6353,7 +6353,7 @@ abstract class AppStrings {
   /// Why-we-ask: if you decline.
   ///
   /// In en, this message translates to:
-  /// **'You can keep using this app to browse municipal services and announcements. You will not be able to hold a digital ID until Taytay LGU confirms who you are. Programme pages are information only.'**
+  /// **'You can keep using this app to browse municipal services and announcements. You will not be able to hold a Taytay Digital ID until Taytay LGU confirms who you are. Programme pages are information only.'**
   String get verifKycWhyDecline;
 
   /// Form button: saves the draft case, sends nothing.
@@ -6389,7 +6389,7 @@ abstract class AppStrings {
   /// Title of the resident profile and subtitle of its steps.
   ///
   /// In en, this message translates to:
-  /// **'Resident Profile'**
+  /// **'Resident profile'**
   String get verifProfileTitle;
 
   /// Success title.
@@ -6473,7 +6473,7 @@ abstract class AppStrings {
   /// Field label (half-width field).
   ///
   /// In en, this message translates to:
-  /// **'Birthdate'**
+  /// **'Date of birth'**
   String get verifBirthdate;
 
   /// Field label.
@@ -6545,7 +6545,7 @@ abstract class AppStrings {
   /// Review row label.
   ///
   /// In en, this message translates to:
-  /// **'Sex · Birthdate'**
+  /// **'Sex · Date of birth'**
   String get verifSexBirthdate;
 
   /// Review row label: mobile number.
@@ -6911,7 +6911,7 @@ abstract class AppStrings {
   /// Fact line when ready to claim.
   ///
   /// In en, this message translates to:
-  /// **'Bring a valid ID and your reference number.'**
+  /// **'Bring a valid ID and your reference no.'**
   String get issuanceBringId;
 
   /// Label (upper case) over the office's refusal reason.
@@ -7487,13 +7487,13 @@ abstract class AppStrings {
   /// Header of the digital ID page.
   ///
   /// In en, this message translates to:
-  /// **'My Taytay ID'**
+  /// **'Taytay Digital ID'**
   String get digitalIdTitle;
 
   /// Screen-reader label of the loading skeleton.
   ///
   /// In en, this message translates to:
-  /// **'Loading your digital ID'**
+  /// **'Loading your Taytay Digital ID'**
   String get digitalIdLoading;
 
   /// A card in a status this build cannot read.
@@ -7685,7 +7685,7 @@ abstract class AppStrings {
   /// About card fact.
   ///
   /// In en, this message translates to:
-  /// **'It is Taytay\'s own resident card, not a national government ID. The card shows the date it expires.'**
+  /// **'The Taytay Digital ID is Taytay\'s own card, not a national government ID. The card shows the date it expires.'**
   String get digitalIdAboutWhat;
 
   /// About card fact.
@@ -7868,34 +7868,34 @@ abstract class AppStrings {
   /// **'Sending this does not change your household record.'**
   String get hhFixNoChange;
 
-  /// Header title of the resident record when it is opened from Edit profile (not the My Account root). The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Header title of the resident record when it is opened from Edit profile (not the My account root). The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Profile'**
   String get profTitle;
 
-  /// Identity card heading on My Account for a guest. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Identity card heading on My account for a guest. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'You are browsing as a guest'**
   String get profGuestTitle;
 
-  /// Identity card body on My Account for a guest. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Identity card body on My account for a guest. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Sign in with your mobile number to hold your digital ID. Browsing stays open either way. Programme pages are information only.'**
+  /// **'Sign in with your mobile number to hold your Taytay Digital ID. Browsing stays open either way. Programme pages are information only.'**
   String get profGuestBody;
 
-  /// My Account: section heading above the shortcuts, and the identity card heading for an unverified resident whose name is not known. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// My account: section heading above the shortcuts, and the identity card heading for an unverified resident whose name is not known. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Your account'**
   String get profYourAccount;
 
-  /// Identity card body on My Account for a signed-in resident who is not verified. 'Tulong' is the name of the app's assistance section. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Identity card body on My account for a signed-in resident who is not verified. 'Tulong' is the name of the app's assistance section. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Taytay LGU has not confirmed your identity yet. Verifying unlocks your digital ID and applying for Tulong in the app.'**
+  /// **'Taytay LGU has not confirmed your identity yet. Verifying unlocks your Taytay Digital ID and applying for Tulong in the app.'**
   String get profUnverifiedBody;
 
   /// Identity card heading for a verified resident whose first name is not known. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
@@ -7904,13 +7904,13 @@ abstract class AppStrings {
   /// **'Verified resident'**
   String get profVerifiedResident;
 
-  /// My Account: section heading above Privacy and Help rows. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// My account: section heading above Privacy and Help rows. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Privacy and help'**
   String get profSectionPrivacyHelp;
 
-  /// My Account row, and the title of the privacy screen it opens. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// My account row, and the title of the privacy screen it opens. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Privacy and your data'**
@@ -7922,19 +7922,19 @@ abstract class AppStrings {
   /// **'What Taytay LGU holds, why, and your rights over it.'**
   String get profPrivacyRowDetail;
 
-  /// My Account row opening sign-in help. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// My account row opening sign-in help. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Help and support'**
+  /// **'Help & Support'**
   String get profHelpRow;
 
-  /// Detail line under Help and support. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Detail line under Help & Support. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Trouble signing in, and where to get help.'**
   String get profHelpRowDetail;
 
-  /// My Account row opening the document request catalogue. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// My account row opening the document request catalogue. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Request documents'**
@@ -7946,7 +7946,7 @@ abstract class AppStrings {
   /// **'Sending a request needs a verified account'**
   String get profRequestDocumentsNeedsVerified;
 
-  /// My Account row opening the office inbox. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// My account row opening the office inbox. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Message an office'**
@@ -8006,19 +8006,19 @@ abstract class AppStrings {
   /// **'Check my verification'**
   String get profCheckMyVerification;
 
-  /// Verification badge on My Account for a guest. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Verification badge on My account for a guest. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Not signed in'**
   String get profBadgeNotSignedIn;
 
-  /// Verification badge on My Account for a signed-in, unverified resident. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Verification badge on My account for a signed-in, unverified resident. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Not yet verified'**
   String get profBadgeNotVerified;
 
-  /// Verification badge on My Account for a verified resident. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Verification badge on My account for a verified resident. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
   /// **'Verified by Taytay LGU'**
@@ -8273,7 +8273,7 @@ abstract class AppStrings {
   /// Under a barangay the office holds (verified account) on Edit profile. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'To change your barangay, visit the MSWDO office with proof of your new address.'**
+  /// **'To change your barangay, visit the MSWDO with proof of your new address.'**
   String get profBarangayHeldNote;
 
   /// Heading when the API refused a barangay change with BARANGAY_HELD_BY_OFFICE. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
@@ -8285,19 +8285,19 @@ abstract class AppStrings {
   /// Body when the API refused a barangay change. Its second sentence is profBarangayHeldNote. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Your account is verified, so your barangay is changed at the MSWDO office. To change your barangay, visit the MSWDO office with proof of your new address.'**
+  /// **'Your account is verified, so your barangay is changed at the MSWDO. To change your barangay, visit the MSWDO with proof of your new address.'**
   String get profBarangayRefused;
 
-  /// Heading of the office's own registry record on My Account. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Heading of the office's own registry record on My account. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Your record at the MSWDO office'**
+  /// **'Your record at the MSWDO'**
   String get profOfficeRecordTitle;
 
   /// Under the office's record. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'The office keeps this record. If something here is wrong, visit the MSWDO office with your ID.'**
+  /// **'The office keeps this record. If something here is wrong, visit the MSWDO with your ID.'**
   String get profOfficeRecordKeptByOffice;
 
   /// Row label in the office's record. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
@@ -8309,13 +8309,13 @@ abstract class AppStrings {
   /// Row label in the office's record. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Birth date'**
+  /// **'Date of birth'**
   String get profOfficeRecordBirthDate;
 
   /// Value of a row this build cannot name (an unknown sex, a barangay not in the list). Never the raw id. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
   ///
   /// In en, this message translates to:
-  /// **'Ask the MSWDO office'**
+  /// **'Ask the MSWDO'**
   String get profOfficeRecordNotShown;
 
   /// The office's recorded sex, female. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
@@ -9035,7 +9035,7 @@ abstract class AppStrings {
   /// Event page: label of the registration's reference.
   ///
   /// In en, this message translates to:
-  /// **'Reference'**
+  /// **'Reference no.'**
   String get eventsReference;
 
   /// Event page: label of the waitlist position.
@@ -9155,7 +9155,7 @@ abstract class AppStrings {
   /// Registration blocked: a place is held.
   ///
   /// In en, this message translates to:
-  /// **'Taytay LGU has your place for this event. Your reference is on the event page.'**
+  /// **'Taytay LGU has your place for this event. Your reference no. is on the event page.'**
   String get eventsBlockedAlreadyBody;
 
   /// Registration: button back to the event page.
@@ -9329,7 +9329,7 @@ abstract class AppStrings {
   /// Registration outcome: a place is held. English is registrationHeldCopy.
   ///
   /// In en, this message translates to:
-  /// **'Taytay LGU has your place. Quote your reference at the door.'**
+  /// **'Taytay LGU has your place. Quote your reference no. at the door.'**
   String get eventsOutcomeRegisteredBody;
 
   /// Registration outcome: waitlisted.
@@ -9836,10 +9836,10 @@ abstract class AppStrings {
   /// **'Office hours'**
   String get dirFactHours;
 
-  /// Office page: fact label for the phone number.
+  /// Office page: fact label for the office's contact number.
   ///
   /// In en, this message translates to:
-  /// **'Phone'**
+  /// **'Contact number'**
   String get dirFactPhone;
 
   /// Office page: fact label for the email address.
@@ -9968,10 +9968,10 @@ abstract class AppStrings {
   /// **'Message sent'**
   String get dirMessageSentTitle;
 
-  /// Message sent: what happens next. Names the My Account > Messages screen.
+  /// Message sent: what happens next. Names the My account > Messages screen.
   ///
   /// In en, this message translates to:
-  /// **'We\'ll notify you, and the conversation is saved in My Account › Messages.'**
+  /// **'We\'ll notify you, and the conversation is saved in My account › Messages.'**
   String get dirMessageSentBody;
 
   /// Message sent: primary button.
@@ -10025,13 +10025,13 @@ abstract class AppStrings {
   /// Tulong: note under a list where no page takes applications in the app.
   ///
   /// In en, this message translates to:
-  /// **'Information on municipal programmes. These are information pages, not applications.'**
+  /// **'Information on municipal programmes. These are information pages; they do not take Tulong requests.'**
   String get tulongNoteInformationOnly;
 
   /// Tulong: note under a list where at least one page takes applications.
   ///
   /// In en, this message translates to:
-  /// **'Information on municipal programmes. Some pages also take applications in the app: open a page to see whether it does.'**
+  /// **'Information on municipal programmes. Some pages also take Tulong requests in the app: open a page to see whether it does.'**
   String get tulongNoteSomeApply;
 
   /// Tulong: heading of the note over a list a refresh could not replace.
@@ -10205,7 +10205,7 @@ abstract class AppStrings {
   /// Programme page: Call pressed with no number.
   ///
   /// In en, this message translates to:
-  /// **'This office has not published a phone number.'**
+  /// **'This office has not published a contact number.'**
   String get tulongNoPhone;
 
   /// Programme page: the dialler could not be opened.
@@ -10529,7 +10529,7 @@ abstract class AppStrings {
   /// Failure message: BARANGAY_HELD_BY_OFFICE (D-235). Same sentence as BarangayLock.refused in the account feature.
   ///
   /// In en, this message translates to:
-  /// **'Your account is verified, so your barangay is changed at the MSWDO office. To change your barangay, visit the MSWDO office with proof of your new address.'**
+  /// **'Your account is verified, so your barangay is changed at the MSWDO. To change your barangay, visit the MSWDO with proof of your new address.'**
   String get coreFailureBarangayHeldByOffice;
 
   /// Failure message: RATE_LIMITED with a Retry-After the server gave. Without one, failureRateLimited is used.
@@ -10607,7 +10607,7 @@ abstract class AppStrings {
   /// A deep link asked the app to perform an action (submit, cancel, approve...). Refused.
   ///
   /// In en, this message translates to:
-  /// **'That link tried to do something on your behalf. Taytay LGU IDS never acts from a link — open the item and choose for yourself.'**
+  /// **'That link tried to do something on your behalf. Taytay Social Welfare never acts from a link — open the item and choose for yourself.'**
   String get coreDeepLinkActionRefused;
 
   /// Header of the screen shown for a route the app does not have.
@@ -10634,10 +10634,10 @@ abstract class AppStrings {
   /// **'Confirm it is you before turning on the app lock'**
   String get coreAppLockEnableReason;
 
-  /// Line the OS prints on its fingerprint/face/screen-lock prompt to unlock the app. 'Taytay LGU IDS' is the app's name.
+  /// Line the OS prints on its fingerprint/face/screen-lock prompt to unlock the app. 'Taytay Social Welfare' is the app's name.
   ///
   /// In en, this message translates to:
-  /// **'Unlock Taytay LGU IDS'**
+  /// **'Unlock Taytay Social Welfare'**
   String get coreAppLockUnlockReason;
 
   /// Screen-reader name of the official municipal seal (header, digital ID).
@@ -10679,7 +10679,7 @@ abstract class AppStrings {
   /// Selfie consent dialog: what is collected and why (RA 10173 informed consent). Legal wording: meaning must stay exact.
   ///
   /// In en, this message translates to:
-  /// **'A selfie: a photo of your face. Taytay LGU staff compare it with the photo on your ID to confirm that this account is yours, and it is the photo on your Taytay digital ID once you are verified. A photo of a face used to confirm who someone is counts as biometric data, so the app asks for your consent before the camera opens.'**
+  /// **'A selfie: a photo of your face. Taytay LGU staff compare it with the photo on your ID to confirm that this account is yours, and it is the photo on your Taytay Digital ID once you are verified. A photo of a face used to confirm who someone is counts as biometric data, so the app asks for your consent before the camera opens.'**
   String get sharedBiometricWhat;
 
   /// Selfie consent dialog: heading over the consent text the LGU published.
@@ -10757,7 +10757,7 @@ abstract class AppStrings {
   /// In-person verification note: the office's phone number.
   ///
   /// In en, this message translates to:
-  /// **'Phone: {phone}'**
+  /// **'Contact number: {phone}'**
   String sharedBiometricInPersonPhone(String phone);
 
   /// Note heading after the resident declined the selfie consent.
@@ -10799,7 +10799,7 @@ abstract class AppStrings {
   /// Privacy controls: what withdrawing the selfie consent does, shown before the button (NPC Circular 2023-04). Legal wording: meaning must stay exact.
   ///
   /// In en, this message translates to:
-  /// **'Withdrawing erases every selfie you sent, in the same moment. A verification request still waiting for review then needs a new selfie before staff can approve it, and a Taytay digital ID loses its photo. What was already done stays as it is: a withdrawal is not backdated.'**
+  /// **'Withdrawing erases every selfie you sent, in the same moment. A verification request still waiting for review then needs a new selfie before staff can approve it, and a Taytay Digital ID loses its photo. What was already done stays as it is: a withdrawal is not backdated.'**
   String get sharedBiometricWithdrawEffects;
 
   /// Privacy controls: button that opens the withdrawal confirmation.

@@ -9,7 +9,7 @@ class AppStringsFil extends AppStrings {
   AppStringsFil([String locale = 'fil']) : super(locale);
 
   @override
-  String get appTitle => 'Taytay LGU IDS';
+  String get appTitle => 'Taytay Social Welfare';
 
   @override
   String get navHome => 'Home';
@@ -24,10 +24,10 @@ class AppStringsFil extends AppStrings {
   String get navTulong => 'Tulong';
 
   @override
-  String get navProfile => 'Aking Account';
+  String get navProfile => 'Aking account';
 
   @override
-  String get actionTryAgain => 'Subukang muli';
+  String get actionTryAgain => 'Subukan ulit';
 
   @override
   String get actionRefresh => 'I-refresh';
@@ -45,7 +45,7 @@ class AppStringsFil extends AppStrings {
   String get actionSignOut => 'Mag-sign out';
 
   @override
-  String get actionTrySendingAgain => 'Subukang ipadala muli';
+  String get actionTrySendingAgain => 'Subukang ipadala ulit';
 
   @override
   String get networkUnreachableTitle => 'Hindi maabot ang Taytay LGU';
@@ -64,11 +64,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get unsentResendSafe =>
-      'Ligtas itong ipadala muli: hindi ito maisusumite nang dalawang beses.';
+      'Ligtas itong ipadala ulit: hindi ito maisusumite nang dalawang beses.';
 
   @override
   String staleContentMessage(String timestamp) {
-    return 'Ipinapakita ang na-save noong $timestamp. Maaaring nagbago na ito.';
+    return 'Ipinapakita ang na-save noong $timestamp. Puwedeng nagbago na ito.';
   }
 
   @override
@@ -76,11 +76,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get failureFileType =>
-      'Hindi maipapadala ang ganitong uri ng file. Subukan ang larawan o PDF.';
+      'Hindi maipapadala ang ganitong uri ng file. Subukan ang photo o PDF.';
 
   @override
   String get failureRateLimited =>
-      'Masyadong maraming subok. Maghintay saglit at subukang muli.';
+      'Masyadong maraming subok. Maghintay saglit at subukan ulit.';
 
   @override
   String get a11yLoading => 'Naglo-load';
@@ -111,14 +111,14 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get updateRequiredBody =>
-      'Hindi na suportado ang bersyong ito ng Taytay LGU app. Paki-update ito mula sa iyong app store, pagkatapos ay buksan itong muli.';
+      'Hindi na suportado ang bersyong ito ng Taytay Social Welfare app. Paki-update ito mula sa iyong app store, pagkatapos ay buksan ito ulit.';
 
   @override
   String get maintenanceTitle => 'May maintenance ang sistema ng LGU';
 
   @override
   String get maintenanceBody =>
-      'Ligtas ang iyong account at mga hiling. Maaari ka pa ring tumingin ng mga serbisyo at programa habang nangyayari ito. Pakisubukang muli mamaya.';
+      'Ligtas ang iyong account at mga request. Puwede ka pa ring tumingin ng mga serbisyo at programa habang nangyayari ito. Pakisubukan ulit mamaya.';
 
   @override
   String get blockingNoticeSupport => 'Kung kailangan mo ng tulong ngayon';
@@ -129,47 +129,46 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get signInCodeNotAccepted =>
-      'Hindi gumana ang code na iyon. Pakisuri ang code at subukang muli, o humingi ng bago.';
+      'Hindi gumana ang code na iyon. Pakisuri ang code at subukan ulit, o humingi ng bago.';
 
   @override
   String get signInTooManyAttempts =>
-      'Masyadong maraming subok. Maghintay muna nang kaunti bago subukang muli.';
+      'Masyadong maraming subok. Maghintay muna nang kaunti bago subukan ulit.';
 
   @override
   String get signInOffline =>
-      'Mukhang wala kang koneksyon. Pakisuri ang iyong internet at subukang muli.';
+      'Mukhang wala kang koneksyon. Pakisuri ang iyong internet at subukan ulit.';
 
   @override
-  String get signInTimedOut => 'Masyadong natagalan iyon. Pakisubukang muli.';
+  String get signInTimedOut => 'Masyadong natagalan iyon. Pakisubukan ulit.';
 
   @override
   String get signInServiceUnavailable =>
-      'Pansamantalang hindi available ang pag-sign in. Pakisubukang muli mamaya.';
+      'Pansamantalang hindi available ang pag-sign in. Pakisubukan ulit mamaya.';
 
   @override
   String get signInUnexpected =>
-      'May hindi inaasahang naganap. Pakisubukang muli, o pumunta sa munisipyo ng Taytay kung magpapatuloy ito.';
+      'May hindi inaasahang naganap. Pakisubukan ulit, o pumunta sa munisipyo ng Taytay kung magpapatuloy ito.';
 
   @override
   String uploadRefusedTooLarge(int actual, int limit) {
-    return 'Ang file na iyon ay $actual MB. Hanggang $limit MB lang ang tinatanggap ng Taytay LGU. Karaniwang sapat na maliit ang larawang kinunan sa app na ito.';
+    return 'Ang file na iyon ay $actual MB. Hanggang $limit MB lang ang tinatanggap ng Taytay LGU. Karaniwang sapat na maliit ang photo na kinunan sa app na ito.';
   }
 
   @override
   String get uploadRefusedType =>
-      'Larawan lamang (JPEG o PNG) o PDF ang tinatanggap ng Taytay LGU. Kunan ng larawan ang dokumento kung nasa papel ito.';
+      'Photo lamang (JPEG o PNG) o PDF ang tinatanggap ng Taytay LGU. Kunan ng photo ang dokumento kung nasa papel ito.';
 
   @override
   String get uploadRefusedEmpty =>
-      'Walang laman ang file na iyon. Piliin itong muli, o kunan na lang ng larawan ang dokumento.';
+      'Walang laman ang file na iyon. Piliin ito ulit, o kunan na lang ng photo ang dokumento.';
 
   @override
   String get uploadRefusedUnreadable =>
-      'Hindi mabasa ang file na iyon bilang larawan o PDF. Kunan na lang ng larawan ang dokumento.';
+      'Hindi mabasa ang file na iyon bilang photo o PDF. Kunan na lang ng photo ang dokumento.';
 
   @override
-  String get onboardingOfficeTitle =>
-      'Ginagawa ang account sa tanggapan ng MSWDO';
+  String get onboardingOfficeTitle => 'Ginagawa ang account sa MSWDO';
 
   @override
   String get onboardingOfficeBody =>
@@ -177,7 +176,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String onboardingOfficeContact(String email, String phone) {
-    return 'Magtanong sa tanggapan: $email · $phone';
+    return 'Magtanong sa office: $email · $phone';
   }
 
   @override
@@ -185,7 +184,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get correctionNotByMessage =>
-      'Hindi ito maitatama sa pamamagitan ng mensahe — dalhin ang dokumento sa tanggapan ng MSWDO, o i-upload itong muli kapag hiniling ng tanggapan.';
+      'Hindi ito maitatama sa pamamagitan ng mensahe — dalhin ang dokumento sa MSWDO, o i-upload ito ulit kapag hiniling ng office.';
 
   @override
   String get fieldFirstName => 'Pangalan';
@@ -200,7 +199,7 @@ class AppStringsFil extends AppStrings {
   String get fieldSuffix => 'Suffix (Jr., III)';
 
   @override
-  String get fieldBirthDate => 'Petsa ng kapanganakan';
+  String get fieldBirthDate => 'Date of birth';
 
   @override
   String get fieldSex => 'Kasarian';
@@ -228,14 +227,14 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get sessionEndedBody =>
-      'Para sa iyong seguridad, ini-sign out ka ng Taytay LGU IDS sa device na ito. Nangyayari ito pagkatapos ng ilang panahon, o kapag tinapos ng LGU ang isang session.';
+      'Para sa iyong seguridad, ini-sign out ka ng Taytay Social Welfare sa device na ito. Nangyayari ito pagkatapos ng ilang panahon, o kapag tinapos ng LGU ang isang session.';
 
   @override
   String get sessionEndedUnsent =>
-      'Nasa tanggapan na ang anumang naipadala mo na. Ang anumang na-type mo ngunit hindi pa naipapadala ay hindi itinatago sa teleponong ito — kakailanganin mong ilagay itong muli.';
+      'Nasa office na ang anumang naipadala mo na. Ang anumang na-type mo ngunit hindi pa naipapadala ay hindi itinatago sa teleponong ito — kakailanganin mong ilagay ito ulit.';
 
   @override
-  String get sessionEndedSignInAgain => 'Mag-sign in muli';
+  String get sessionEndedSignInAgain => 'Mag-sign in ulit';
 
   @override
   String get signInNoticeExpired =>
@@ -254,7 +253,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get profileSectionAccountExplanation =>
-      'Maaari mong baguhin ang mga ito nang mag-isa. Ito ang paraan ng pakikipag-ugnayan sa iyo ng Taytay LGU.';
+      'Puwede mong baguhin ang mga ito nang mag-isa. Ito ang paraan ng pakikipag-ugnayan sa iyo ng Taytay LGU.';
 
   @override
   String get profileSectionLguTitle => 'Kumpirmado ng Taytay LGU';
@@ -279,7 +278,7 @@ class AppStringsFil extends AppStrings {
   String get profileFieldFullName => 'Buong pangalan';
 
   @override
-  String get profileFieldBirthDate => 'Petsa ng kapanganakan';
+  String get profileFieldBirthDate => 'Date of birth';
 
   @override
   String get profileFieldSex => 'Kasarian';
@@ -296,7 +295,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get profileHintEmailAddress =>
-      'Opsyonal. Ginagamit para sa kopya ng mga ipinapadala sa iyo ng LGU.';
+      'Optional. Ginagamit para sa kopya ng mga ipinapadala sa iyo ng LGU.';
 
   @override
   String get profileHintStreetAddress =>
@@ -304,7 +303,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get profileHintPurokOrSitio =>
-      'Opsyonal. Ang purok o sitio sa loob ng iyong barangay, kung mayroon.';
+      'Optional. Ang purok o sitio sa loob ng iyong barangay, kung mayroon.';
 
   @override
   String get profileHintFullName =>
@@ -316,11 +315,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get profileHintBarangay =>
-      'Batayan kung aling tanggapan ng barangay ang naglilingkod sa iyo.';
+      'Batayan kung aling office ng barangay ang naglilingkod sa iyo.';
 
   @override
   String profileFieldOptionalSuffix(String label) {
-    return '$label (opsyonal)';
+    return '$label (optional)';
   }
 
   @override
@@ -394,7 +393,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get validateConfirmDetails =>
-      'Kumpirmahin na ito ang iyong mga detalye bago magpatuloy, para maitala ito ng tanggapan sa tamang rekord.';
+      'Kumpirmahin na ito ang iyong mga detalye bago magpatuloy, para maitala ito ng office sa tamang rekord.';
 
   @override
   String get validateNarrativeMissing =>
@@ -402,7 +401,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String validateNarrativeTooLong(int limit) {
-    return 'Paikliin ito sa $limit karakter o mas maikli. Maaaring humingi ng mas detalyadong paliwanag ang tanggapan mamaya.';
+    return 'Paikliin ito sa $limit karakter o mas maikli. Puwedeng humingi ng mas detalyadong paliwanag ang office mamaya.';
   }
 
   @override
@@ -457,7 +456,7 @@ class AppStringsFil extends AppStrings {
   String get capabilityReadNews => 'Basahin ang mga anunsyo ng Taytay';
 
   @override
-  String get capabilityBrowseEvents => 'Tingnan ang mga kaganapan ng LGU';
+  String get capabilityBrowseEvents => 'Tingnan ang mga event ng LGU';
 
   @override
   String get capabilityManageAccount => 'Pamahalaan ang iyong account';
@@ -473,15 +472,14 @@ class AppStringsFil extends AppStrings {
   String get capabilityBrowsePrograms => 'Tingnan ang mga programang pantulong';
 
   @override
-  String get capabilityCompleteVerification =>
-      'I-verify ang iyong pagkakakilanlan';
+  String get capabilityCompleteVerification => 'I-verify ang iyong ID';
 
   @override
-  String get capabilityHoldDigitalId => 'Magkaroon ng iyong Taytay digital ID';
+  String get capabilityHoldDigitalId => 'Magkaroon ng iyong Taytay Digital ID';
 
   @override
   String get capabilityTrackAssistanceRequests =>
-      'Subaybayan ang iyong mga hiling na tulong';
+      'Subaybayan ang iyong mga Tulong request';
 
   @override
   String get capabilityApplyForAssistance =>
@@ -505,7 +503,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get gateSignInRegisterForEvent =>
-      'Kailangan mo ng Taytay LGU account para makarehistro sa kaganapang ito.';
+      'Kailangan mo ng Taytay LGU account para makarehistro sa event na ito.';
 
   @override
   String get gateSignInSaveService =>
@@ -521,11 +519,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get gateSignInViewDigitalId =>
-      'Kailangan mo ng Taytay LGU account para buksan ang iyong digital ID.';
+      'Kailangan mo ng Taytay LGU account para buksan ang iyong Taytay Digital ID.';
 
   @override
   String get gateSignInMessageOffice =>
-      'Kailangan mo ng Taytay LGU account para magmensahe sa mga tanggapan.';
+      'Kailangan mo ng Taytay LGU account para magmensahe sa mga office.';
 
   @override
   String get gateSignInTrailer =>
@@ -541,7 +539,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get gateVerifyRegisterForEvent =>
-      'Kailangang kumpirmahin ng Taytay LGU kung sino ka bago ka makarehistro sa kaganapang ito.';
+      'Kailangang kumpirmahin ng Taytay LGU kung sino ka bago ka makarehistro sa event na ito.';
 
   @override
   String get gateVerifySaveService =>
@@ -557,20 +555,20 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get gateVerifyViewDigitalId =>
-      'Kailangang kumpirmahin ng Taytay LGU kung sino ka bago mo buksan ang iyong digital ID.';
+      'Kailangang kumpirmahin ng Taytay LGU kung sino ka bago mo buksan ang iyong Taytay Digital ID.';
 
   @override
   String get gateVerifyMessageOffice =>
-      'Kailangang kumpirmahin ng Taytay LGU kung sino ka bago ka magmensahe sa mga tanggapan.';
+      'Kailangang kumpirmahin ng Taytay LGU kung sino ka bago ka magmensahe sa mga office.';
 
   @override
   String get gateVerifyTrailer => 'Isang beses lang ang verification.';
 
   @override
-  String get documentSourceCamera => 'Kumuha ng larawan';
+  String get documentSourceCamera => 'Kumuha ng photo';
 
   @override
-  String get documentSourceGallery => 'Pumili ng larawan';
+  String get documentSourceGallery => 'Pumili ng photo';
 
   @override
   String get documentSourceFile => 'Pumili ng file';
@@ -584,7 +582,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get capabilityExplainNeedsVerification =>
-      'Kailangang kumpirmahin ng Taytay LGU ang iyong pagkakakilanlan bago mo ito magamit.';
+      'Kailangang kumpirmahin ng Taytay LGU ang iyong ID bago mo ito magamit.';
 
   @override
   String get capabilityExplainNotYetAvailable =>
@@ -603,7 +601,7 @@ class AppStringsFil extends AppStrings {
   String get gateActionSignIn => 'Mag-sign in';
 
   @override
-  String get gateActionVerify => 'I-verify ang aking pagkakakilanlan';
+  String get gateActionVerify => 'I-verify ang aking ID';
 
   @override
   String get gateActionSeeAvailable => 'Tingnan kung ano ang available';
@@ -629,7 +627,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get gateSheetSignInPrivacy =>
-      'Bukas sa lahat ang pagtingin — maaari kang magbasa nang walang account.';
+      'Bukas sa lahat ang pagtingin — puwede kang magbasa nang walang account.';
 
   @override
   String get gateSheetSignInAction => 'Mag-sign in';
@@ -641,11 +639,11 @@ class AppStringsFil extends AppStrings {
   String get gateSheetKeepBrowsing => 'Magpatuloy sa pagtingin';
 
   @override
-  String get gateSheetVerifyTitle => 'I-verify ang iyong pagkakakilanlan';
+  String get gateSheetVerifyTitle => 'I-verify ang iyong ID';
 
   @override
   String get gateSheetVerifyPrivacy =>
-      'Ang hinihingi lang ng LGU ay ang kailangan para kumpirmahin ang iyong pagkakakilanlan at paninirahan, at sinasabi nila kung bakit.';
+      'Ang hinihingi lang ng LGU ay ang kailangan para kumpirmahin ang iyong ID at paninirahan, at sinasabi nila kung bakit.';
 
   @override
   String get gateSheetStartVerification => 'Simulan ang verification';
@@ -660,27 +658,27 @@ class AppStringsFil extends AppStrings {
   String get verifyActionContinue => 'Ipagpatuloy ang verification';
 
   @override
-  String get verifyActionFixResend => 'Ayusin at ipadala muli';
+  String get verifyActionFixResend => 'Ayusin at ipadala ulit';
 
   @override
-  String get verifyActionTryAgain => 'Subukang muli';
+  String get verifyActionTryAgain => 'Subukan ulit';
 
   @override
   String get homeVerifiedTitle => 'Verified ka na';
 
   @override
   String get homeVerifiedBody =>
-      'Bukas na sa iyo ang iyong Taytay digital ID at mga aplikasyon sa serbisyo.';
+      'Bukas na sa iyo ang iyong Taytay Digital ID at mga aplikasyon sa serbisyo.';
 
   @override
   String get homeOneStepTitle => 'Isang hakbang na lang';
 
   @override
   String get homeOneStepBody =>
-      'I-verify ang iyong pagkakakilanlan sa Taytay LGU para mabuksan ang iyong digital ID at mga aplikasyon sa serbisyo.';
+      'I-verify ang iyong ID sa Taytay LGU para mabuksan ang iyong Taytay Digital ID at mga aplikasyon sa serbisyo.';
 
   @override
-  String get homeOpenDigitalId => 'Buksan ang aking digital ID';
+  String get homeOpenDigitalId => 'Buksan ang aking Taytay Digital ID';
 
   @override
   String get homeCheckStatus => 'Tingnan ang aking status';
@@ -828,29 +826,29 @@ class AppStringsFil extends AppStrings {
   String get serviceCategoryTrabaho => 'Trabaho';
 
   @override
-  String get serviceCategoryIds => 'Pagkakakilanlan';
+  String get serviceCategoryIds => 'Mga ID';
 
   @override
   String get serviceCategoryNational => 'Mga serbisyong pambansa';
 
   @override
   String uploadRefusedTooLargeUnknown(int limit) {
-    return 'Masyadong malaki ang file na iyon. Hanggang $limit MB lang ang tinatanggap ng Taytay LGU. Karaniwang sapat na maliit ang larawang kinunan sa app na ito.';
+    return 'Masyadong malaki ang file na iyon. Hanggang $limit MB lang ang tinatanggap ng Taytay LGU. Karaniwang sapat na maliit ang photo na kinunan sa app na ito.';
   }
 
   @override
-  String get intentResumedLikePost => 'Maaari mo nang i-like ang post na ito.';
+  String get intentResumedLikePost => 'Puwede mo nang i-like ang post na ito.';
 
   @override
-  String get intentResumedCommentOnPost => 'Maaari ka nang magkomento.';
+  String get intentResumedCommentOnPost => 'Puwede ka nang magkomento.';
 
   @override
   String get intentResumedRegisterForEvent =>
-      'Maaari ka nang magrehistro sa kaganapang ito.';
+      'Puwede ka nang magrehistro sa event na ito.';
 
   @override
   String get intentResumedSaveService =>
-      'Maaari mo nang i-save ang serbisyong ito.';
+      'Puwede mo nang i-save ang serbisyong ito.';
 
   @override
   String get intentResumedManageNotifications =>
@@ -858,15 +856,15 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get intentResumedApplyForService =>
-      'Maaari ka nang mag-apply sa serbisyong ito.';
+      'Puwede ka nang mag-apply sa serbisyong ito.';
 
   @override
   String get intentResumedViewDigitalId =>
-      'Maaari mo nang buksan ang iyong digital ID.';
+      'Puwede mo nang buksan ang iyong Taytay Digital ID.';
 
   @override
   String get intentResumedMessageOffice =>
-      'Maaari ka nang magmensahe sa mga tanggapan.';
+      'Puwede ka nang magmensahe sa mga office.';
 
   @override
   String get welcomeSkip => 'Laktawan';
@@ -882,7 +880,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get welcomeGuestNote =>
-      'Maaari mong tingnan ang mga serbisyo ng munisipyo nang walang account.';
+      'Puwede mong tingnan ang mga serbisyo ng munisipyo nang walang account.';
 
   @override
   String welcomeStep(int current, int total) {
@@ -916,21 +914,21 @@ class AppStringsFil extends AppStrings {
   String get welcomeServicesTag => 'Munisipyo ng Taytay';
 
   @override
-  String get welcomeServicesCredit =>
-      'Larawan: Ramon FVelasquez · CC BY-SA 3.0';
+  String get welcomeServicesCredit => 'Photo: Ramon FVelasquez · CC BY-SA 3.0';
 
   @override
-  String get welcomeIdEyebrow => 'Ang iyong Taytay ID, nasa telepono mo';
+  String get welcomeIdEyebrow =>
+      'Ang iyong Taytay Digital ID, nasa telepono mo';
 
   @override
-  String get welcomeIdTitle => 'Ang Taytay ID mo,\nnasa phone mo na.';
+  String get welcomeIdTitle => 'Ang Taytay Digital ID mo,\nnasa phone mo na.';
 
   @override
   String get welcomeIdBody =>
-      'Mag-apply at dalhin ang digital ID ng Munisipalidad ng Taytay nang hindi pumipila sa munisipyo.';
+      'Mag-apply at dalhin ang iyong Taytay Digital ID nang hindi pumipila sa munisipyo.';
 
   @override
-  String get welcomeIdChipDigital => 'Digital na ID';
+  String get welcomeIdChipDigital => 'Digital ID';
 
   @override
   String get welcomeIdChipQueue => 'Walang pila';
@@ -940,7 +938,7 @@ class AppStringsFil extends AppStrings {
       'Taytay Tiangge · Kabisera ng kasuotan at woodcraft';
 
   @override
-  String get welcomeIdCredit => 'Larawan: Ralff Nestor Nacor · CC BY-SA 4.0';
+  String get welcomeIdCredit => 'Photo: Ralff Nestor Nacor · CC BY-SA 4.0';
 
   @override
   String get welcomePrivacyEyebrow => 'Ikaw ang pipili ng ibabahagi mo';
@@ -956,7 +954,7 @@ class AppStringsFil extends AppStrings {
   String get welcomePrivacyTag => 'Parokya ni San Juan Bautista';
 
   @override
-  String get welcomePrivacyCredit => 'Larawan: Urbanroamer · CC BY-SA 3.0';
+  String get welcomePrivacyCredit => 'Photo: Urbanroamer · CC BY-SA 3.0';
 
   @override
   String verificationReviewRange(int min, int max) {
@@ -984,33 +982,33 @@ class AppStringsFil extends AppStrings {
   }
 
   @override
-  String get myRequestsTitle => 'Aking mga hiling';
+  String get myRequestsTitle => 'Aking mga request';
 
   @override
-  String get myRequestsSubtitle => 'Mga hiling na tulong na naisampa sa MSWDO';
+  String get myRequestsSubtitle => 'Mga Tulong request mo sa MSWDO';
 
   @override
   String get myRequestsInPerson =>
-      'May mga hiling na pinag-uusapan lamang nang personal sa tanggapan ng MSWDO.';
+      'May mga request na pinag-uusapan lamang nang personal sa MSWDO.';
 
   @override
-  String get myRequestsEmptyTitle => 'Walang hiling na maipapakita';
+  String get myRequestsEmptyTitle => 'Walang request na maipapakita';
 
   @override
   String get myRequestsEmptyMessage =>
-      'Walang hiling na naisampa sa tanggapan ang ipinapakita rito.';
+      'Walang request na naisampa sa office ang ipinapakita rito.';
 
   @override
-  String get myRequestsLoading => 'Kinukuha ang iyong mga hiling';
+  String get myRequestsLoading => 'Kinukuha ang iyong mga request';
 
   @override
-  String get myRequestsShowOlder => 'Ipakita ang mas lumang mga hiling';
+  String get myRequestsShowOlder => 'Ipakita ang mas lumang mga request';
 
   @override
   String get myRequestsLoadingMore => 'Kinukuha…';
 
   @override
-  String get myRequestsMoreFailed => 'Hindi nakuha ang iba pa. Subukang muli';
+  String get myRequestsMoreFailed => 'Hindi nakuha ang iba pa. Subukan ulit';
 
   @override
   String myRequestsFiled(String date) {
@@ -1018,7 +1016,7 @@ class AppStringsFil extends AppStrings {
   }
 
   @override
-  String get myRequestsUnnamedProgramme => 'Hiling na tulong';
+  String get myRequestsUnnamedProgramme => 'Tulong request';
 
   @override
   String get assistanceStageReceived => 'Natanggap';
@@ -1057,10 +1055,10 @@ class AppStringsFil extends AppStrings {
   String get assistanceStageUpdated => 'Katayuan: may update';
 
   @override
-  String get myRequestDetailTitle => 'Hiling na tulong';
+  String get myRequestDetailTitle => 'Tulong request';
 
   @override
-  String get myRequestReference => 'Numero ng reperensiya';
+  String get myRequestReference => 'Reference no.';
 
   @override
   String get myRequestFiledOn => 'Petsa ng pagsampa';
@@ -1081,31 +1079,31 @@ class AppStringsFil extends AppStrings {
   String get myRequestReleasedOn => 'Naibigay noong';
 
   @override
-  String get myRequestLoading => 'Kinukuha ang hiling';
+  String get myRequestLoading => 'Kinukuha ang request';
 
   @override
   String get myRequestNotShownTitle =>
-      'Hindi ipinapakita rito ang hiling na ito';
+      'Hindi ipinapakita rito ang request na ito';
 
   @override
   String get myRequestNotShownMessage =>
-      'Wala ito sa mga hiling na ipinapakita para sa iyong account.';
+      'Wala ito sa mga request na ipinapakita para sa iyong account.';
 
   @override
-  String get myRequestsSeeAll => 'Tingnan ang lahat ng aking hiling';
+  String get myRequestsSeeAll => 'Tingnan ang lahat ng aking request';
 
   @override
   String get applyCardTitle => 'Mag-apply sa app';
 
   @override
   String get applyCardBody =>
-      'Ipadala mula sa iyong telepono ang iyong aplikasyon at mga dokumento sa tanggapan ng MSWDO. Susuriin ito ng tanggapan gaya ng sa counter.';
+      'Ipadala mula sa iyong telepono ang iyong Tulong request at mga dokumento sa MSWDO. Susuriin ito ng office gaya ng sa counter.';
 
   @override
   String get applyCardButton => 'Mag-apply';
 
   @override
-  String get applyTitle => 'Mag-apply ng tulong';
+  String get applyTitle => 'Mag-apply ng Tulong';
 
   @override
   String applyStepOf(int step, int total) {
@@ -1113,15 +1111,15 @@ class AppStringsFil extends AppStrings {
   }
 
   @override
-  String get applyLoading => 'Binubuksan ang aplikasyon';
+  String get applyLoading => 'Binubuksan ang form';
 
   @override
   String get applyNotOfferedTitle =>
-      'Hindi tumatanggap ng aplikasyon sa app ang programang ito';
+      'Hindi tumatanggap ng Tulong request sa app ang programang ito';
 
   @override
   String get applyNotOfferedMessage =>
-      'Pumunta o makipag-ugnayan sa tanggapan ng MSWDO para mag-apply. Nakasulat sa pahina ng programa kung paano.';
+      'Pumunta o makipag-ugnayan sa MSWDO para mag-apply. Nakasulat sa pahina ng programa kung paano.';
 
   @override
   String get applyBackToProgramme => 'Bumalik sa programa';
@@ -1137,39 +1135,39 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get applyAboutBody =>
-      'Nag-a-apply ka sa tanggapan ng MSWDO para sa tulong sa ilalim ng programang ito. Babasahin ng tanggapan ang iyong aplikasyon at mga dokumento, gaya ng sa counter, at ito ang magpapasya. Ang pagpapadala ay hindi nangangahulugang aprubado na ito.';
+      'Nag-a-apply ka sa MSWDO para sa tulong sa ilalim ng programang ito. Babasahin ng office ang iyong Tulong request at mga dokumento, gaya ng sa counter, at ito ang magpapasya. Ang pagpapadala ay hindi nangangahulugang aprubado na ito.';
 
   @override
   String get applyWhoHeading => 'Sino ang puwedeng mag-apply sa app';
 
   @override
   String get applyWhoBody =>
-      'Residenteng beripikado na ng Taytay LGU ang account, at naiugnay na ng MSWDO sa kanyang rekord sa tanggapan. Iniuugnay ng MSWDO ang iyong account kapag sinuri nito ang iyong ID, o sa counter.';
+      'Residenteng verified na ng Taytay LGU ang account, at naiugnay na ng MSWDO sa kanyang rekord sa office. Iniuugnay ng MSWDO ang iyong account kapag sinuri nito ang iyong ID, o sa counter.';
 
   @override
-  String get applyNeedsHeading => 'Ano ang hinihingi ng tanggapan';
+  String get applyNeedsHeading => 'Ano ang hinihingi ng office';
 
   @override
   String get applyNeedsNone =>
-      'Walang hinihinging dokumento sa app ang tanggapan para sa programang ito.';
+      'Walang hinihinging dokumento sa app ang office para sa programang ito.';
 
   @override
   String get applyInPersonAlso =>
-      'Puwede ka ring mag-apply nang personal sa tanggapan ng MSWDO.';
+      'Puwede ka ring mag-apply nang personal sa MSWDO.';
 
   @override
   String get applyStart => 'Magsimula';
 
   @override
   String get applyNotVerifiedTitle =>
-      'Tapusin muna ang beripikasyon ng iyong account';
+      'Tapusin muna ang verification ng iyong account';
 
   @override
   String get applyNotVerifiedBody =>
-      'Ang residenteng beripikado na ng Taytay LGU ang pagkakakilanlan lamang ang puwedeng mag-apply sa app. Ipadala ang iyong valid ID at selfie sa app, o magpa-beripika nang personal sa Munisipyo.';
+      'Ang residenteng na-verify na ng Taytay LGU lang ang puwedeng mag-apply sa app. Ipadala ang iyong valid ID at selfie sa app, o magpa-verify nang personal sa Munisipyo.';
 
   @override
-  String get applyGoToVerification => 'Pumunta sa beripikasyon';
+  String get applyGoToVerification => 'Pumunta sa verification';
 
   @override
   String get applyNotLinkedTitle =>
@@ -1177,17 +1175,17 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get applyNotLinkedBody =>
-      'Walang naipadala. Beripikado ang iyong account, pero hindi pa ito naiuugnay ng MSWDO sa iyong rekord sa tanggapan. Ginagawa nila ito kapag sinuri ang iyong ID, o sa counter: magdala ng valid ID sa tanggapan ng MSWDO at hilinging iugnay ang iyong account sa app. Mananatili rito ang iyong mga sagot hanggang umalis ka sa pahinang ito.';
+      'Walang naipadala. Verified ang iyong account, pero hindi pa ito naiuugnay ng MSWDO sa iyong rekord sa office. Ginagawa nila ito kapag sinuri ang iyong ID, o sa counter: magdala ng valid ID sa MSWDO at hilinging iugnay ang iyong account sa app. Mananatili rito ang iyong mga sagot hanggang umalis ka sa pahinang ito.';
 
   @override
-  String get applyTryAgain => 'Subukang ipadala muli';
+  String get applyTryAgain => 'Subukang ipadala ulit';
 
   @override
-  String get applyMessageOffice => 'Magmensahe sa tanggapan';
+  String get applyMessageOffice => 'Magmensahe sa office';
 
   @override
   String get applyUnlinkedBody =>
-      'Beripikado ang iyong account, pero hindi pa ito naiuugnay ng MSWDO sa iyong rekord sa tanggapan, kaya hindi pa maipapadala ang aplikasyon mula sa app. Ginagawa nila ito kapag sinuri ang iyong ID, o sa counter: magdala ng valid ID sa tanggapan ng MSWDO at hilinging iugnay ang iyong account sa app. Kapag naiugnay na, bumalik sa pahinang ito para mag-apply.';
+      'Verified ang iyong account, pero hindi pa ito naiuugnay ng MSWDO sa iyong rekord sa office, kaya hindi pa maipapadala ang Tulong request mula sa app. Ginagawa nila ito kapag sinuri ang iyong ID, o sa counter: magdala ng valid ID sa MSWDO at hilinging iugnay ang iyong account sa app. Kapag naiugnay na, bumalik sa pahinang ito para mag-apply.';
 
   @override
   String get accountLinkedNote =>
@@ -1198,7 +1196,7 @@ class AppStringsFil extends AppStrings {
       'Hindi pa naiuugnay ang iyong account sa iyong rekord sa MSWDO. Iniuugnay ito ng MSWDO kapag sinuri ang iyong ID, o sa counter.';
 
   @override
-  String get applyDetailsHeading => 'Ang iyong aplikasyon';
+  String get applyDetailsHeading => 'Ang iyong Tulong request';
 
   @override
   String get applyPurposeLabel => 'Saan mo kailangan ng tulong?';
@@ -1209,7 +1207,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get applyPurposeHelp =>
-      'Sa sarili mong salita. Babasahin ito ng tanggapan.';
+      'Sa sarili mong salita. Babasahin ito ng office.';
 
   @override
   String get applyPurposeEmpty => 'Sabihin kung para saan ang tulong.';
@@ -1232,7 +1230,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get applyAmountHelp =>
-      'Sa piso. Iwanang blangko kung hindi sigurado. Ang tanggapan ang magpapasya ng halaga.';
+      'Sa piso. Iwanang blangko kung hindi sigurado. Ang office ang magpapasya ng halaga.';
 
   @override
   String get applyAmountUnreadable =>
@@ -1248,14 +1246,14 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get applyServerFlagged =>
-      'Hindi ito matanggap ng tanggapan. Tingnan ang isinulat mo.';
+      'Hindi ito matanggap ng office. Tingnan ang isinulat mo.';
 
   @override
   String get applyDocumentsHeading => 'Mga dokumento';
 
   @override
   String applyDocumentsIntro(int limit) {
-    return 'Isang file bawat isa: litrato (JPEG o PNG) o PDF, hanggang $limit MB bawat isa. Ilatag nang patag ang papel, punuin ang frame, at tiyaking nababasa ang bawat salita.';
+    return 'Isang file bawat isa: photo (JPEG o PNG) o PDF, hanggang $limit MB bawat isa. Ilatag nang patag ang papel, punuin ang frame, at tiyaking nababasa ang bawat salita.';
   }
 
   @override
@@ -1269,7 +1267,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get applyConditionUnstated =>
-      'Sasabihin ng tanggapan kung kailangan mo ito.';
+      'Sasabihin ng office kung kailangan mo ito.';
 
   @override
   String get applyAddFile => 'Magdagdag ng file';
@@ -1278,7 +1276,7 @@ class AppStringsFil extends AppStrings {
   String get applyRemoveFile => 'Alisin';
 
   @override
-  String get applyFilePhoto => 'Litrato';
+  String get applyFilePhoto => 'Photo';
 
   @override
   String get applyFilePdf => 'file na PDF';
@@ -1293,11 +1291,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get applyFileFlagged =>
-      'Hindi matanggap ng tanggapan ang file na ito. Piliin itong muli, o pumili ng iba.';
+      'Hindi matanggap ng office ang file na ito. Piliin ito ulit, o pumili ng iba.';
 
   @override
   String get applyRequiredMissing =>
-      'Idagdag ang mga dokumentong may markang Kailangan. Kung wala ka nito, puwede ka pa ring mag-apply nang personal sa tanggapan ng MSWDO.';
+      'Idagdag ang mga dokumentong may markang Kailangan. Kung wala ka nito, puwede ka pa ring mag-apply nang personal sa MSWDO.';
 
   @override
   String applyChooseSource(String name) {
@@ -1306,10 +1304,10 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get applyNoPicker =>
-      'Hindi makapili ng file ang teleponong ito. Puwede kang mag-apply nang personal sa tanggapan ng MSWDO.';
+      'Hindi makapili ng file ang teleponong ito. Puwede kang mag-apply nang personal sa MSWDO.';
 
   @override
-  String get applyReviewHeading => 'Suriin ang iyong aplikasyon';
+  String get applyReviewHeading => 'I-check ang iyong Tulong request';
 
   @override
   String get applyReviewProgramme => 'Programa';
@@ -1341,10 +1339,10 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get applyReviewNote =>
-      'Babasahin ito ng tanggapan at maaaring tawagan o padalhan ka ng mensahe. Hindi mo na ito mababago pagkatapos ipadala. Kung may kailangan pa ang tanggapan, ibabalik nito ang hiling at sasabihin kung ano.';
+      'Babasahin ito ng office at puwedeng tawagan o padalhan ka ng mensahe. Hindi mo na ito mababago pagkatapos ipadala. Kung may kailangan pa ang office, ibabalik nito ang request at sasabihin kung ano.';
 
   @override
-  String get applySend => 'Ipadala ang aplikasyon';
+  String get applySend => 'Ipadala ang Tulong request';
 
   @override
   String get applySending => 'Ipinapadala…';
@@ -1354,82 +1352,82 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get applyUnconfirmedBody =>
-      'Hindi namin makumpirma kung natanggap ang iyong aplikasyon. Ligtas itong ipadala muli: hindi ito maihahain nang dalawang beses. Puwede mo ring tingnan ang Aking mga hiling.';
+      'Hindi namin makumpirma kung natanggap ang iyong Tulong request. Ligtas itong ipadala ulit: hindi ito maihahain nang dalawang beses. Puwede mo ring tingnan ang Aking mga request.';
 
   @override
   String get applyOfflineTitle => 'Wala kang koneksyon';
 
   @override
   String get applyOfflineBody =>
-      'Walang naipadala. Nandito pa sa telepono ang iyong mga sagot. Kumonekta sa internet at subukang muli.';
+      'Walang naipadala. Nandito pa sa telepono ang iyong mga sagot. Kumonekta sa internet at subukan ulit.';
 
   @override
-  String get applyCheckTitle => 'May kailangang tingnang muli';
+  String get applyCheckTitle => 'May kailangang tingnan ulit';
 
   @override
   String get applyCheckBody =>
-      'Walang naipadala. May bahaging hindi matanggap ng tanggapan. Tingnan ang mga may marka.';
+      'Walang naipadala. May bahaging hindi matanggap ng office. Tingnan ang mga may marka.';
 
   @override
   String get applyFileTitle => 'May file na hindi matanggap';
 
   @override
   String get applyFileBody =>
-      'Walang naipadala. May file na masyadong malaki o hindi mabasa. Pumili ng mas maliit na litrato o ibang file, at subukang muli.';
+      'Walang naipadala. May file na masyadong malaki o hindi mabasa. Pumili ng mas maliit na photo o ibang file, at subukan ulit.';
 
   @override
   String get applyRateTitle => 'Masyadong maraming subok';
 
   @override
   String get applyRateBody =>
-      'Walang naipadala. Maghintay ng ilang minuto, saka subukang muli.';
+      'Walang naipadala. Maghintay ng ilang minuto, saka subukan ulit.';
 
   @override
   String get applyClosedBody =>
-      'Walang naipadala. Huminto na ang tanggapan sa pagtanggap ng aplikasyon sa app para sa programang ito. Pumunta o makipag-ugnayan sa tanggapan ng MSWDO para mag-apply.';
+      'Walang naipadala. Huminto na ang office sa pagtanggap ng Tulong request sa app para sa programang ito. Pumunta o makipag-ugnayan sa MSWDO para mag-apply.';
 
   @override
-  String get applySessionTitle => 'Mag-sign in muli';
+  String get applySessionTitle => 'Mag-sign in ulit';
 
   @override
   String get applySessionBody =>
-      'Walang naipadala. Natapos ang iyong session. Mag-sign in, saka subukang muli.';
+      'Walang naipadala. Natapos ang iyong session. Mag-sign in, saka subukan ulit.';
 
   @override
   String get applyNotAllowedTitle => 'Hindi available para sa account na ito';
 
   @override
   String get applyNotAllowedBody =>
-      'Walang naipadala. Hindi bukas sa account na ito ang pag-a-apply sa app. Masasabi pa ng tanggapan ng MSWDO.';
+      'Walang naipadala. Hindi bukas sa account na ito ang pag-a-apply sa app. Masasabi pa ng MSWDO.';
 
   @override
   String get applyServerTitle => 'Hindi ito natuloy';
 
   @override
   String get applyServerBody =>
-      'Walang naipadala. May nagkaproblema sa aming panig. Subukang muli maya-maya.';
+      'Walang naipadala. May nagkaproblema sa aming panig. Subukan ulit maya-maya.';
 
   @override
   String applyFailureReference(String reference) {
-    return 'Reperensiya: $reference';
+    return 'Reference: $reference';
   }
 
   @override
-  String get applyDoneTitle => 'Natanggap na ng MSWDO ang iyong aplikasyon';
+  String get applyDoneTitle => 'Natanggap na ng MSWDO ang iyong Tulong request';
 
   @override
   String get applyDoneMessage =>
-      'Itago ang control number na ito. Ginagamit ito ng tanggapan kapag nagtanong ka tungkol sa iyong aplikasyon.';
+      'Itago ang reference no. na ito. Ginagamit ito ng office kapag nagtanong ka tungkol sa iyong Tulong request.';
 
   @override
-  String get applyDoneControlNumber => 'Numero ng kontrol';
+  String get applyDoneControlNumber => 'Reference no.';
 
   @override
   String get applyDoneNote =>
-      'Susuriin ito ng tanggapan sa intake. Makikita sa Aking mga hiling kung nasaan na ang iyong mga hiling. May mga hiling na pinag-uusapan lamang nang personal sa tanggapan ng MSWDO.';
+      'Susuriin ito ng office sa intake. Makikita sa Aking mga request kung nasaan na ang iyong mga request. May mga request na pinag-uusapan lamang nang personal sa MSWDO.';
 
   @override
-  String get applyOpenMyRequests => 'Buksan ang Aking mga hiling';
+  String get applyOpenMyRequests => 'Buksan ang Aking mga request';
 
   @override
   String get applyBackToTulong => 'Bumalik sa Tulong';
@@ -1439,14 +1437,14 @@ class AppStringsFil extends AppStrings {
 
   @override
   String addDocsIntro(int limit) {
-    return 'Ibinalik ng tanggapan ang hiling na ito at kailangan nito ang mga dokumento sa ibaba. Magpadala ng litrato (JPEG o PNG) o PDF ng bawat isa, hanggang $limit MB bawat isa.';
+    return 'Ibinalik ng office ang request na ito at kailangan nito ang mga dokumento sa ibaba. Magpadala ng photo (JPEG o PNG) o PDF ng bawat isa, hanggang $limit MB bawat isa.';
   }
 
   @override
   String get addDocsStateNotSent => 'Hindi pa naipapadala';
 
   @override
-  String get addDocsStateSendAgain => 'Ipadala itong muli';
+  String get addDocsStateSendAgain => 'Ipadala ito ulit';
 
   @override
   String get addDocsStateOther => 'Kailangan';
@@ -1463,34 +1461,34 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get addDocsDoneMessage =>
-      'Susuriin ng MSWDO ang iyong ipinadala. Hanggang doon, makikita sa iyong hiling na hinihintay pa ang tanggapan.';
+      'Susuriin ng MSWDO ang iyong ipinadala. Hanggang doon, makikita sa iyong request na hinihintay pa ang office.';
 
   @override
-  String get addDocsBackToRequest => 'Bumalik sa hiling';
+  String get addDocsBackToRequest => 'Bumalik sa request';
 
   @override
-  String get addDocsMovedTitle => 'Umusad na ang hiling';
+  String get addDocsMovedTitle => 'Umusad na ang request';
 
   @override
   String get addDocsMovedBody =>
-      'Walang naipadala. Hindi na naghihintay ng dokumento ang tanggapan para sa hiling na ito. Buksan itong muli para makita kung nasaan na ito.';
+      'Walang naipadala. Hindi na naghihintay ng dokumento ang office para sa request na ito. Buksan ito ulit para makita kung nasaan na ito.';
 
   @override
   String get addDocsUnconfirmedBody =>
-      'Hindi namin makumpirma kung natanggap ang iyong mga dokumento. Ligtas itong ipadala muli: hindi ito maidadagdag nang dalawang beses. Puwede mo ring buksan ang hiling para tingnan.';
+      'Hindi namin makumpirma kung natanggap ang iyong mga dokumento. Ligtas itong ipadala ulit: hindi ito maidadagdag nang dalawang beses. Puwede mo ring buksan ang request para tingnan.';
 
   @override
   String get addDocsNoneNeeded =>
-      'Hindi naghihintay ng dokumento ang tanggapan para sa hiling na ito.';
+      'Hindi naghihintay ng dokumento ang office para sa request na ito.';
 
   @override
   String get myRequestsChannelOnline => 'In-apply sa app';
 
   @override
-  String get myRequestsChannelOffice => 'Inihain sa tanggapan';
+  String get myRequestsChannelOffice => 'Inihain sa office';
 
   @override
-  String get myRequestsChannelImported => 'Mula sa mga talaan ng tanggapan';
+  String get myRequestsChannelImported => 'Mula sa mga talaan ng office';
 
   @override
   String myRequestControlNumber(String number) {
@@ -1498,14 +1496,13 @@ class AppStringsFil extends AppStrings {
   }
 
   @override
-  String get myRequestSystemReference => 'Reperensiya ng sistema';
+  String get myRequestSystemReference => 'Reference no.';
 
   @override
   String get myRequestChannel => 'Paano ito inihain';
 
   @override
-  String get myRequestMissingHeading =>
-      'Mga dokumentong kailangan ng tanggapan';
+  String get myRequestMissingHeading => 'Mga dokumentong kailangan ng office';
 
   @override
   String get myRequestAddDocuments => 'Magdagdag ng dokumento';
@@ -1518,11 +1515,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get verifiedLinkNote =>
-      'May isa pang hakbang sa tanggapan: iniuugnay ng MSWDO ang iyong account sa iyong rekord doon, kadalasan kapag sinuri ang iyong ID, o sa counter. Kapag naiugnay na, makikita sa Aking mga hiling ang iyong mga hiling na tulong at puwede ka nang mag-apply ng Tulong sa app.';
+      'May isa pang hakbang sa office: iniuugnay ng MSWDO ang iyong account sa iyong rekord doon, kadalasan kapag sinuri ang iyong ID, o sa counter. Kapag naiugnay na, makikita sa Aking mga request ang iyong mga Tulong request at puwede ka nang mag-apply ng Tulong sa app.';
 
   @override
   String get verifiedLinkedNote =>
-      'Naiugnay na ang iyong account sa iyong rekord sa MSWDO. Makikita sa Aking mga hiling ang iyong mga hiling na tulong, at puwede ka nang mag-apply ng Tulong sa app.';
+      'Naiugnay na ang iyong account sa iyong rekord sa MSWDO. Makikita sa Aking mga request ang iyong mga Tulong request, at puwede ka nang mag-apply ng Tulong sa app.';
 
   @override
   String get verifiedApplyStep => 'Mag-apply ng Tulong';
@@ -1532,16 +1529,15 @@ class AppStringsFil extends AppStrings {
       'Mula sa pahina ng programang may Mag-apply';
 
   @override
-  String get verifiedRequestsStep =>
-      'Subaybayan ang iyong mga hiling na tulong';
+  String get verifiedRequestsStep => 'Subaybayan ang iyong mga Tulong request';
 
   @override
   String get verifiedRequestsStepDetail =>
-      'Sa Aking mga hiling, kapag naiugnay na ng MSWDO ang iyong account';
+      'Sa Aking mga request, kapag naiugnay na ng MSWDO ang iyong account';
 
   @override
   String addDocsDoneStillNeeded(String documents) {
-    return 'Kailangan pa ng tanggapan: $documents. Ipadala ang mga ito mula sa hiling kapag hawak mo na.';
+    return 'Kailangan pa ng office: $documents. Ipadala ang mga ito mula sa request kapag hawak mo na.';
   }
 
   @override
@@ -1554,7 +1550,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get addDocsDoneNote =>
-      'Buksan ang hiling anumang oras para makita kung nasaan na ito. Kung may kailangan pa ang tanggapan, makikita ito sa hiling.';
+      'Buksan ang request anumang oras para makita kung nasaan na ito. Kung may kailangan pa ang office, makikita ito sa request.';
 
   @override
   String get accountSectorsSubtitle =>
@@ -1575,7 +1571,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authHelpNoCodeBody =>
-      'Tiyaking tama ang na-type mong numero, at may signal ang telepono mo. Maaaring abutin nang ilang minuto ang mensahe. Maaari kang humingi ng bagong code mula sa sign-in screen.';
+      'Tiyaking tama ang na-type mong numero, at may signal ang telepono mo. Puwedeng abutin nang ilang minuto ang mensahe. Puwede kang humingi ng bagong code mula sa sign-in screen.';
 
   @override
   String get authHelpCodeFailedTitle => 'Hindi gumana ang code';
@@ -1589,18 +1585,18 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authHelpTooManyBody =>
-      'Nililimitahan ng Taytay LGU ang mga subok na mag-sign in para protektahan ang iyong account. Maghintay muna nang kaunti, saka subukang muli. Walang problema sa iyong account.';
+      'Nililimitahan ng Taytay LGU ang mga subok na mag-sign in para protektahan ang iyong account. Maghintay muna nang kaunti, saka subukan ulit. Walang problema sa iyong account.';
 
   @override
   String get authHelpLostNumberTitle => 'Wala na sa iyo ang numerong iyon';
 
   @override
   String get authHelpLostNumberBody =>
-      'Ang pagpapalit ng numero sa isang account ay desisyon tungkol sa pagkakakilanlan, kaya personal itong ginagawa ng Taytay LGU. Pumunta sa munisipyo dala ang valid ID at hilinging i-update ang nakarehistro mong numero ng cellphone. Hindi mo kailangan ang app na ito o ang luma mong telepono para dito.';
+      'Ang pagpapalit ng numero sa isang account ay desisyon tungkol sa kung sino ka, kaya personal itong ginagawa ng Taytay LGU. Pumunta sa munisipyo dala ang valid ID at hilinging i-update ang nakarehistro mong numero ng cellphone. Hindi mo kailangan ang app na ito o ang luma mong telepono para dito.';
 
   @override
   String get authHelpMisuseTitle =>
-      'Maaaring may ibang gumamit ng iyong account';
+      'Puwedeng may ibang gumamit ng iyong account';
 
   @override
   String get authHelpMisuseBody =>
@@ -1618,7 +1614,7 @@ class AppStringsFil extends AppStrings {
   String get authBackToSignIn => 'Bumalik sa sign in';
 
   @override
-  String get authLockTitle => 'Naka-lock ang Taytay LGU IDS';
+  String get authLockTitle => 'Naka-lock ang Taytay Social Welfare';
 
   @override
   String get authLockUnlock => 'I-unlock';
@@ -1628,25 +1624,25 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authLockExplainIdle =>
-      'Binuksan mo ang app lock, kaya hinihingi ng Taytay LGU IDS ang iyong fingerprint, mukha o screen lock bago muling ipakita ang iyong mga detalye.';
+      'Binuksan mo ang app lock, kaya hinihingi ng Taytay Social Welfare ang iyong fingerprint, mukha o screen lock bago muling ipakita ang iyong mga detalye.';
 
   @override
   String get authLockExplainUnlocking => 'Ina-unlock…';
 
   @override
   String get authLockExplainCancelled =>
-      'I-unlock para makita muli ang iyong mga detalye.';
+      'I-unlock para makita ulit ang iyong mga detalye.';
 
   @override
   String get authLockExplainFailed =>
-      'Hindi iyon tumugma. Subukang muli, o mag-sign out at mag-sign in muli.';
+      'Hindi iyon tumugma. Subukan ulit, o mag-sign out at mag-sign in ulit.';
 
   @override
   String get authLockExplainUnavailable =>
-      'Hindi maipakita ng iyong device ang unlock prompt. Maaari kang mag-sign out at mag-sign in muli — walang problema sa iyong account.';
+      'Hindi maipakita ng iyong device ang unlock prompt. Puwede kang mag-sign out at mag-sign in ulit — walang problema sa iyong account.';
 
   @override
-  String get authSignInTitle => 'Maligayang pagbabalik!';
+  String get authSignInTitle => 'Welcome back!';
 
   @override
   String get authSignInSubtitle =>
@@ -1760,11 +1756,11 @@ class AppStringsFil extends AppStrings {
   }
 
   @override
-  String get authResetUnavailableTitle => 'Subukang muli. ';
+  String get authResetUnavailableTitle => 'Subukan ulit. ';
 
   @override
   String get authCodeServiceUnavailable =>
-      'Hindi available ang serbisyo ngayon. Subukang muli.';
+      'Hindi available ang serbisyo ngayon. Subukan ulit.';
 
   @override
   String authResetExpiresIn(String time) {
@@ -1772,11 +1768,11 @@ class AppStringsFil extends AppStrings {
   }
 
   @override
-  String get authResetResend => 'Ipadala muli';
+  String get authResetResend => 'Ipadala ulit';
 
   @override
   String authResetResendIn(String time) {
-    return 'Ipadala muli sa $time';
+    return 'Ipadala ulit sa $time';
   }
 
   @override
@@ -1842,11 +1838,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authResetFailOffline =>
-      'Walang koneksyon. Ikonekta ang telepono at subukang muli.';
+      'Walang koneksyon. Ikonekta ang telepono at subukan ulit.';
 
   @override
   String get authResetFailRateLimited =>
-      'Masyadong maraming subok. Maghintay nang ilang minuto bago subukang muli.';
+      'Masyadong maraming subok. Maghintay nang ilang minuto bago subukan ulit.';
 
   @override
   String get authResetFailLinkUsed =>
@@ -1858,14 +1854,14 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authResetFailOther =>
-      'Hindi ito natapos ngayon. Subukang muli mamaya.';
+      'Hindi ito natapos ngayon. Subukan ulit mamaya.';
 
   @override
   String get authResetDoneTitle => 'Na-update na ang password mo';
 
   @override
   String get authResetDoneBody =>
-      'Gamitin ang bagong password sa susunod mong pag-sign in sa Taytay LGUIDS.';
+      'Gamitin ang bagong password sa susunod mong pag-sign in sa Taytay Social Welfare.';
 
   @override
   String get authResetDoneSecurityTitle => 'Para sa iyong seguridad. ';
@@ -1902,21 +1898,21 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authHoldWhyBody =>
-      'Masyadong maraming maling code o hiling ng bagong code sa maikling oras. Hindi mo kailangang gumawa ng bagong account.';
+      'Masyadong maraming maling code o request ng bagong code sa maikling oras. Hindi mo kailangang gumawa ng bagong account.';
 
   @override
   String get authHoldSpokenReady => 'Tapos na ang paghihintay. 00:00';
 
   @override
   String authHoldSpokenWaiting(String time) {
-    return 'Subukang muli sa $time';
+    return 'Subukan ulit sa $time';
   }
 
   @override
   String get authHoldClockReady => 'Tapos na ang paghihintay';
 
   @override
-  String get authHoldClockWaiting => 'Subukang muli sa';
+  String get authHoldClockWaiting => 'Subukan ulit sa';
 
   @override
   String get authMobileShape =>
@@ -1931,7 +1927,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authWizardInPersonOffer =>
-      'Hindi mo kailangang mag-upload ng kahit ano. Magdala ng valid ID sa tanggapan ng MSWDO at doon ive-verify ng staff ang iyong account. Walang kukuning selfie.';
+      'Hindi mo kailangang mag-upload ng kahit ano. Magdala ng valid ID sa MSWDO at doon ive-verify ng staff ang iyong account. Walang kukuning selfie.';
 
   @override
   String get authWizardInPersonOfferAction =>
@@ -1943,7 +1939,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authWizardInPersonChosen =>
-      'Walang ipapadalang anuman tungkol sa iyong ID mula sa app. Mananatili ang iyong account at gagana ito kahit wala ang ID hanggang i-verify ka ng staff sa tanggapan.';
+      'Walang ipapadalang anuman tungkol sa iyong ID mula sa app. Mananatili ang iyong account at gagana ito kahit wala ang ID hanggang i-verify ka ng staff sa office.';
 
   @override
   String get authWizardInPersonUndo => 'Ipadala na lang ang aking ID sa app';
@@ -1975,7 +1971,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authWizardServiceUnavailable =>
-      'Hindi available ang serbisyo ngayon. Subukang muli.';
+      'Hindi available ang serbisyo ngayon. Subukan ulit.';
 
   @override
   String authWizardWrongCode(int remaining, int total) {
@@ -1996,7 +1992,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authWizardConsentUnknown =>
-      'Hindi namin makumpirma kung naitala ang iyong pahintulot. Ligtas na sumang-ayon muli: isang beses lang ito itatala.';
+      'Hindi namin makumpirma kung naitala ang iyong pahintulot. Ligtas na sumang-ayon ulit: isang beses lang ito itatala.';
 
   @override
   String authWizardConsentNotRecorded(String reason) {
@@ -2004,8 +2000,7 @@ class AppStringsFil extends AppStrings {
   }
 
   @override
-  String get authWizardAddIdFront =>
-      'Magdagdag ng litrato ng harap ng iyong ID.';
+  String get authWizardAddIdFront => 'Magdagdag ng photo ng harap ng iyong ID.';
 
   @override
   String get authWizardTakeSelfieFirst =>
@@ -2025,15 +2020,15 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authWizardCodeNotSentOffline =>
-      'Suriin ang iyong koneksyon, saka pindutin ang Magpatuloy para subukang muli.';
+      'Suriin ang iyong koneksyon, saka pindutin ang Magpatuloy para subukan ulit.';
 
   @override
   String get authWizardCodeNotSentLater =>
-      'Pindutin ang Magpatuloy para subukang muli maya-maya.';
+      'Pindutin ang Magpatuloy para subukan ulit maya-maya.';
 
   @override
   String get authWizardDetailsUnknown =>
-      'Hindi namin makumpirma kung na-save ang iyong mga detalye. Pindutin ang Magpatuloy para ipadala itong muli: ligtas itong ulitin.';
+      'Hindi namin makumpirma kung na-save ang iyong mga detalye. Pindutin ang Magpatuloy para ipadala ito ulit: ligtas itong ulitin.';
 
   @override
   String get authWizardDetailsNotSaved =>
@@ -2154,11 +2149,11 @@ class AppStringsFil extends AppStrings {
   String get authWizardRuleLength => '8+ character';
 
   @override
-  String get authWizardResendCode => 'Ipadala muli ang code';
+  String get authWizardResendCode => 'Ipadala ulit ang code';
 
   @override
   String authWizardResendIn(String time) {
-    return 'Ipadala muli sa $time';
+    return 'Ipadala ulit sa $time';
   }
 
   @override
@@ -2175,7 +2170,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authWizardCanResendNow =>
-      'Puwede nang magpadala muli · Tingnan din ang spam folder';
+      'Puwede nang magpadala ulit · Tingnan din ang spam folder';
 
   @override
   String get authWizardCheckingConsent =>
@@ -2185,10 +2180,10 @@ class AppStringsFil extends AppStrings {
   String get authWizardIdFront => 'Harap ng ID';
 
   @override
-  String get authWizardIdBack => 'Likod ng ID (opsyonal)';
+  String get authWizardIdBack => 'Likod ng ID (optional)';
 
   @override
-  String get authWizardAddPhoto => 'Magdagdag ng litrato · JPG o PNG';
+  String get authWizardAddPhoto => 'Magdagdag ng photo · JPG o PNG';
 
   @override
   String get authWizardAttached => 'Naka-attach';
@@ -2201,7 +2196,7 @@ class AppStringsFil extends AppStrings {
       'Kita ang buong mukha: walang sunglasses, mask o sumbrero';
 
   @override
-  String get authWizardSelfieTipAlone => 'Ikaw lang ang nasa litrato';
+  String get authWizardSelfieTipAlone => 'Ikaw lang ang nasa photo';
 
   @override
   String get authWizardTakeSelfie => 'Kumuha ng selfie';
@@ -2233,7 +2228,7 @@ class AppStringsFil extends AppStrings {
   String get authWizardRowAddress => 'Tirahan';
 
   @override
-  String get authWizardRowTerms => 'Terms at Privacy Notice';
+  String get authWizardRowTerms => 'Terms at privacy notice';
 
   @override
   String get authWizardTermsAgreed => 'Sumang-ayon · naibigay ang pahintulot';
@@ -2276,7 +2271,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authWizardDoneBody =>
-      'Sinusuri ng staff ng Taytay LGU ang iyong ID at selfie sa munisipyo, sa sariling sistema ng tanggapan. Makakatanggap ka ng notification sa app na ito kapag nakapagpasya na sila. Habang naghihintay, maaari kang tumingin ng mga serbisyo at balita.';
+      'Sinusuri ng staff ng Taytay LGU ang iyong ID at selfie sa munisipyo, sa sariling sistema ng office. Makakatanggap ka ng notification sa app na ito kapag nakapagpasya na sila. Habang naghihintay, puwede kang tumingin ng mga serbisyo at balita.';
 
   @override
   String get authWizardContinueToApp => 'Magpatuloy sa app';
@@ -2326,7 +2321,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authWizardDraftUseBody =>
-      'Pag-verify ng pagkakakilanlan at paninirahan, mga hiling sa serbisyo, at mga abiso mula sa LGU.';
+      'Pag-verify ng ID at paninirahan, mga request sa serbisyo, at mga abiso mula sa LGU.';
 
   @override
   String get authWizardDraftWhoTitle => 'Sino ang makakakita nito';
@@ -2340,7 +2335,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authWizardDraftRightsBody =>
-      'Ang malaman, ma-access, maitama, tumutol at mabura, at magsampa ng reklamo sa National Privacy Commission. Makipag-ugnayan sa Data Protection Officer ng LGU para sa mga hiling.';
+      'Ang malaman, ma-access, maitama, tumutol at mabura, at magsampa ng reklamo sa National Privacy Commission. Makipag-ugnayan sa Data Protection Officer ng LGU para sa mga request.';
 
   @override
   String get authWizardFullDocuments => 'Buong mga dokumento';
@@ -2353,21 +2348,21 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authWizardSelfieGuideTaken =>
-      'Gabay sa selfie, nakuha na ang selfie. Larawang guhit, walang totoong tao.';
+      'Gabay sa selfie, nakuha na ang selfie. Drawing lang ito, walang totoong tao.';
 
   @override
   String get authWizardSelfieGuide =>
-      'Gabay sa selfie. Larawang guhit, walang totoong tao.';
+      'Gabay sa selfie. Drawing lang ito, walang totoong tao.';
 
   @override
-  String get authWizardIllustration => 'Larawang guhit · walang totoong tao';
+  String get authWizardIllustration => 'Drawing · walang totoong tao';
 
   @override
   String get acctSignOutTitle => 'Mag-sign out sa device na ito?';
 
   @override
   String get acctSignOutBody =>
-      'Kakailanganin mo ng bagong one-time code para makapag-sign in muli. Maaari ka pa ring tumingin ng mga serbisyo, tanggapan at anunsyo ng Taytay bilang bisita.';
+      'Kakailanganin mo ng bagong one-time code para makapag-sign in ulit. Puwede ka pa ring tumingin ng mga serbisyo, office at anunsyo ng Taytay bilang bisita.';
 
   @override
   String acctRevokeOneTitle(String device) {
@@ -2376,7 +2371,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get acctRevokeOneBody =>
-      'Mai-sign out ang device na iyon sa iyong Taytay LGU IDS account. Ang sinumang gumagamit nito ay kakailanganin ng bagong one-time code na ipapadala sa iyong numero ng cellphone para makapag-sign in muli. Mananatiling naka-sign in ang device na ito.';
+      'Mai-sign out ang device na iyon sa iyong Taytay Social Welfare account. Ang sinumang gumagamit nito ay kakailanganin ng bagong one-time code na ipapadala sa iyong numero ng cellphone para makapag-sign in ulit. Mananatiling naka-sign in ang device na ito.';
 
   @override
   String get acctRevokeOneAction => 'I-sign out ang device na iyon';
@@ -2386,7 +2381,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get acctRevokeOthersBody =>
-      'Mai-sign out ang lahat ng ibang telepono, tablet o computer na naka-sign in sa iyong Taytay LGU IDS account. Mananatiling naka-sign in ang device na ito. Ang sinumang gumagamit ng iba ay kakailanganin ng bagong one-time code na ipapadala sa iyong numero ng cellphone.';
+      'Mai-sign out ang lahat ng ibang telepono, tablet o computer na naka-sign in sa iyong Taytay Social Welfare account. Mananatiling naka-sign in ang device na ito. Ang sinumang gumagamit ng iba ay kakailanganin ng bagong one-time code na ipapadala sa iyong numero ng cellphone.';
 
   @override
   String get acctRevokeOthersAction => 'I-sign out ang iba';
@@ -2396,7 +2391,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get acctCloseConversationBody =>
-      'Makikita ng tanggapan na sarado na ito. Maaari kang magsimula ng bagong mensahe pagkatapos.';
+      'Makikita ng office na sarado na ito. Puwede kang magsimula ng bagong mensahe pagkatapos.';
 
   @override
   String get acctCloseConversationAction => 'Isara ang usapan';
@@ -2406,14 +2401,14 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get acctNothingChangedBody =>
-      'Hindi na-update ang iyong profile. Maaari mong subukang muli.';
+      'Hindi na-update ang iyong profile. Puwede mong subukan ulit.';
 
   @override
   String get acctNotConfirmedTitle => 'Hindi pa kumpirmado';
 
   @override
   String get acctNotConfirmedBody =>
-      'Hindi namin makumpirma kung na-update ang iyong profile. Ligtas na i-save itong muli: ang parehong pagbabago ang ipapadala.';
+      'Hindi namin makumpirma kung na-update ang iyong profile. Ligtas na i-save ito ulit: ang parehong pagbabago ang ipapadala.';
 
   @override
   String get acctNameNotChangedTitle => 'Hindi napalitan ang iyong pangalan';
@@ -2425,7 +2420,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String acctRefusedNothingSavedKeepOthers(String reason) {
-    return '$reason Walang na-save. I-save itong muli para mapanatili ang iba mong pagbabago.';
+    return '$reason Walang na-save. I-save ito ulit para mapanatili ang iba mong pagbabago.';
   }
 
   @override
@@ -2448,7 +2443,7 @@ class AppStringsFil extends AppStrings {
   String get acctLoadingAccount => 'Kinukuha ang iyong account';
 
   @override
-  String get acctMyTaytayId => 'Aking Taytay ID';
+  String get acctMyTaytayId => 'Taytay Digital ID';
 
   @override
   String get acctMore => 'Iba pa';
@@ -2465,7 +2460,7 @@ class AppStringsFil extends AppStrings {
   String get acctSampleConversation => 'halimbawang usapan lamang';
 
   @override
-  String get acctRetry => 'Subukang muli';
+  String get acctRetry => 'Subukan ulit';
 
   @override
   String get acctInboxEmptyTitle => 'Wala pang mensahe';
@@ -2475,7 +2470,7 @@ class AppStringsFil extends AppStrings {
       'Lalabas dito ang mga tanong na ipinadala mo sa mga tanggapan ng munisipyo at ang kanilang mga sagot.';
 
   @override
-  String get acctMessageAnOffice => 'Magmensahe sa isang tanggapan';
+  String get acctMessageAnOffice => 'Magmensahe sa isang office';
 
   @override
   String get acctMessagingVerifiedOnly =>
@@ -2495,11 +2490,11 @@ class AppStringsFil extends AppStrings {
   String get acctLoadingProfile => 'Kinukuha ang iyong profile';
 
   @override
-  String get acctProfilePhoto => 'Litrato sa profile';
+  String get acctProfilePhoto => 'Photo sa profile';
 
   @override
   String get acctProfilePhotoNote =>
-      'Litrato sa profile · susuriin ng LGU bago ito lumabas sa iyong ID';
+      'Photo sa profile · susuriin ng LGU bago ito lumabas sa iyong ID';
 
   @override
   String get acctCannotChangeHere => 'Hindi ito mababago rito';
@@ -2555,14 +2550,14 @@ class AppStringsFil extends AppStrings {
   }
 
   @override
-  String get acctPhotoCredits => 'Mga kredito ng litrato';
+  String get acctPhotoCredits => 'Mga kredito ng photo';
 
   @override
-  String get acctOfficeBannerPhotos => 'Mga litrato sa banner ng tanggapan';
+  String get acctOfficeBannerPhotos => 'Mga photo sa banner ng office';
 
   @override
   String acctBannerSummary(int count) {
-    return '$count litrato · Wikimedia Commons';
+    return '$count photo · Wikimedia Commons';
   }
 
   @override
@@ -2616,11 +2611,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get acctBannersIntroBefore =>
-      'Lahat ay mula sa Wikimedia Commons. Ang mga litratong may markang ';
+      'Lahat ay mula sa Wikimedia Commons. Ang mga photo na may markang ';
 
   @override
   String get acctBannersIntroAfter =>
-      ' ay nagpapakita ng mga tao at pansamantala lamang hanggang magbigay ang Taytay LGU ng sarili nitong mga litratong may pahintulot.';
+      ' ay nagpapakita ng mga tao at pansamantala lamang hanggang magbigay ang Taytay LGU ng sarili nitong mga photo na may pahintulot.';
 
   @override
   String get acctReplaceMark => 'Papalitan';
@@ -2708,7 +2703,7 @@ class AppStringsFil extends AppStrings {
   String get acctMessages => 'Mga mensahe';
 
   @override
-  String get acctMenuVerification => 'Katayuan ng verification';
+  String get acctMenuVerification => 'Status ng verification';
 
   @override
   String acctVerifiedOn(String date) {
@@ -2720,7 +2715,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get acctMenuRequestDocumentsDetail =>
-      'Mga sertipiko at kopya mula sa mga tanggapan';
+      'Mga sertipiko at kopya mula sa mga office';
 
   @override
   String get acctMenuHousehold => 'Sambahayan';
@@ -2742,7 +2737,7 @@ class AppStringsFil extends AppStrings {
       'Privacy Notice, ang iyong mga karapatan sa data';
 
   @override
-  String get acctMenuCredits => 'Mga kredito ng litrato at tungkol sa app';
+  String get acctMenuCredits => 'Mga kredito ng photo at tungkol sa app';
 
   @override
   String get acctMenuCreditsDetail => 'Mga lisensya, bersyon ng app';
@@ -2775,7 +2770,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get acctAppLockLede =>
-      'Hingin ang iyong fingerprint, mukha o screen lock bago ipakitang muli ang iyong mga detalye pagkatapos mong umalis sa app.';
+      'Hingin ang iyong fingerprint, mukha o screen lock bago ipakita ulit ang iyong mga detalye pagkatapos mong umalis sa app.';
 
   @override
   String get acctLockThisApp => 'I-lock ang app na ito';
@@ -2814,7 +2809,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get acctLockCancelled =>
-      'Hindi nabuksan ang app lock. Maaari mong subukang muli anumang oras.';
+      'Hindi nabuksan ang app lock. Puwede mong subukan ulit anumang oras.';
 
   @override
   String get acctLockFailed =>
@@ -2832,11 +2827,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get acctSignInsErrorBody =>
-      'Hindi namin maabot ang Taytay LGU IDS para ilista kung saan naka-sign in ang iyong account. Subukang muli maya-maya. Laging tinatapos ng pag-sign out dito ang session ng device na ito.';
+      'Hindi namin maabot ang Taytay Social Welfare para ilista kung saan naka-sign in ang iyong account. Subukan ulit maya-maya. Laging tinatapos ng pag-sign out dito ang session ng device na ito.';
 
   @override
   String get acctCheckDevicesLede =>
-      'Tingnan ang mga device kung saan kasalukuyang naka-sign in ang iyong Taytay LGU IDS account.';
+      'Tingnan ang mga device kung saan kasalukuyang naka-sign in ang iyong Taytay Social Welfare account.';
 
   @override
   String get acctCheckMyDevices => 'Tingnan ang aking mga device';
@@ -2967,11 +2962,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get settingsRowConsentsTitle =>
-      'Ang iyong mga pahintulot at hiling tungkol sa account';
+      'Ang iyong mga pahintulot at request tungkol sa account';
 
   @override
   String get settingsRowConsentsDetail =>
-      'Ang mga sinang-ayunan mo, at paghiling ng mga pagbabago';
+      'Ang mga sinang-ayunan mo, at pag-request ng mga pagbabago';
 
   @override
   String get settingsSectionAccessibility => 'Accessibility';
@@ -3025,7 +3020,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get settingsAboutBody =>
-      'Ang Taytay LGU IDS ang app para sa mga residente ng Bayan ng Taytay, Rizal. Inilalabas ito ng pamahalaang bayan.';
+      'Ang Taytay Social Welfare ang app para sa mga residente ng Bayan ng Taytay, Rizal. Inilalabas ito ng pamahalaang bayan.';
 
   @override
   String get settingsAboutReach =>
@@ -3049,14 +3044,14 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get settingsSignOutConsequence =>
-      'Kakailanganin mo ang iyong numero ng cellphone at isang code para makapag-sign in muli. Walang maaalis sa anumang naipadala mo sa Taytay LGU.';
+      'Kakailanganin mo ang iyong numero ng cellphone at isang code para makapag-sign in ulit. Walang maaalis sa anumang naipadala mo sa Taytay LGU.';
 
   @override
   String get settingsStaySignedIn => 'Manatiling naka-sign in';
 
   @override
   String get settingsConsentsTitle =>
-      'Mga pahintulot at hiling tungkol sa account';
+      'Mga pahintulot at request tungkol sa account';
 
   @override
   String get settingsLoadingConsents => 'Nilo-load ang iyong mga pahintulot';
@@ -3073,11 +3068,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get settingsSectionAskingChanges =>
-      'Paghiling ng mga pagbabago sa Taytay LGU';
+      'Pag-request ng mga pagbabago sa Taytay LGU';
 
   @override
   String get settingsRequestsNotOn =>
-      'Hindi pa bukas sa app na ito ang mga hiling na ito. Matatanggap ang mga ito nang personal sa munisipyo, at masasabi sa iyo ng iyong barangay hall kung saan pupunta.';
+      'Hindi pa bukas sa app na ito ang mga request na ito. Matatanggap ang mga ito nang personal sa munisipyo, at masasabi sa iyo ng iyong barangay hall kung saan pupunta.';
 
   @override
   String get settingsAskCorrection => 'Humiling ng pagwawasto';
@@ -3088,7 +3083,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get settingsReauthTitle =>
-      'Maaaring hilingin sa iyong mag-sign in muli. ';
+      'Puwedeng hilingin sa iyong mag-sign in ulit. ';
 
   @override
   String get settingsReauthBody =>
@@ -3100,7 +3095,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get settingsSelfieConsentUnreadable =>
-      'Hindi mabasa ang katayuan ng iyong pahintulot sa selfie. Pakisuri ang iyong koneksyon at subukang muli.';
+      'Hindi mabasa ang status ng iyong pahintulot sa selfie. Pakisuri ang iyong koneksyon at subukan ulit.';
 
   @override
   String get settingsSelfieConsentUnpublished =>
@@ -3108,16 +3103,16 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get settingsSelfieConsentOwed =>
-      'Hindi ka pa pumapayag sa pahintulot sa selfie. Nagtatanong muna ang app bago ito kumuha ng anumang selfie, at maaari kang magpa-verify nang personal sa halip.';
+      'Hindi ka pa pumapayag sa pahintulot sa selfie. Nagtatanong muna ang app bago ito kumuha ng anumang selfie, at puwede kang magpa-verify nang personal sa halip.';
 
   @override
   String settingsSelfieConsentGiven(String version) {
-    return 'Pumayag ka na maaaring kunin at gamitin ng Taytay LGU ang iyong selfie (bersyon $version).';
+    return 'Pumayag ka na puwedeng kunin at gamitin ng Taytay LGU ang iyong selfie (bersyon $version).';
   }
 
   @override
   String settingsSelfieConsentGivenOn(String date, String version) {
-    return 'Pumayag ka noong $date na maaaring kunin at gamitin ng Taytay LGU ang iyong selfie (bersyon $version).';
+    return 'Pumayag ka noong $date na puwedeng kunin at gamitin ng Taytay LGU ang iyong selfie (bersyon $version).';
   }
 
   @override
@@ -3129,11 +3124,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get settingsWithdrawalUnconfirmed =>
-      'Hindi namin makumpirma kung naitala ang pagbawi mo. Ligtas na subukang muli: isang beses lang ito itatala.';
+      'Hindi namin makumpirma kung naitala ang pagbawi mo. Ligtas na subukan ulit: isang beses lang ito itatala.';
 
   @override
   String get settingsWithdrawalNotRecorded =>
-      'Hindi naitala ang pagbawing iyon. Walang nagbago, at maaari mong subukang muli.';
+      'Hindi naitala ang pagbawing iyon. Walang nagbago, at puwede mong subukan ulit.';
 
   @override
   String get settingsWithdrawalRecorded =>
@@ -3145,11 +3140,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get settingsConsentUnconfirmed =>
-      'Hindi namin makumpirma kung naitala ang iyong pahintulot. Ligtas na subukang muli: isang beses lang ito itatala.';
+      'Hindi namin makumpirma kung naitala ang iyong pahintulot. Ligtas na subukan ulit: isang beses lang ito itatala.';
 
   @override
   String get settingsConsentNotRecorded =>
-      'Hindi naitala ang pahintulot na iyon. Walang nagbago, at maaari mong subukang muli.';
+      'Hindi naitala ang pahintulot na iyon. Walang nagbago, at puwede mong subukan ulit.';
 
   @override
   String get settingsWithdrawConsentTitle => 'Bawiin ang pahintulot na ito?';
@@ -3184,7 +3179,7 @@ class AppStringsFil extends AppStrings {
   String get settingsWithdrawConsent => 'Bawiin ang pahintulot na ito';
 
   @override
-  String get settingsAcceptAgain => 'Tanggapin muli';
+  String get settingsAcceptAgain => 'Tanggapin ulit';
 
   @override
   String get settingsConsentKindTerms => 'Terms of Use';
@@ -3211,7 +3206,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String settingsConsentStatementBiometric(String version) {
-    return 'Pumayag na maaaring gamitin ng Taytay LGU ang iyong selfie, bersyon $version';
+    return 'Pumayag na puwedeng gamitin ng Taytay LGU ang iyong selfie, bersyon $version';
   }
 
   @override
@@ -3224,30 +3219,30 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get settingsCloseEffects =>
-      'Agad na magkakabisa ang pagsasara ng iyong account, at hindi ka na makakapag-sign in dito muli. Aalisin dito ang iyong pangalan, petsa ng kapanganakan, contact details, address at profile photo, kakanselahin ang iyong digital ID, at buburahin ang mga litrato ng ID at selfie na ipinadala mo. Hindi na makakatanggap ng abiso mula sa app na ito ang iyong mga telepono. Kung ikaw ang puno ng isang sambahayan sa app, aalisin ang sambahayang iyon. Mananatili sa mga tanggapan ng Taytay LGU ang mga rekord na hawak nila tungkol sa iyo, gaya ng iyong rekord sa tanggapan ng MSWDO at ng mga hiling na isinampa mo. Hindi na ito maaaring bawiin sa app.';
+      'Agad na magkakabisa ang pagsasara ng iyong account, at hindi ka na makakapag-sign in dito ulit. Aalisin dito ang iyong pangalan, date of birth, contact details, address at profile photo, kakanselahin ang iyong Taytay Digital ID, at buburahin ang mga photo ng ID at selfie na ipinadala mo. Hindi na makakatanggap ng abiso mula sa app na ito ang iyong mga telepono. Kung ikaw ang puno ng isang sambahayan sa app, aalisin ang sambahayang iyon. Mananatili sa mga office ng Taytay LGU ang mga rekord na hawak nila tungkol sa iyo, gaya ng iyong rekord sa MSWDO at ng mga request na ipinadala mo. Hindi na ito puwedeng bawiin sa app.';
 
   @override
   String get settingsCloseConfirmTitle => 'Isara ang iyong account?';
 
   @override
   String get settingsCloseConfirm =>
-      'Isasara na ngayon ang iyong account at hindi ka na makakapag-sign in dito muli. Kakanselahin ang iyong digital ID, at aalisin sa account ang iyong mga detalye, litrato at larawan ng ID. Mananatili sa mga tanggapan ng Taytay LGU ang mga rekord na hawak nila tungkol sa iyo. Hindi na ito maaaring bawiin sa app.';
+      'Isasara na ngayon ang iyong account at hindi ka na makakapag-sign in dito ulit. Kakanselahin ang iyong Taytay Digital ID, at aalisin sa account ang iyong mga detalye, photo at photo ng ID. Mananatili sa mga office ng Taytay LGU ang mga rekord na hawak nila tungkol sa iyo. Hindi na ito puwedeng bawiin sa app.';
 
   @override
   String get settingsClosed =>
-      'Sarado na ang iyong account. Hindi ka na makakapag-sign in dito muli, at kanselado na ang iyong digital ID. Mananatili sa mga tanggapan ng Taytay LGU ang mga rekord na hawak nila tungkol sa iyo.';
+      'Sarado na ang iyong account. Hindi ka na makakapag-sign in dito ulit, at kanselado na ang iyong Taytay Digital ID. Mananatili sa mga office ng Taytay LGU ang mga rekord na hawak nila tungkol sa iyo.';
 
   @override
   String get settingsCloseAlreadyClosed =>
-      'Sarado na ang iyong account. Hindi ka na makakapag-sign in dito muli.';
+      'Sarado na ang iyong account. Hindi ka na makakapag-sign in dito ulit.';
 
   @override
   String get settingsCloseNotConfirmed =>
-      'Hindi namin makumpirma kung naisara ang iyong account. Ligtas na subukang muli: isang beses lang naisasara ang isang account.';
+      'Hindi namin makumpirma kung naisara ang iyong account. Ligtas na subukan ulit: isang beses lang naisasara ang isang account.';
 
   @override
   String get settingsCloseNotClosed =>
-      'Hindi naisara ang iyong account. Walang nagbago, at maaari mong subukang muli.';
+      'Hindi naisara ang iyong account. Walang nagbago, at puwede mong subukan ulit.';
 
   @override
   String get settingsHelpGettingHelp => 'Paghingi ng tulong';
@@ -3262,15 +3257,15 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get settingsFaqAccountAnswer =>
-      'Hindi. Bukas sa lahat ang mga anunsyo, kaganapan at listahan ng mga serbisyo ng munisipyo. Kailangan mo lang ng account para sa mga bagay tungkol sa iyo — ang iyong mga aplikasyon, mga dokumento, at ID.';
+      'Hindi. Bukas sa lahat ang mga anunsyo, event at listahan ng mga serbisyo ng munisipyo. Kailangan mo lang ng account para sa mga bagay tungkol sa iyo — ang iyong mga aplikasyon, mga dokumento, at ID.';
 
   @override
   String get settingsFaqVerifyQuestion =>
-      'Bakit nito ipinapakumpirma ang aking pagkakakilanlan?';
+      'Bakit kailangang i-verify ang aking ID?';
 
   @override
   String get settingsFaqVerifyAnswer =>
-      'May mga serbisyong gumagamit ng iyong rekord bilang residente sa Taytay LGU, kaya kailangang matiyak ng tanggapan na ikaw talaga iyon. Isang beses lang ginagawa ang verification at binubuksan nito ang mga serbisyong iyon.';
+      'May mga serbisyong gumagamit ng iyong rekord bilang residente sa Taytay LGU, kaya kailangang matiyak ng office na ikaw talaga iyon. Isang beses lang ginagawa ang verification at binubuksan nito ang mga serbisyong iyon.';
 
   @override
   String get settingsFaqDurationQuestion =>
@@ -3285,7 +3280,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get settingsFaqRecordAnswer =>
-      'Maaari mo itong i-report mula sa screen ng iyong profile o sambahayan. Ang tanggapan ang sumusuri at nagwawasto nito — hindi kailanman direktang binabago ng app ang iyong rekord.';
+      'Puwede mo itong i-report mula sa screen ng iyong profile o sambahayan. Ang office ang sumusuri at nagwawasto nito — hindi kailanman direktang binabago ng app ang iyong rekord.';
 
   @override
   String get settingsFaqLostPhoneQuestion => 'Nawala ang aking telepono.';
@@ -3299,7 +3294,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get settingsHelpContactBody =>
-      'Gamitin ang contact details na nakalathala sa serbisyo, programa o kaganapang itinatanong mo — galing ang mga iyon sa tanggapang namamahala rito. Laging maituturo sa iyo ng iyong barangay hall ang tamang mesa.';
+      'Gamitin ang contact details na nakalathala sa serbisyo, programa o event na itinatanong mo — galing ang mga iyon sa office na namamahala rito. Laging maituturo sa iyo ng iyong barangay hall ang tamang mesa.';
 
   @override
   String get platformConsentBothChanged =>
@@ -3338,7 +3333,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get platformConsentReadChanges =>
-      'Pakibasa kung ano ang nagbago. Para patuloy mong magamit ang iyong account, lagyan ng tsek ang bawat teksto sa ibaba para sumang-ayon dito. Kung hindi ka sumasang-ayon, maaari kang mag-sign out at patuloy na gamitin ang app bilang bisita.';
+      'Pakibasa kung ano ang nagbago. Para patuloy mong magamit ang iyong account, lagyan ng tsek ang bawat teksto sa ibaba para sumang-ayon dito. Kung hindi ka sumasang-ayon, puwede kang mag-sign out at patuloy na gamitin ang app bilang bisita.';
 
   @override
   String get platformReadTerms => 'Basahin ang Terms of Use';
@@ -3348,7 +3343,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get platformAgreementUnconfirmed =>
-      'Hindi namin makumpirma kung naitala ang iyong pagsang-ayon. Ligtas na sumang-ayon muli: isang beses lang ito itatala.';
+      'Hindi namin makumpirma kung naitala ang iyong pagsang-ayon. Ligtas na sumang-ayon ulit: isang beses lang ito itatala.';
 
   @override
   String platformAgreementNotRecorded(String reason) {
@@ -3357,22 +3352,22 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get platformConsentContinueNote =>
-      'Maaari ka ring magpatuloy muna nang wala ito. Magtatanong muli ang app sa susunod na bumalik ka rito.';
+      'Puwede ka ring magpatuloy muna nang wala ito. Magtatanong ulit ang app sa susunod na bumalik ka rito.';
 
   @override
   String get messagingStartUnconfirmed =>
-      'Hindi namin makumpirma kung natanggap ang iyong mensahe. Ligtas itong ipadala muli: hindi ito maipo-post nang dalawang beses. Puwede mo ring tingnan ang Messages.';
+      'Hindi namin makumpirma kung natanggap ang iyong mensahe. Ligtas itong ipadala ulit: hindi ito maipo-post nang dalawang beses. Puwede mo ring tingnan ang Messages.';
 
   @override
   String get messagingReplyUnconfirmed =>
-      'Hindi namin makumpirma kung natanggap ang iyong mensahe. Ligtas itong ipadala muli: hindi ito maipo-post nang dalawang beses.';
+      'Hindi namin makumpirma kung natanggap ang iyong mensahe. Ligtas itong ipadala ulit: hindi ito maipo-post nang dalawang beses.';
 
   @override
   String get messagingNotSent => 'Walang naipadala.';
 
   @override
   String get messagingStartConflict =>
-      'Walang naipadala. May nagkaproblema sa panig namin. Buksan ang Mga mensahe para makita kung ano ang natanggap ng tanggapan bago subukang muli.';
+      'Walang naipadala. May nagkaproblema sa panig namin. Buksan ang Mga mensahe para makita kung ano ang natanggap ng office bago subukan ulit.';
 
   @override
   String verifDate(DateTime date) {
@@ -3383,7 +3378,7 @@ class AppStringsFil extends AppStrings {
   }
 
   @override
-  String get verifUploadNewPhoto => 'Mag-upload ng bagong litrato';
+  String get verifUploadNewPhoto => 'Mag-upload ng bagong photo';
 
   @override
   String get verifAddPhoto => 'Idagdag';
@@ -3402,10 +3397,10 @@ class AppStringsFil extends AppStrings {
   String get verifCouldNotCheckStatus => 'Hindi masuri ang iyong katayuan';
 
   @override
-  String get verifNewPhotoSent => 'Naipadala na ang bagong litrato';
+  String get verifNewPhotoSent => 'Naipadala na ang bagong photo';
 
   @override
-  String get verifPhotoAdded => 'Naidagdag na ang litrato';
+  String get verifPhotoAdded => 'Naidagdag na ang photo';
 
   @override
   String get verifIdType => 'Uri ng ID';
@@ -3434,12 +3429,12 @@ class AppStringsFil extends AppStrings {
 
   @override
   String verifSelfieErasedPendingOn(String date) {
-    return 'Binawi mo ang iyong pahintulot para sa selfie noong $date, kaya binura ang selfie na ipinadala mo. Hindi maaaprubahan ng staff ang hiling na ito hangga\'t hindi ka nagpapadala ng bagong selfie, o maaari kang magpa-verify nang personal sa halip.';
+    return 'Binawi mo ang iyong pahintulot para sa selfie noong $date, kaya binura ang selfie na ipinadala mo. Hindi maaaprubahan ng staff ang request na ito hangga\'t hindi ka nagpapadala ng bagong selfie, o puwede kang magpa-verify nang personal sa halip.';
   }
 
   @override
   String get verifSelfieErasedPending =>
-      'Binawi mo ang iyong pahintulot para sa selfie, kaya binura ang selfie na ipinadala mo. Hindi maaaprubahan ng staff ang hiling na ito hangga\'t hindi ka nagpapadala ng bagong selfie, o maaari kang magpa-verify nang personal sa halip.';
+      'Binawi mo ang iyong pahintulot para sa selfie, kaya binura ang selfie na ipinadala mo. Hindi maaaprubahan ng staff ang request na ito hangga\'t hindi ka nagpapadala ng bagong selfie, o puwede kang magpa-verify nang personal sa halip.';
 
   @override
   String verifSelfieErasedRejectedOn(String date) {
@@ -3457,14 +3452,14 @@ class AppStringsFil extends AppStrings {
   String get verifIdFront => 'Harap ng ID';
 
   @override
-  String get verifIdBackOptional => 'Likod ng ID (opsyonal)';
+  String get verifIdBackOptional => 'Likod ng ID (optional)';
 
   @override
   String get verifSelfie => 'Selfie';
 
   @override
   String get verifMethodInPerson =>
-      'Na-verify nang personal sa tanggapan ng Taytay LGU.';
+      'Na-verify nang personal sa office ng Taytay LGU.';
 
   @override
   String get verifMethodSelfie =>
@@ -3472,11 +3467,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get verifReplacedErased =>
-      'Napalitan: na-verify ka nang personal sa tanggapan, kaya isinara ang iyong hiling na may selfie at binura ang selfie na ipinadala mo.';
+      'Napalitan: na-verify ka nang personal sa office, kaya isinara ang iyong request na may selfie at binura ang selfie na ipinadala mo.';
 
   @override
   String get verifReplaced =>
-      'Napalitan: na-verify ka nang personal sa tanggapan, kaya isinara ang iyong hiling na may selfie.';
+      'Napalitan: na-verify ka nang personal sa office, kaya isinara ang iyong request na may selfie.';
 
   @override
   String get verifStatusTitle => 'Katayuan ng verification';
@@ -3485,7 +3480,7 @@ class AppStringsFil extends AppStrings {
   String get verifResubmitDialogTitle => 'Mensahe sa Taytay LGU';
 
   @override
-  String get verifResubmit => 'Ipadala muli para sa verification';
+  String get verifResubmit => 'Ipadala ulit para sa verification';
 
   @override
   String get verifCategoryPersonalDetails => 'Ang iyong mga detalye';
@@ -3497,10 +3492,10 @@ class AppStringsFil extends AppStrings {
   String get verifCategoryContact => 'Mga detalye sa pakikipag-ugnayan';
 
   @override
-  String get verifCategoryIdPhoto => 'Litrato ng ID';
+  String get verifCategoryIdPhoto => 'Photo ng ID';
 
   @override
-  String get verifCategoryPhoto => 'Litrato mo';
+  String get verifCategoryPhoto => 'Photo mo';
 
   @override
   String get verifCategoryOther => 'Mga detalye';
@@ -3538,7 +3533,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get verifStepVerifiedDetail =>
-      'Mabubuksan ang paghiling ng dokumento, pagmemensahe sa mga tanggapan at pag-apply ng Tulong';
+      'Mabubuksan ang pag-request ng dokumento, pagmemensahe sa mga office at pag-apply ng Tulong';
 
   @override
   String verifSubmittedOn(String date) {
@@ -3547,7 +3542,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get verifPendingBrowseNote =>
-      'Habang naghihintay, maaari kang tumingin ng mga serbisyo, balita at kaganapan, at gumamit ng mga emergency hotline.';
+      'Habang naghihintay, puwede kang tumingin ng mga serbisyo, balita at event, at gumamit ng mga emergency hotline.';
 
   @override
   String get verifVerifiedBody =>
@@ -3565,7 +3560,7 @@ class AppStringsFil extends AppStrings {
   String get verifVerifiedTitle => 'Verified na ang iyong account';
 
   @override
-  String get verifYouCanNow => 'Maaari mo na ngayong';
+  String get verifYouCanNow => 'Puwede mo na ngayong';
 
   @override
   String get verifCanRequestDocuments => 'Humiling ng mga dokumento';
@@ -3575,21 +3570,21 @@ class AppStringsFil extends AppStrings {
       'Mga sertipiko, clearance at permit';
 
   @override
-  String get verifCanMessage => 'Magmensahe sa mga tanggapan ng munisipyo';
+  String get verifCanMessage => 'Magmensahe sa mga office ng munisipyo';
 
   @override
   String get verifCanMessageDetail =>
-      'Magtanong at mag-follow up ng mga hiling';
+      'Magtanong at mag-follow up ng mga request';
 
   @override
-  String get verifCanUseId => 'Gamitin ang iyong Taytay digital ID';
+  String get verifCanUseId => 'Gamitin ang iyong Taytay Digital ID';
 
   @override
   String get verifCanUseIdDetail => 'Ipakita ito sa munisipyo';
 
   @override
   String get verifCompleteProfile =>
-      'Kumpletuhin ang iyong Profile ng Residente';
+      'Kumpletuhin ang iyong Profile ng residente';
 
   @override
   String verifPercentComplete(int percent) {
@@ -3610,14 +3605,14 @@ class AppStringsFil extends AppStrings {
   String get verifSendNewValidId => 'Magpadala ng bagong valid ID';
 
   @override
-  String get verifRetake => 'Kunan muli';
+  String get verifRetake => 'Kunan ulit';
 
   @override
   String get verifNotVerified => 'Hindi pa verified';
 
   @override
   String get verifNotVerifiedBody =>
-      'Hindi pa kinukumpirma ng Taytay LGU ang account na ito. Maaari kang tumingin ng mga serbisyo habang ipinapadala mo ang iyong valid ID at selfie, o magpa-verify nang personal.';
+      'Hindi pa kinukumpirma ng Taytay LGU ang account na ito. Puwede kang tumingin ng mga serbisyo habang ipinapadala mo ang iyong valid ID at selfie, o magpa-verify nang personal.';
 
   @override
   String get verifHeldFromYou => 'Ang hawak ng Taytay LGU mula sa iyo';
@@ -3635,11 +3630,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get verifGateTitleDigitalId =>
-      'I-verify ang iyong account para mabuksan ang iyong digital ID';
+      'I-verify ang iyong account para mabuksan ang iyong Taytay Digital ID';
 
   @override
   String get verifGateTitleMessage =>
-      'I-verify ang iyong account para makapagmensahe sa mga tanggapan';
+      'I-verify ang iyong account para makapagmensahe sa mga office';
 
   @override
   String get verifGateTitleOther =>
@@ -3647,11 +3642,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get verifGateLeadMessage =>
-      'Para sa mga verified na residente ng Taytay ang pagmemensahe sa mga tanggapan ng munisipyo.';
+      'Para sa mga verified na residente ng Taytay ang pagmemensahe sa mga office ng munisipyo.';
 
   @override
   String get verifGateLeadDigitalId =>
-      'Para sa mga verified na residente ng Taytay ang iyong Taytay digital ID.';
+      'Para sa mga verified na residente ng Taytay ang iyong Taytay Digital ID.';
 
   @override
   String get verifGateLeadOther =>
@@ -3677,8 +3672,7 @@ class AppStringsFil extends AppStrings {
   String get verifSuffix => 'Suffix';
 
   @override
-  String get verifKycChooseBirthDate =>
-      'Piliin ang iyong petsa ng kapanganakan';
+  String get verifKycChooseBirthDate => 'Piliin ang iyong date of birth';
 
   @override
   String get verifKycSexHint => 'Ayon sa nakatala sa iyong birth certificate.';
@@ -3705,14 +3699,14 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get verifKycWhyDecline =>
-      'Maaari mo pa ring gamitin ang app na ito para tumingin ng mga serbisyo at anunsyo ng munisipyo. Hindi ka magkakaroon ng digital ID hangga\'t hindi kinukumpirma ng Taytay LGU kung sino ka. Impormasyon lamang ang laman ng mga pahina ng programa.';
+      'Puwede mo pa ring gamitin ang app na ito para tumingin ng mga serbisyo at anunsyo ng munisipyo. Hindi ka magkakaroon ng Taytay Digital ID hangga\'t hindi kinukumpirma ng Taytay LGU kung sino ka. Impormasyon lamang ang laman ng mga pahina ng programa.';
 
   @override
   String get verifKycSaveContinue => 'I-save at magpatuloy';
 
   @override
   String get verifKycNothingSentYet =>
-      'Wala pang naipapadala sa Taytay LGU. Maaari mong suriin ang iyong mga detalye bago ipadala ang mga ito para sa pagsusuri.';
+      'Wala pang naipapadala sa Taytay LGU. Puwede mong suriin ang iyong mga detalye bago ipadala ang mga ito para sa pagsusuri.';
 
   @override
   String get verifProfileUnavailable => 'Hindi available ang profile ngayon.';
@@ -3724,7 +3718,7 @@ class AppStringsFil extends AppStrings {
   String get verifProfileLoading => 'Kinukuha ang iyong profile';
 
   @override
-  String get verifProfileTitle => 'Profile ng Residente';
+  String get verifProfileTitle => 'Profile ng residente';
 
   @override
   String get verifProfileSubmittedTitle => 'Naisumite ang profile';
@@ -3768,7 +3762,7 @@ class AppStringsFil extends AppStrings {
   String get verifSupportingDocuments => 'Mga sumusuportang dokumento';
 
   @override
-  String get verifBirthdate => 'Petsa ng kapanganakan';
+  String get verifBirthdate => 'Date of birth';
 
   @override
   String get verifAge => 'Edad';
@@ -3804,7 +3798,7 @@ class AppStringsFil extends AppStrings {
   String get verifName => 'Pangalan';
 
   @override
-  String get verifSexBirthdate => 'Kasarian · Petsa ng kapanganakan';
+  String get verifSexBirthdate => 'Kasarian · Date of birth';
 
   @override
   String get verifMobile => 'Cellphone';
@@ -3851,19 +3845,19 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get issuanceExplainSubmitted =>
-      'Nasa tanggapan na ang iyong hiling. Wala pang nagsisimulang gumawa nito.';
+      'Nasa office na ang iyong request. Wala pang nagsisimulang gumawa nito.';
 
   @override
   String get issuanceExplainUnderReview =>
-      'Sinusuri ng tanggapan ang iyong hiling at ang iyong mga file. Wala kang kailangang gawin ngayon.';
+      'Sinusuri ng office ang iyong request at ang iyong mga file. Wala kang kailangang gawin ngayon.';
 
   @override
   String get issuanceExplainNeedsInfo =>
-      'May kailangan pa ang tanggapan bago ito makapagpatuloy. Basahin ang hiningi nila, saka ipadala ito rito.';
+      'May kailangan pa ang office bago ito makapagpatuloy. Basahin ang hiningi nila, saka ipadala ito rito.';
 
   @override
   String get issuanceExplainApproved =>
-      'Inaprubahan ng tanggapan ang iyong hiling at inihahanda na ang dokumento. Sasabihan ka rito kapag handa na ito.';
+      'Inaprubahan ng office ang iyong request at inihahanda na ang dokumento. Sasabihan ka rito kapag handa na ito.';
 
   @override
   String get issuanceExplainReadyForPickup =>
@@ -3871,50 +3865,48 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get issuanceExplainReleased =>
-      'Ibinigay na sa iyo ng tanggapan ang dokumento.';
+      'Ibinigay na sa iyo ng office ang dokumento.';
 
   @override
   String get issuanceExplainRejected =>
-      'Hindi mai-isyu ng tanggapan ang dokumentong ito. Nasa ibaba ang kanilang dahilan.';
+      'Hindi mai-isyu ng office ang dokumentong ito. Nasa ibaba ang kanilang dahilan.';
 
   @override
-  String get issuanceExplainCancelled => 'Kinansela ang hiling na ito.';
+  String get issuanceExplainCancelled => 'Kinansela ang request na ito.';
 
   @override
   String get issuanceExplainUpdated =>
-      'May binago ang tanggapan sa hiling na ito. Magtanong sa tanggapan kung may hindi malinaw.';
+      'May binago ang office sa request na ito. Magtanong sa office kung may hindi malinaw.';
 
   @override
-  String get issuanceHistorySent => 'Ipinadala mo ang hiling';
+  String get issuanceHistorySent => 'Ipinadala mo ang request';
 
   @override
-  String get issuanceHistoryCancelled => 'Kinansela mo ang hiling';
+  String get issuanceHistoryCancelled => 'Kinansela mo ang request';
 
   @override
-  String get issuanceHistoryAnswered => 'Ipinadala mo ang hiningi ng tanggapan';
+  String get issuanceHistoryAnswered => 'Ipinadala mo ang hiningi ng office';
 
   @override
-  String get issuanceHistoryReviewStarted =>
-      'Sinimulan itong suriin ng tanggapan';
+  String get issuanceHistoryReviewStarted => 'Sinimulan itong suriin ng office';
 
   @override
-  String get issuanceHistoryAskedForMore => 'May hiningi pa ang tanggapan';
+  String get issuanceHistoryAskedForMore => 'May hiningi pa ang office';
 
   @override
-  String get issuanceHistoryApproved => 'Inaprubahan ito ng tanggapan';
+  String get issuanceHistoryApproved => 'Inaprubahan ito ng office';
 
   @override
-  String get issuanceHistoryRefused => 'Hindi ito mai-isyu ng tanggapan';
+  String get issuanceHistoryRefused => 'Hindi ito mai-isyu ng office';
 
   @override
-  String get issuanceHistoryReleased =>
-      'Ibinigay na ng tanggapan ang dokumento';
+  String get issuanceHistoryReleased => 'Ibinigay na ng office ang dokumento';
 
   @override
-  String get issuanceHistoryUpdated => 'Na-update ang hiling';
+  String get issuanceHistoryUpdated => 'Na-update ang request';
 
   @override
-  String get issuanceHistoryClaimedNext => 'Makukuha sa tanggapan';
+  String get issuanceHistoryClaimedNext => 'Makukuha sa office';
 
   @override
   String get issuanceHistoryUpcoming => 'Makikita mo ito rito';
@@ -3926,14 +3918,14 @@ class AppStringsFil extends AppStrings {
 
   @override
   String issuanceHistoryByOffice(String date) {
-    return '$date · Tanggapan';
+    return '$date · Office';
   }
 
   @override
   String get issuanceYourNote => 'Ang iyong tala';
 
   @override
-  String get issuanceFromOffice => 'Mula sa tanggapan';
+  String get issuanceFromOffice => 'Mula sa office';
 
   @override
   String get issuanceAccessSignInTitle =>
@@ -3941,25 +3933,25 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get issuanceAccessSignInBody =>
-      'Mababasa mo na ngayon kung ano ang kailangan ng bawat dokumento. Para magpadala ng hiling, mag-sign in gamit ang verified na Taytay account.';
+      'Mababasa mo na ngayon kung ano ang kailangan ng bawat dokumento. Para magpadala ng request, mag-sign in gamit ang verified na Taytay account.';
 
   @override
   String get issuanceAccessVerifyTitle => 'I-verify muna ang iyong account';
 
   @override
   String get issuanceAccessVerifyBody =>
-      'Ang mga verified na residente lamang ng Taytay ang makakapagpadala ng hiling na dokumento, dahil sa iyong pangalan ito iniisyu ng tanggapan. Mababasa mo na ngayon kung ano ang kailangan ng bawat dokumento.';
+      'Ang mga verified na residente lamang ng Taytay ang makakapagpadala ng document request, dahil sa iyong pangalan ito iniisyu ng office. Mababasa mo na ngayon kung ano ang kailangan ng bawat dokumento.';
 
   @override
   String get issuanceLoadNotFoundTitle => 'Hindi makita';
 
   @override
   String get issuanceLoadNotFoundBody =>
-      'Hindi ito available. Maaaring inalis na ito, o pag-aari ito ng ibang account.';
+      'Hindi ito available. Puwedeng inalis na ito, o pag-aari ito ng ibang account.';
 
   @override
   String get issuanceLoadOfflineBody =>
-      'Hindi maabot ang Taytay LGU. Pakisuri ang iyong koneksyon at subukang muli.';
+      'Hindi maabot ang Taytay LGU. Pakisuri ang iyong koneksyon at subukan ulit.';
 
   @override
   String get issuanceLoadFailedThis => 'Hindi ito nakuha';
@@ -3971,55 +3963,54 @@ class AppStringsFil extends AppStrings {
   String get issuanceLoadFailedDocument => 'Hindi nakuha ang dokumentong ito';
 
   @override
-  String get issuanceLoadFailedRequest => 'Hindi nakuha ang hiling na ito';
+  String get issuanceLoadFailedRequest => 'Hindi nakuha ang request na ito';
 
   @override
-  String get issuanceLoadFailedRequests => 'Hindi nakuha ang iyong mga hiling';
+  String get issuanceLoadFailedRequests => 'Hindi nakuha ang iyong mga request';
 
   @override
-  String get issuanceCancelTitle => 'Kanselahin ang hiling na ito?';
+  String get issuanceCancelTitle => 'Kanselahin ang request na ito?';
 
   @override
   String issuanceCancelMessage(String reference) {
-    return 'Ititigil ng tanggapan ang paggawa sa $reference. Hindi na mabubuksang muli ang kinanselang hiling; kailangan mong magpadala ng bago.';
+    return 'Ititigil ng office ang paggawa sa $reference. Hindi na mabubuksan ulit ang kinanselang request; kailangan mong magpadala ng bago.';
   }
 
   @override
-  String get issuanceCancelConfirm => 'Kanselahin ang hiling';
+  String get issuanceCancelConfirm => 'Kanselahin ang request';
 
   @override
   String get issuanceCancelKeep => 'Panatilihin ito';
 
   @override
-  String get issuanceCancelDone => 'Kinansela ang hiling.';
+  String get issuanceCancelDone => 'Kinansela ang request.';
 
   @override
-  String get issuanceCancelButton => 'Kanselahin ang hiling na ito';
+  String get issuanceCancelButton => 'Kanselahin ang request na ito';
 
   @override
-  String get issuanceDetailTitle => 'Hiling na dokumento';
+  String get issuanceDetailTitle => 'Document request';
 
   @override
-  String get issuanceDetailLoading => 'Binubuksan ang iyong hiling';
+  String get issuanceDetailLoading => 'Binubuksan ang iyong request';
 
   @override
-  String get issuanceAskedLabel => 'Hiningi ng tanggapan';
+  String get issuanceAskedLabel => 'Hiningi ng office';
 
   @override
   String get issuanceHowToClaim => 'Paano ito kukunin';
 
   @override
-  String get issuanceBringId =>
-      'Magdala ng valid ID at ng iyong numero ng reperensiya.';
+  String get issuanceBringId => 'Magdala ng valid ID at ng iyong reference no.';
 
   @override
-  String get issuanceRefusalLabel => 'Dahilan ng tanggapan';
+  String get issuanceRefusalLabel => 'Dahilan ng office';
 
   @override
   String get issuanceProgress => 'Pag-usad';
 
   @override
-  String get issuanceYourRequest => 'Ang iyong hiling';
+  String get issuanceYourRequest => 'Ang iyong request';
 
   @override
   String get issuancePurpose => 'Layunin';
@@ -4043,31 +4034,31 @@ class AppStringsFil extends AppStrings {
 
   @override
   String issuancePhotoLoading(String label) {
-    return 'Kinukuha ang litratong ipinadala mo para sa $label';
+    return 'Kinukuha ang photo na ipinadala mo para sa $label';
   }
 
   @override
   String issuancePhotoSemantic(String label) {
-    return 'Ang litratong ipinadala mo para sa $label';
+    return 'Ang photo na ipinadala mo para sa $label';
   }
 
   @override
   String get issuancePhotoOffline =>
-      'Wala kang koneksyon. Kumonekta at subukang muli.';
+      'Wala kang koneksyon. Kumonekta at subukan ulit.';
 
   @override
   String get issuancePhotoUnavailable =>
-      'Hindi maipakita rito ang file na ito. Nasa tanggapan pa rin ito.';
+      'Hindi maipakita rito ang file na ito. Nasa office pa rin ito.';
 
   @override
-  String get issuanceResubmitTitle => 'Ipadala ang hiningi ng tanggapan';
+  String get issuanceResubmitTitle => 'Ipadala ang hiningi ng office';
 
   @override
   String get issuanceResubmitIntro =>
       'Magdagdag ng tala, bagong file, o pareho. Itatabi ang bagong file kasama ng ipinadala mo dati; walang papalitan sa mga naipadala mo.';
 
   @override
-  String get issuanceResubmitNoteLabel => 'Tala para sa tanggapan (opsyonal)';
+  String get issuanceResubmitNoteLabel => 'Tala para sa office (optional)';
 
   @override
   String get issuanceResubmitOptional => 'Bagong file, kung hiningi';
@@ -4076,11 +4067,11 @@ class AppStringsFil extends AppStrings {
   String get issuanceResubmitEmpty => 'Magdagdag muna ng tala o file.';
 
   @override
-  String get issuanceSendToOffice => 'Ipadala sa tanggapan';
+  String get issuanceSendToOffice => 'Ipadala sa office';
 
   @override
   String get issuanceResubmitDone =>
-      'Naipadala na. Susuriin itong muli ng tanggapan.';
+      'Naipadala na. Susuriin ito ulit ng office.';
 
   @override
   String get issuanceRequestTitle => 'Humiling ng dokumento';
@@ -4089,7 +4080,7 @@ class AppStringsFil extends AppStrings {
   String get issuanceFormLoading => 'Binubuksan ang form';
 
   @override
-  String get issuanceReviewButton => 'Suriin ang hiling';
+  String get issuanceReviewButton => 'Suriin ang request';
 
   @override
   String get issuancePurposeLabel => 'Para saan ang dokumento?';
@@ -4100,14 +4091,14 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get issuancePurposeHelp =>
-      'Babasahin ito ng tanggapan. Gawin itong maikli.';
+      'Babasahin ito ng office. Gawin itong maikli.';
 
   @override
   String get issuancePurposeEmpty =>
       'Sabihin kung para saan ang dokumento, halimbawa \"para sa pag-enroll sa paaralan\".';
 
   @override
-  String get issuanceFilesNeeded => 'Mga file na kailangan ng tanggapan';
+  String get issuanceFilesNeeded => 'Mga file na kailangan ng office';
 
   @override
   String issuanceFilesIntro(String accepted) {
@@ -4119,10 +4110,10 @@ class AppStringsFil extends AppStrings {
       'May kulang na sagot. May marka ang mga ito sa itaas.';
 
   @override
-  String get issuanceReviewTitle => 'Suriin ang iyong hiling';
+  String get issuanceReviewTitle => 'Suriin ang iyong request';
 
   @override
-  String get issuanceSendRequest => 'Ipadala ang hiling';
+  String get issuanceSendRequest => 'Ipadala ang request';
 
   @override
   String get issuanceChangeSomething => 'May babaguhin';
@@ -4134,36 +4125,36 @@ class AppStringsFil extends AppStrings {
   String get issuanceFilesSending => 'Mga file na ipapadala mo';
 
   @override
-  String get issuanceKindPhoto => 'litrato';
+  String get issuanceKindPhoto => 'photo';
 
   @override
   String issuanceReviewNotSent(String name) {
-    return '$name: hindi ipapadala (opsyonal)';
+    return '$name: hindi ipapadala (optional)';
   }
 
   @override
   String get issuanceReviewNote =>
-      'Suriin ito bago ipadala. Maaari mong kanselahin ang hiling hangga\'t hindi pa ito sinisimulan ng tanggapan. Pagkatapos noon, magmensahe sa tanggapan.';
+      'Suriin ito bago ipadala. Puwede mong kanselahin ang request hangga\'t hindi pa ito sinisimulan ng office. Pagkatapos noon, magmensahe sa office.';
 
   @override
-  String get issuanceDoneTitle => 'Nasa tanggapan na ang iyong hiling';
+  String get issuanceDoneTitle => 'Nasa office na ang iyong request';
 
   @override
   String get issuanceDoneMessage =>
-      'Itago ang numerong ito. Ginagamit ito ng tanggapan kapag nagtanong ka tungkol sa iyong hiling.';
+      'Itago ang numerong ito. Ginagamit ito ng office kapag nagtanong ka tungkol sa iyong request.';
 
   @override
   String get issuanceDocument => 'Dokumento';
 
   @override
-  String get issuanceOffice => 'Tanggapan';
+  String get issuanceOffice => 'Office';
 
   @override
   String get issuanceDoneNote =>
-      'Susuriin ito ng tanggapan. Makikita rito at sa iyong mga notification ang bawat hakbang, pati kung kailan ito handa nang kunin.';
+      'Susuriin ito ng office. Makikita rito at sa iyong mga notification ang bawat hakbang, pati kung kailan ito handa nang kunin.';
 
   @override
-  String get issuanceFollowRequest => 'Subaybayan ang hiling na ito';
+  String get issuanceFollowRequest => 'Subaybayan ang request na ito';
 
   @override
   String get issuanceBackToDocuments => 'Bumalik sa mga dokumento';
@@ -4176,15 +4167,15 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get issuanceUnconfirmedSubmit =>
-      'Hindi namin makumpirma kung natanggap ang iyong hiling. Ligtas na ipadala muli ang parehong hiling: hindi ito maihahain nang dalawang beses. Puwede mo ring tingnan ang Aking mga hiling na dokumento.';
+      'Hindi namin makumpirma kung natanggap ang iyong request. Ligtas na ipadala ulit ang parehong request: hindi ito maihahain nang dalawang beses. Puwede mo ring tingnan ang Aking mga document request.';
 
   @override
   String get issuanceUnconfirmedResubmit =>
-      'Hindi namin makumpirma kung natanggap ang iyong mga ipinadala. Ligtas itong ipadala muli: hindi ito maihahain nang dalawang beses. Puwede ka ring bumalik at buksan ang hiling para tingnan.';
+      'Hindi namin makumpirma kung natanggap ang iyong mga ipinadala. Ligtas itong ipadala ulit: hindi ito maihahain nang dalawang beses. Puwede ka ring bumalik at buksan ang request para tingnan.';
 
   @override
   String get issuanceUnconfirmedCancel =>
-      'Hindi namin makumpirma kung natanggap ang iyong pagkansela. Ligtas na subukang muli: isang beses lang makakansela ang hiling. Puwede ka ring bumalik at buksan ang hiling para tingnan.';
+      'Hindi namin makumpirma kung natanggap ang iyong pagkansela. Ligtas na subukan ulit: isang beses lang makakansela ang request. Puwede ka ring bumalik at buksan ang request para tingnan.';
 
   @override
   String get issuanceFailVerifyTitle =>
@@ -4196,46 +4187,46 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get issuanceFailForbiddenBody =>
-      'Hindi bukas sa account na ito ang paghiling ng dokumento. Masasabi pa sa iyo ng munisipyo.';
+      'Hindi bukas sa account na ito ang pag-request ng dokumento. Masasabi pa sa iyo ng munisipyo.';
 
   @override
   String get issuanceFailOfflineBody =>
-      'Nandito pa sa telepono ang iyong mga sagot. Kumonekta sa internet at subukang muli.';
+      'Nandito pa sa telepono ang iyong mga sagot. Kumonekta sa internet at subukan ulit.';
 
   @override
   String get issuanceFailCheckBody =>
-      'May bahaging hindi matanggap ng tanggapan. Tingnan ang mga may marka sa ibaba.';
+      'May bahaging hindi matanggap ng office. Tingnan ang mga may marka sa ibaba.';
 
   @override
   String get issuanceFailFileBody =>
-      'May file na masyadong malaki o hindi mabasa. Pumili ng mas maliit na litrato o ibang file, at subukang muli.';
+      'May file na masyadong malaki o hindi mabasa. Pumili ng mas maliit na photo o ibang file, at subukan ulit.';
 
   @override
   String get issuanceFailRateBody =>
-      'Maghintay ng ilang minuto, saka subukang muli.';
+      'Maghintay ng ilang minuto, saka subukan ulit.';
 
   @override
   String get issuanceFailKeyConflictBody =>
-      'May nagkaproblema sa aming panig. Buksan ang Aking mga hiling na dokumento para tingnan kung ano ang nasa tanggapan bago subukang muli.';
+      'May nagkaproblema sa aming panig. Buksan ang Aking mga document request para tingnan kung ano ang nasa office bago subukan ulit.';
 
   @override
   String get issuanceFailMovedBody =>
-      'May ginawa na rito ang tanggapan. Bumalik at buksan itong muli para makita kung nasaan na ito.';
+      'May ginawa na rito ang office. Bumalik at buksan ito ulit para makita kung nasaan na ito.';
 
   @override
   String get issuanceFailGoneTitle => 'Hindi na available';
 
   @override
   String get issuanceFailGoneBody =>
-      'Hindi na ito nakalista sa tanggapan. Bumalik sa listahan para makita kung ano ang available.';
+      'Hindi na ito nakalista sa office. Bumalik sa listahan para makita kung ano ang available.';
 
   @override
   String get issuanceFailSessionBody =>
-      'Natapos ang iyong session. Mag-sign in, saka subukang muli.';
+      'Natapos ang iyong session. Mag-sign in, saka subukan ulit.';
 
   @override
   String get issuanceFailServerBody =>
-      'May nagkaproblema sa aming panig. Subukang muli maya-maya.';
+      'May nagkaproblema sa aming panig. Subukan ulit maya-maya.';
 
   @override
   String get issuanceFeeNotStated => 'Walang nakasaad na bayad';
@@ -4245,7 +4236,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String issuanceFee(String amount) {
-    return 'Bayad: $amount, babayaran sa tanggapan';
+    return 'Bayad: $amount, babayaran sa office';
   }
 
   @override
@@ -4286,14 +4277,14 @@ class AppStringsFil extends AppStrings {
   String get issuanceSearchHint => 'Maghanap ng dokumento';
 
   @override
-  String get issuanceMyRequests => 'Aking mga hiling na dokumento';
+  String get issuanceMyRequests => 'Aking mga document request';
 
   @override
   String get issuanceMyRequestsDetail => 'Subaybayan ang mga ipinadala mo';
 
   @override
   String get issuanceCatalogueIntro =>
-      'Mga sertipiko at certified na kopya na iniisyu ng mga tanggapan ng munisipyo. Pumili ng isa para makita kung ano ang kailangan nito. Anumang bayad ay sa tanggapan binabayaran, hindi kailanman sa app.';
+      'Mga sertipiko at certified na kopya na iniisyu ng mga office ng munisipyo. Pumili ng isa para makita kung ano ang kailangan nito. Anumang bayad ay sa office binabayaran, hindi kailanman sa app.';
 
   @override
   String get issuanceCatalogueLoading => 'Kinukuha ang mga dokumento';
@@ -4303,7 +4294,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get issuanceCatalogueEmptyMessage =>
-      'Wala pang inilistang dokumento sa app ang mga tanggapan ng munisipyo. Maaari ka pa ring magtanong sa Munisipyo.';
+      'Wala pang inilistang dokumento sa app ang mga office ng munisipyo. Puwede ka pa ring magtanong sa Munisipyo.';
 
   @override
   String get issuanceNoMatchTitle => 'Walang tugmang dokumento';
@@ -4316,7 +4307,7 @@ class AppStringsFil extends AppStrings {
   String get issuanceTypeTitle => 'Detalye ng dokumento';
 
   @override
-  String get issuanceRequestThis => 'Hilingin ang dokumentong ito';
+  String get issuanceRequestThis => 'I-request ang dokumentong ito';
 
   @override
   String get issuanceTypeLoading => 'Binubuksan ang dokumentong ito';
@@ -4332,27 +4323,27 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get issuanceNoFilesNeeded =>
-      'Walang file. Sapat na ang layunin ng iyong hiling.';
+      'Walang file. Sapat na ang layunin ng iyong request.';
 
   @override
   String issuanceSendEachAs(String accepted) {
-    return 'Ipadala ang bawat isa bilang litrato o file: $accepted.';
+    return 'Ipadala ang bawat isa bilang photo o file: $accepted.';
   }
 
   @override
   String get issuanceClaimFallback =>
-      'Sasabihin dito ng tanggapan kung kailan at saan ito kukunin, kapag handa na ito.';
+      'Sasabihin dito ng office kung kailan at saan ito kukunin, kapag handa na ito.';
 
   @override
   String get issuanceNoPicker =>
-      'Hindi makapili ng file ang teleponong ito. Maaaring tanggapin ng tanggapan ang dokumento nang personal sa Munisipyo.';
+      'Hindi makapili ng file ang teleponong ito. Puwedeng tanggapin ng office ang dokumento nang personal sa Munisipyo.';
 
   @override
-  String get issuanceMyRequestsEmptyTitle => 'Wala ka pang hiling na dokumento';
+  String get issuanceMyRequestsEmptyTitle => 'Wala ka pang document request';
 
   @override
   String get issuanceMyRequestsEmptyMessage =>
-      'Kapag humiling ka ng sertipiko o kopya mula sa isang tanggapan ng munisipyo, masusubaybayan mo ito rito.';
+      'Kapag humiling ka ng sertipiko o kopya mula sa isang office ng munisipyo, masusubaybayan mo ito rito.';
 
   @override
   String issuanceSentOn(String date) {
@@ -4360,10 +4351,10 @@ class AppStringsFil extends AppStrings {
   }
 
   @override
-  String get digitalIdTitle => 'Aking Taytay ID';
+  String get digitalIdTitle => 'Taytay Digital ID';
 
   @override
-  String get digitalIdLoading => 'Kinukuha ang iyong digital ID';
+  String get digitalIdLoading => 'Kinukuha ang iyong Taytay Digital ID';
 
   @override
   String get digitalIdUnknownStatus =>
@@ -4377,10 +4368,10 @@ class AppStringsFil extends AppStrings {
   String get digitalIdNotYetIssued => 'Hindi pa naiisyu';
 
   @override
-  String get digitalIdPhotoSemantic => 'Litrato sa ID';
+  String get digitalIdPhotoSemantic => 'Photo sa ID';
 
   @override
-  String get digitalIdPhotoPlaceholder => 'Walang litrato';
+  String get digitalIdPhotoPlaceholder => 'Walang photo';
 
   @override
   String get digitalIdStatusActive => 'Aktibo';
@@ -4459,7 +4450,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get digitalIdStepIssuedDetail =>
-      'Balikan ang pahinang ito mamaya. Karaniwang ang iyong verification selfie ang litrato sa card.';
+      'Balikan ang pahinang ito mamaya. Karaniwang ang iyong verification selfie ang photo sa card.';
 
   @override
   String get digitalIdStepShow => 'Ipakita ang iyong card';
@@ -4473,7 +4464,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get digitalIdAboutWhat =>
-      'Ito ang sariling resident card ng Taytay, hindi pambansang ID ng pamahalaan. Nakasaad sa card ang petsa ng pag-expire nito.';
+      'Ang Taytay Digital ID ay sariling card ng Taytay, hindi national ID ng gobyerno. Nakasaad sa card kung kailan ito mag-e-expire.';
 
   @override
   String get digitalIdAboutStops =>
@@ -4502,7 +4493,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get hhRoleHeadBody =>
-      'Nakatala ka sa Taytay LGU bilang taong nananagot para sa sambahayang ito. Ang tanggapan ang nag-iingat ng talaang iyon. Hindi tumatanggap ng aplikasyon ang app na ito.';
+      'Nakatala ka sa Taytay LGU bilang taong nananagot para sa sambahayang ito. Ang office ang nag-iingat ng talaang iyon. Hindi tumatanggap ng aplikasyon ang app na ito.';
 
   @override
   String get hhRoleMemberBody =>
@@ -4513,14 +4504,14 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get hhHiddenBody =>
-      'Sa kanila ang mga detalye ng iba pang kasama sa iyong sambahayan, hindi sa iyong account — kaya hindi ipinapakita ng app na ito ang kanilang pangalan, kalagayan, o anumang inaplayan nila. Maaaring suriin ng staff ng Taytay LGU ang talaan ng sambahayan kasama mo nang personal.';
+      'Sa kanila ang mga detalye ng iba pang kasama sa iyong sambahayan, hindi sa iyong account — kaya hindi ipinapakita ng app na ito ang kanilang pangalan, kalagayan, o anumang inaplayan nila. Puwedeng suriin ng staff ng Taytay LGU ang talaan ng sambahayan kasama mo nang personal.';
 
   @override
   String get hhNoneTitle => 'Wala pang sambahayan sa iyong account';
 
   @override
   String get hhNoneBody =>
-      'Hindi bahagi ng anumang sambahayan ang iyong account sa app na ito, at hindi ito kayang i-set up ng bersyong ito ng app. May sariling talaan ng sambahayan ang munisipyo, at maaari itong suriin ng staff kasama mo.';
+      'Hindi bahagi ng anumang sambahayan ang iyong account sa app na ito, at hindi ito kayang i-set up ng bersyong ito ng app. May sariling talaan ng sambahayan ang munisipyo, at puwede itong suriin ng staff kasama mo.';
 
   @override
   String get hhCorrectionHeading => 'May mali ba?';
@@ -4548,7 +4539,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get hhFixNoDetailsBody =>
-      'Ang tinatanong lang ng app na ito ay kung anong uri ng bagay ang mali. Ang mga pangalan, impormasyon tungkol sa kalusugan at mga dahilan ay para sa pakikipag-usap sa staff, na maaaring magtala nito nang maayos at kumilos dito.';
+      'Ang tinatanong lang ng app na ito ay kung anong uri ng bagay ang mali. Ang mga pangalan, impormasyon tungkol sa kalusugan at mga dahilan ay para sa pakikipag-usap sa staff, na puwedeng magtala nito nang maayos at kumilos dito.';
 
   @override
   String get hhFixHallTitle => 'Dalhin ito sa munisipyo';
@@ -4569,7 +4560,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get hhFixFailedBody =>
-      'Hindi pa binubuksan ng Taytay LGU ang pag-uulat tungkol sa sambahayan sa app na ito. Walang naipadala, at walang nagbago. Maaari itong iulat nang personal sa munisipyo.';
+      'Hindi pa binubuksan ng Taytay LGU ang pag-uulat tungkol sa sambahayan sa app na ito. Walang naipadala, at walang nagbago. Puwede itong iulat nang personal sa munisipyo.';
 
   @override
   String get hhFixSend => 'Ipadala ang ulat';
@@ -4586,14 +4577,14 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get profGuestBody =>
-      'Mag-sign in gamit ang iyong numero ng cellphone para magkaroon ng iyong digital ID. Bukas pa rin ang pag-browse kahit hindi ka mag-sign in. Impormasyon lamang ang mga pahina ng programa.';
+      'Mag-sign in gamit ang iyong numero ng cellphone para magkaroon ng iyong Taytay Digital ID. Bukas pa rin ang pag-browse kahit hindi ka mag-sign in. Impormasyon lamang ang mga pahina ng programa.';
 
   @override
   String get profYourAccount => 'Ang iyong account';
 
   @override
   String get profUnverifiedBody =>
-      'Hindi pa kinukumpirma ng Taytay LGU ang iyong pagkakakilanlan. Kapag na-verify ka, mabubuksan ang iyong digital ID at ang pag-apply para sa Tulong sa app.';
+      'Hindi pa kinukumpirma ng Taytay LGU ang iyong ID. Kapag na-verify ka, mabubuksan ang iyong Taytay Digital ID at ang pag-apply para sa Tulong sa app.';
 
   @override
   String get profVerifiedResident => 'Verified na residente';
@@ -4609,7 +4600,7 @@ class AppStringsFil extends AppStrings {
       'Ano ang hawak ng Taytay LGU, bakit, at ang iyong mga karapatan dito.';
 
   @override
-  String get profHelpRow => 'Tulong at suporta';
+  String get profHelpRow => 'Suporta';
 
   @override
   String get profHelpRowDetail =>
@@ -4620,10 +4611,10 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get profRequestDocumentsNeedsVerified =>
-      'Kailangan ng verified na account para makapagpadala ng hiling';
+      'Kailangan ng verified na account para makapagpadala ng request';
 
   @override
-  String get profMessageOffice => 'Magmensahe sa isang tanggapan';
+  String get profMessageOffice => 'Magmensahe sa isang office';
 
   @override
   String get profLoadingRecord => 'Nilo-load ang iyong rekord';
@@ -4649,11 +4640,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get profCanonicalNextStep =>
-      'Kung mali ito, pumunta sa munisipyo ng Taytay dala ang wastong ID at ang dokumentong nagpapakita ng tamang detalye. Maaaring direktang i-update ng staff ang iyong rekord. Hindi mo kailangan ang app na ito o ang iyong telepono para gawin ito.';
+      'Kung mali ito, pumunta sa munisipyo ng Taytay dala ang wastong ID at ang dokumentong nagpapakita ng tamang detalye. Puwedeng direktang i-update ng staff ang iyong rekord. Hindi mo kailangan ang app na ito o ang iyong telepono para gawin ito.';
 
   @override
   String get profCanonicalDuringVerification =>
-      'Nasa kalagitnaan ka ng verification ng iyong pagkakakilanlan. Kung humingi roon ang Taytay LGU ng pagwawasto, ang pagsagot dito ang pinakamabilis na paraan para maayos ito.';
+      'Nasa kalagitnaan ka ng verification ng iyong ID. Kung humingi roon ang Taytay LGU ng pagwawasto, ang pagsagot dito ang pinakamabilis na paraan para maayos ito.';
 
   @override
   String get profCheckMyVerification => 'Tingnan ang aking verification';
@@ -4678,7 +4669,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get profContactWhyPurpose =>
-      'Ang numero ng iyong cellphone ang ginagamit ng Taytay LGU para ma-sign in ka at para sabihan ka tungkol sa iyong mga hiling. Opsyonal ang iyong email at ginagamit lang para padalhan ka ng mga kopya.';
+      'Ang numero ng iyong cellphone ang ginagamit ng Taytay LGU para ma-sign in ka at para sabihan ka tungkol sa iyong mga request. Optional ang iyong email at ginagamit lang para padalhan ka ng mga kopya.';
 
   @override
   String get profContactWhoSees =>
@@ -4686,18 +4677,18 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get profContactIfDecline =>
-      'Kung walang numero ng cellphone, hindi ka makakapag-sign in. Maaaring iwanang blangko ang email.';
+      'Kung walang numero ng cellphone, hindi ka makakapag-sign in. Puwedeng iwanang blangko ang email.';
 
   @override
   String get profContactSaved => 'Na-update na ang iyong contact details.';
 
   @override
   String get profContactMaybeNotSavedTitle =>
-      'Maaaring hindi na-save ang iyong mga pagbabago.';
+      'Puwedeng hindi na-save ang iyong mga pagbabago.';
 
   @override
   String get profContactMaybeNotSavedBody =>
-      'Hindi namin ito makumpirma. Ligtas na i-save muli: ang parehong mga detalye ang ipapadala ulit.';
+      'Hindi namin ito makumpirma. Ligtas na i-save ulit: ang parehong mga detalye ang ipapadala ulit.';
 
   @override
   String get profContactNotSavedTitle =>
@@ -4705,7 +4696,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String profContactNotSavedBody(String reason) {
-    return '$reason Walang nabago, at maaaring i-update ito ng munisipyo para sa iyo.';
+    return '$reason Walang nabago, at puwedeng i-update ito ng munisipyo para sa iyo.';
   }
 
   @override
@@ -4745,32 +4736,32 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get profPrivacyNeverKeptBody =>
-      'Hindi itinatago sa iyong telepono ang iyong address, petsa ng kapanganakan, mga larawan ng ID at mga detalye ng sambahayan. Kinukuha lang ng mga screen ang mga ito kapag ipinapakita, at walang isinusulat sa file o cache.';
+      'Hindi itinatago sa iyong telepono ang iyong address, date of birth, mga photo ng ID at mga detalye ng sambahayan. Kinukuha lang ng mga screen ang mga ito kapag ipinapakita, at walang isinusulat sa file o cache.';
 
   @override
   String get profPrivacyLguHoldsTitle => 'Ang hawak ng Taytay LGU';
 
   @override
   String get profPrivacyLguHoldsBody =>
-      'Ang iyong rekord bilang residente ng munisipyo: ang iyong pangalan, petsa ng kapanganakan, address at barangay, kasama ang anumang inaplayan mo. Ang nakikita lang ng staff ay ang kailangan sa kanilang trabaho.';
+      'Ang iyong rekord bilang residente ng munisipyo: ang iyong pangalan, date of birth, address at barangay, kasama ang anumang inaplayan mo. Ang nakikita lang ng staff ay ang kailangan sa kanilang trabaho.';
 
   @override
   String get profPrivacyWhoElseTitle => 'Sino pa ang makakakita nito';
 
   @override
   String get profPrivacyWhoElseBody =>
-      'Walang sinuman sa labas ng Taytay LGU, at walang advertiser. Hindi ibinebenta o ibinabahagi ang iyong impormasyon para sa marketing. Ibinabahagi lamang ito sa ibang tanggapan ng pamahalaan kung iniuutos ito ng batas.';
+      'Walang sinuman sa labas ng Taytay LGU, at walang advertiser. Hindi ibinebenta o ibinabahagi ang iyong impormasyon para sa marketing. Ibinabahagi lamang ito sa ibang office ng pamahalaan kung iniuutos ito ng batas.';
 
   @override
   String get profPrivacyRightsTitle => 'Ang iyong mga karapatan';
 
   @override
   String get profPrivacyRightsBody =>
-      'Sa ilalim ng Data Privacy Act of 2012, maaari mong itanong sa Taytay LGU kung ano ang hawak nito tungkol sa iyo, humingi ng kopya, hilingin na itama ang isang mali, tumutol sa paraan ng paggamit nito, at magreklamo sa National Privacy Commission.';
+      'Sa ilalim ng Data Privacy Act of 2012, puwede mong itanong sa Taytay LGU kung ano ang hawak nito tungkol sa iyo, humingi ng kopya, hilingin na itama ang isang mali, tumutol sa paraan ng paggamit nito, at magreklamo sa National Privacy Commission.';
 
   @override
   String get profPrivacyRightsHow =>
-      'Magtanong sa munisipyo ng Taytay dala ang wastong ID. Maaaring direktang asikasuhin ng staff doon ang iyong rekord. Hindi mo kailangan ang app na ito o ang iyong telepono para gawin ito.';
+      'Magtanong sa munisipyo ng Taytay dala ang wastong ID. Puwedeng direktang asikasuhin ng staff doon ang iyong rekord. Hindi mo kailangan ang app na ito o ang iyong telepono para gawin ito.';
 
   @override
   String get profPrivacyConsentTitle => 'Pagbabago sa iyong pinahintulutan.';
@@ -4784,7 +4775,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get profPrivacyDeleteBody =>
-      'Itinatago ang rekord ng residente ng munisipyo hangga\'t iniuutos ng batas, kaya hindi ito binubura kapag hiniling. Maaaring i-deactivate ng Taytay LGU ang isang account at itama ang mali.';
+      'Itinatago ang rekord ng residente ng munisipyo hangga\'t iniuutos ng batas, kaya hindi ito binubura kapag hiniling. Puwedeng i-deactivate ng Taytay LGU ang isang account at itama ang mali.';
 
   @override
   String get profNameAsPrinted =>
@@ -4800,7 +4791,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get profNameUnknown =>
-      'Hindi namin masuri kung maaaring baguhin ang iyong pangalan. Subukang muli mamaya.';
+      'Hindi namin masuri kung puwedeng baguhin ang iyong pangalan. Subukan ulit mamaya.';
 
   @override
   String get profNameBeforeSendingTitle => 'Ang iyong pangalan at ang iyong ID';
@@ -4818,35 +4809,35 @@ class AppStringsFil extends AppStrings {
 
   @override
   String profNameTooLong(int max) {
-    return 'Hanggang $max karakter lang ang maaaring haba ng iyong pangalan.';
+    return 'Hanggang $max karakter lang ang puwedeng haba ng iyong pangalan.';
   }
 
   @override
   String get profBarangayHeldNote =>
-      'Para baguhin ang iyong barangay, pumunta sa tanggapan ng MSWDO dala ang patunay ng iyong bagong tirahan.';
+      'Para baguhin ang iyong barangay, pumunta sa MSWDO dala ang patunay ng iyong bagong tirahan.';
 
   @override
   String get profBarangayRefusedTitle => 'Hindi nabago ang iyong barangay';
 
   @override
   String get profBarangayRefused =>
-      'Verified na ang iyong account, kaya sa tanggapan ng MSWDO binabago ang iyong barangay. Para baguhin ang iyong barangay, pumunta sa tanggapan ng MSWDO dala ang patunay ng iyong bagong tirahan.';
+      'Verified na ang iyong account, kaya sa MSWDO binabago ang iyong barangay. Para baguhin ang iyong barangay, pumunta sa MSWDO dala ang patunay ng iyong bagong tirahan.';
 
   @override
-  String get profOfficeRecordTitle => 'Ang iyong rekord sa tanggapan ng MSWDO';
+  String get profOfficeRecordTitle => 'Ang iyong rekord sa MSWDO';
 
   @override
   String get profOfficeRecordKeptByOffice =>
-      'Ang tanggapan ang nag-iingat ng rekord na ito. Kung may mali rito, pumunta sa tanggapan ng MSWDO dala ang iyong ID.';
+      'Ang office ang nag-iingat ng rekord na ito. Kung may mali rito, pumunta sa MSWDO dala ang iyong ID.';
 
   @override
   String get profOfficeRecordName => 'Pangalan';
 
   @override
-  String get profOfficeRecordBirthDate => 'Petsa ng kapanganakan';
+  String get profOfficeRecordBirthDate => 'Date of birth';
 
   @override
-  String get profOfficeRecordNotShown => 'Magtanong sa tanggapan ng MSWDO';
+  String get profOfficeRecordNotShown => 'Magtanong sa MSWDO';
 
   @override
   String get profSexFemale => 'Babae';
@@ -4859,7 +4850,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get sectorsIntro =>
-      'Bahagi ng iyong rekord sa Taytay LGU ang iyong mga sektor. Ginagamit ito ng mga tanggapan para makita kung aling mga programa ang maaaring angkop sa iyo.';
+      'Bahagi ng iyong rekord sa Taytay LGU ang iyong mga sektor. Ginagamit ito ng mga office para makita kung aling mga programa ang puwedeng angkop sa iyo.';
 
   @override
   String get sectorsYoursHeading => 'Ang iyong mga sektor';
@@ -4948,16 +4939,16 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get sectorsReturnedNoReason =>
-      'Ibinalik ito ng tanggapan. Maaari kang mag-apply muli.';
+      'Ibinalik ito ng office. Puwede kang mag-apply ulit.';
 
   @override
   String sectorsOfficeSaid(String reason) {
-    return 'Sabi ng tanggapan: $reason';
+    return 'Sabi ng office: $reason';
   }
 
   @override
   String get sectorsChooseSubtitle =>
-      'Piliin ang sektor na angkop sa iyo. Susunod, magdaragdag ka ng litrato ng iyong ID.';
+      'Piliin ang sektor na angkop sa iyo. Susunod, magdaragdag ka ng photo ng iyong ID.';
 
   @override
   String get sectorsSector => 'Sektor';
@@ -4972,19 +4963,19 @@ class AppStringsFil extends AppStrings {
       'Sinusuri ito ng staff ng MSWDO laban sa kanilang mga rekord bago idagdag ang sektor.';
 
   @override
-  String get sectorsPhotoLabel => 'Litrato ng ID';
+  String get sectorsPhotoLabel => 'Photo ng ID';
 
   @override
-  String get sectorsAddPhoto => 'Magdagdag ng litrato';
+  String get sectorsAddPhoto => 'Magdagdag ng photo';
 
   @override
   String sectorsPhotoAdded(String size) {
-    return 'Naidagdag ang litrato · $size';
+    return 'Naidagdag ang photo · $size';
   }
 
   @override
   String get sectorsPhotoNote =>
-      'Tinitingnan ng staff ng Taytay LGU ang litratong ito para maitala ang iyong sektor. Kunan ito sa maliwanag na lugar, at kita ang buong ID sa frame.';
+      'Tinitingnan ng staff ng Taytay LGU ang photo na ito para maitala ang iyong sektor. Kunan ito sa maliwanag na lugar, at kita ang buong ID sa frame.';
 
   @override
   String get sectorsConfirmLabel => 'Akin ang ID na ito';
@@ -4997,11 +4988,11 @@ class AppStringsFil extends AppStrings {
   String get sectorsSend => 'Ipadala para masuri';
 
   @override
-  String get sectorsSourceTitle => 'Idagdag ang litrato';
+  String get sectorsSourceTitle => 'Idagdag ang photo';
 
   @override
   String get sectorsNoSource =>
-      'Hindi makapagdagdag ng litrato rito ang teleponong ito. Maitatala ng MSWDO ang sektor sa munisipyo.';
+      'Hindi makapagdagdag ng photo rito ang teleponong ito. Maitatala ng MSWDO ang sektor sa munisipyo.';
 
   @override
   String get sectorsSentTitle => 'Naipadala ang aplikasyon';
@@ -5025,7 +5016,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get sectorsStepCheckDetail =>
-      'Maaari silang humingi ng mas malinaw na litrato. Makakatanggap ka ng abiso sa app na ito kapag nakapagpasya na sila.';
+      'Puwede silang humingi ng mas malinaw na photo. Makakatanggap ka ng abiso sa app na ito kapag nakapagpasya na sila.';
 
   @override
   String get sectorsStepAdded => 'Naidagdag sa iyong profile';
@@ -5042,18 +5033,18 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get sectorsUnconfirmed =>
-      'Hindi namin makumpirma kung dumating ang iyong aplikasyon. Bago ito ipadala muli, buksan ang Mga sektor at benepisyo: kung nakalagay itong sinusuri, dumating na ito.';
+      'Hindi namin makumpirma kung dumating ang iyong aplikasyon. Bago ito ipadala ulit, buksan ang Mga sektor at benepisyo: kung nakalagay itong sinusuri, dumating na ito.';
 
   @override
   String get sectorsOffline =>
-      'Walang naipadala. Nandito pa sa telepono ang iyong napili at ang litrato. Kumonekta sa internet at ipadala muli.';
+      'Walang naipadala. Nandito pa sa telepono ang iyong napili at ang photo. Kumonekta sa internet at ipadala ulit.';
 
   @override
-  String get sectorsRefusedTitle => 'Hindi tinanggap ang litrato';
+  String get sectorsRefusedTitle => 'Hindi tinanggap ang photo';
 
   @override
   String get sectorsRefused =>
-      'Walang naipadala. Pumili ng mas malinaw na JPEG o PNG na litrato ng ID, hanggang 5 MB, at ipadala muli.';
+      'Walang naipadala. Pumili ng mas malinaw na JPEG o PNG na photo ng ID, hanggang 5 MB, at ipadala ulit.';
 
   @override
   String get sectorsWaitingTitle => 'Nasa rekord mo na o sinusuri pa';
@@ -5074,13 +5065,13 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get sectorsFailedSend =>
-      'Walang naipadala. May nangyaring mali sa aming panig. Subukang muli maya-maya.';
+      'Walang naipadala. May nangyaring mali sa aming panig. Subukan ulit maya-maya.';
 
   @override
-  String get eventsTitle => 'Mga Kaganapan';
+  String get eventsTitle => 'Mga event';
 
   @override
-  String get eventsScopeSemantics => 'Ipakita ang mga kaganapan';
+  String get eventsScopeSemantics => 'Ipakita ang mga event';
 
   @override
   String get eventsScopeUpcoming => 'Paparating';
@@ -5092,34 +5083,32 @@ class AppStringsFil extends AppStrings {
   String get eventsScopePast => 'Nakaraan';
 
   @override
-  String get eventsUnavailableTitle =>
-      'Hindi available ang mga kaganapan ngayon';
+  String get eventsUnavailableTitle => 'Hindi available ang mga event ngayon';
 
   @override
   String get eventsUnavailableBody =>
-      'Hindi namin maabot ang Taytay LGU. Pakisuri ang iyong koneksyon at subukang muli. Nakapaskil din ang mga abiso ng kaganapan sa munisipyo at sa mga barangay hall.';
+      'Hindi namin maabot ang Taytay LGU. Pakisuri ang iyong koneksyon at subukan ulit. Nakapaskil din ang mga abiso ng event sa munisipyo at sa mga barangay hall.';
 
   @override
   String get eventsEmptyUpcomingTitle => 'Walang nakatakda sa ngayon';
 
   @override
   String get eventsEmptyRegisteredTitle =>
-      'Hindi ka pa nakarehistro sa anumang kaganapan';
+      'Hindi ka pa nakarehistro sa anumang event';
 
   @override
-  String get eventsEmptyPastTitle => 'Walang nakaraang kaganapang maipapakita';
+  String get eventsEmptyPastTitle => 'Walang nakaraang event na maipapakita';
 
   @override
   String get eventsEmptyUpcomingBody =>
-      'Lalabas dito ang mga bagong kaganapan ng Taytay LGU kapag inanunsyo na ang mga ito.';
+      'Lalabas dito ang mga bagong event ng Taytay LGU kapag inanunsyo na ang mga ito.';
 
   @override
   String get eventsEmptyRegisteredBody =>
-      'Lalabas dito ang mga kaganapang pinarehistruhan mo.';
+      'Lalabas dito ang mga event na pinarehistruhan mo.';
 
   @override
-  String get eventsEmptyPastBody =>
-      'Lalabas dito ang mga kaganapang natapos na.';
+  String get eventsEmptyPastBody => 'Lalabas dito ang mga event na natapos na.';
 
   @override
   String get eventsLoadMoreFailed => 'Hindi nakuha ang iba pa. ';
@@ -5128,7 +5117,7 @@ class AppStringsFil extends AppStrings {
   String get eventsSeenStillHere => 'Nandito pa rin ang mga nakita mo na.';
 
   @override
-  String get eventsLoadingMore => 'Naglo-load ng iba pang kaganapan';
+  String get eventsLoadingMore => 'Naglo-load ng iba pang event';
 
   @override
   String get eventsLoadMore => 'Mag-load pa';
@@ -5149,7 +5138,7 @@ class AppStringsFil extends AppStrings {
   }
 
   @override
-  String get eventsLoading => 'Naglo-load ng mga kaganapan';
+  String get eventsLoading => 'Naglo-load ng mga event';
 
   @override
   String get eventsCalledOff => 'Kinansela ng Taytay LGU';
@@ -5180,14 +5169,14 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get eventsStateUnknown =>
-      'Magtanong sa tanggapan tungkol sa pagpaparehistro';
+      'Magtanong sa office tungkol sa pagpaparehistro';
 
   @override
   String get eventsGiveUpTitle => 'Bitawan ang iyong puwesto?';
 
   @override
   String get eventsGiveUpConsequence =>
-      'Iaalok ng Taytay LGU ang iyong puwesto sa susunod na naghihintay. Kung magbago ang isip mo, kailangan mong magparehistro muli, at maaaring puno na ang kaganapan pagsapit noon.';
+      'Iaalok ng Taytay LGU ang iyong puwesto sa susunod na naghihintay. Kung magbago ang isip mo, kailangan mong magparehistro ulit, at puwedeng puno na ang event pagsapit noon.';
 
   @override
   String get eventsGiveUpConfirm => 'Bitawan ang aking puwesto';
@@ -5201,11 +5190,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get eventsGiveUpUnconfirmed =>
-      'Hindi namin makumpirma kung nabitawan na ang iyong puwesto. Ligtas itong subukang muli: hindi ito magagawa nang dalawang beses.';
+      'Hindi namin makumpirma kung nabitawan na ang iyong puwesto. Ligtas itong subukan ulit: hindi ito magagawa nang dalawang beses.';
 
   @override
   String get eventsGiveUpTooLate =>
-      'Hindi na maaaring bitawan ang iyong puwesto sa app. Makipag-ugnayan sa Taytay LGU kung hindi ka makakapunta.';
+      'Hindi na puwedeng bitawan ang iyong puwesto sa app. Makipag-ugnayan sa Taytay LGU kung hindi ka makakapunta.';
 
   @override
   String eventsGiveUpFailedStillHeld(String message) {
@@ -5220,20 +5209,20 @@ class AppStringsFil extends AppStrings {
       'Walang app sa device na ito na makapagbubukas ng mapa.';
 
   @override
-  String get eventsEventTitle => 'Kaganapan';
+  String get eventsEventTitle => 'Event';
 
   @override
-  String get eventsOpening => 'Binubuksan ang kaganapan…';
+  String get eventsOpening => 'Binubuksan ang event…';
 
   @override
   String get eventsCalledOffBody =>
-      'Kinansela ng Taytay LGU ang kaganapang ito. Hindi ito matutuloy gaya ng nakalista. Magtanong sa tanggapan kung may tanong ka.';
+      'Kinansela ng Taytay LGU ang event na ito. Hindi ito matutuloy gaya ng nakalista. Magtanong sa office kung may tanong ka.';
 
   @override
   String get eventsOpenDirections => 'Buksan ang direksyon';
 
   @override
-  String get eventsShareEvent => 'Ibahagi ang kaganapang ito';
+  String get eventsShareEvent => 'Ibahagi ang event na ito';
 
   @override
   String get eventsRegisteredNotice =>
@@ -5252,23 +5241,23 @@ class AppStringsFil extends AppStrings {
   String get eventsFactQuestions => 'Mga tanong';
 
   @override
-  String get eventsWhoCanJoin => 'Sino ang maaaring sumali';
+  String get eventsWhoCanJoin => 'Sino ang puwedeng sumali';
 
   @override
-  String get eventsWhoCanRegister => 'Sino ang maaaring magparehistro';
+  String get eventsWhoCanRegister => 'Sino ang puwedeng magparehistro';
 
   @override
   String get eventsWhatToBring => 'Ano ang dadalhin';
 
   @override
-  String get eventsRegisterForEvent => 'Magparehistro sa kaganapang ito';
+  String get eventsRegisterForEvent => 'Magparehistro sa event na ito';
 
   @override
   String get eventsLguDecides =>
       'Ang Taytay LGU ang magpapasya kung may bakanteng puwesto.';
 
   @override
-  String get eventsReference => 'Reperensiya';
+  String get eventsReference => 'Reference no.';
 
   @override
   String get eventsWaitlistPosition => 'Puwesto sa waitlist';
@@ -5278,11 +5267,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get eventsAbsent =>
-      'Hindi ka naitala ng Taytay LGU bilang dumalo. Kung mali iyon, makipag-ugnayan sa tanggapan.';
+      'Hindi ka naitala ng Taytay LGU bilang dumalo. Kung mali iyon, makipag-ugnayan sa office.';
 
   @override
   String get eventsAttendanceNotRecorded =>
-      'Hindi pa naitatala ang pagdalo para sa kaganapang ito.';
+      'Hindi pa naitatala ang pagdalo para sa event na ito.';
 
   @override
   String eventsCapacityOfTotal(int remaining, int total) {
@@ -5307,7 +5296,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String eventsCapacityFull(String line) {
-    return '$line. Masasabi sa iyo ng tanggapan kung may bukas na waitlist.';
+    return '$line. Masasabi sa iyo ng office kung may bukas na waitlist.';
   }
 
   @override
@@ -5316,20 +5305,20 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get eventsOpenToAccounts =>
-      'Sinumang naka-sign in sa app. Hindi mo kailangan ng na-verify na ID para magparehistro sa kaganapang ito.';
+      'Sinumang naka-sign in sa app. Hindi mo kailangan ng na-verify na ID para magparehistro sa event na ito.';
 
   @override
-  String get eventsNotAvailableTitle => 'Hindi available ang kaganapang ito';
+  String get eventsNotAvailableTitle => 'Hindi available ang event na ito';
 
   @override
-  String get eventsSeeAll => 'Tingnan ang lahat ng kaganapan';
+  String get eventsSeeAll => 'Tingnan ang lahat ng event';
 
   @override
   String get eventsOpeningForm => 'Binubuksan ang form ng pagpaparehistro…';
 
   @override
   String get eventsRegistrationNotSwitchedOn =>
-      'Hindi pa binubuksan ang pagpaparehistro sa app na ito. Masasabi sa iyo ng tanggapan ng Taytay na nangangasiwa sa kaganapang ito kung paano sumali.';
+      'Hindi pa binubuksan ang pagpaparehistro sa app na ito. Masasabi sa iyo ng office ng Taytay na nangangasiwa sa event na ito kung paano sumali.';
 
   @override
   String get eventsRegisteringYou => 'Inirerehistro ka…';
@@ -5342,42 +5331,42 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get eventsBlockedAlreadyBody =>
-      'Nasa Taytay LGU na ang iyong puwesto para sa kaganapang ito. Nasa pahina ng kaganapan ang iyong reperensiya.';
+      'Nasa Taytay LGU na ang iyong puwesto para sa event na ito. Nasa pahina ng event ang iyong reference no.';
 
   @override
-  String get eventsBackToEvent => 'Bumalik sa kaganapan';
+  String get eventsBackToEvent => 'Bumalik sa event';
 
   @override
   String get eventsBlockedVerifyTitle =>
-      'Kailangan ng na-verify na account para sa kaganapang ito';
+      'Kailangan ng na-verify na account para sa event na ito';
 
   @override
   String get eventsBlockedVerifyBody =>
-      'Hinihingi ng Taytay LGU na kumpirmado ang iyong pagkakakilanlan bago magparehistro rito. Ilang hakbang lang ang pag-verify, at isang beses lang itong gagawin.';
+      'Hinihingi ng Taytay LGU na kumpirmado ang iyong ID bago magparehistro rito. Ilang hakbang lang ang pag-verify, at isang beses lang itong gagawin.';
 
   @override
   String get eventsBlockedUnsupportedTitle =>
-      'Kailangan ang tanggapan para sa pagpaparehistrong ito';
+      'Kailangan ang office para sa pagpaparehistrong ito';
 
   @override
   String get eventsBlockedUnsupportedBody =>
-      'May idinagdag ang Taytay LGU sa form na ito na hindi maipakita ng bersyong ito ng app. Maaaring makatulong ang pag-update ng app. Hanggang doon, maaari kang irehistro nang personal ng tanggapang nangangasiwa sa kaganapan.';
+      'May idinagdag ang Taytay LGU sa form na ito na hindi maipakita ng bersyong ito ng app. Puwedeng makatulong ang pag-update ng app. Hanggang doon, puwede kang irehistro nang personal ng office na nangangasiwa sa event.';
 
   @override
   String get eventsBlockedNotOpenTitle => 'Hindi bukas ang pagpaparehistro';
 
   @override
   String get eventsBlockedNotOpenBody =>
-      'Hindi tumatanggap ang Taytay LGU ng rehistro para sa kaganapang ito sa ngayon.';
+      'Hindi tumatanggap ang Taytay LGU ng rehistro para sa event na ito sa ngayon.';
 
   @override
-  String get eventsRegistrationSubtitle => 'Pagpaparehistro sa kaganapan';
+  String get eventsRegistrationSubtitle => 'Pagpaparehistro sa event';
 
   @override
   String get eventsStepConfirm => 'Kumpirmahin ang iyong rehistro';
 
   @override
-  String get eventsStepQuestions => 'Mga tanong mula sa tanggapan';
+  String get eventsStepQuestions => 'Mga tanong mula sa office';
 
   @override
   String get eventsStepConsent => 'Bago ka magparehistro';
@@ -5396,7 +5385,7 @@ class AppStringsFil extends AppStrings {
       'Itatala ang rehistrong ito sa account na naka-sign in ka ngayon.';
 
   @override
-  String get eventsFromTheOffice => 'Mula sa tanggapan';
+  String get eventsFromTheOffice => 'Mula sa office';
 
   @override
   String get eventsLguDecidesNextScreen =>
@@ -5410,11 +5399,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String eventsConsentOptional(String label) {
-    return '$label (opsyonal)';
+    return '$label (optional)';
   }
 
   @override
-  String get eventsOutcomeFullTitle => 'Puno na ang kaganapang ito';
+  String get eventsOutcomeFullTitle => 'Puno na ang event na ito';
 
   @override
   String get eventsOutcomeClosedTitle => 'Nagsara na ang pagpaparehistro';
@@ -5436,7 +5425,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String eventsQuoteRequestId(String requestId) {
-    return 'Kung makikipag-ugnayan ka sa tanggapan, banggitin ang $requestId.';
+    return 'Kung makikipag-ugnayan ka sa office, banggitin ang $requestId.';
   }
 
   @override
@@ -5444,43 +5433,43 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get eventsOutcomeRegisteredBody =>
-      'Nasa Taytay LGU na ang iyong puwesto. Banggitin ang iyong reperensiya sa pasukan.';
+      'Nasa Taytay LGU na ang iyong puwesto. Banggitin ang iyong reference no. sa pasukan.';
 
   @override
   String get eventsOutcomeWaitlistedBody =>
-      'Nasa waitlist ka ng Taytay LGU. Inaakyat ng tanggapan ang mga nasa waitlist kapag may nabakanteng puwesto, at makakakita ka ng abiso sa app kapag nangyari iyon.';
+      'Nasa waitlist ka ng Taytay LGU. Inaakyat ng office ang mga nasa waitlist kapag may nabakanteng puwesto, at makakakita ka ng abiso sa app kapag nangyari iyon.';
 
   @override
   String get eventsOutcomeFullBody =>
-      'Naubos na ang lahat ng puwesto bago dumating ang iyong rehistro, at walang waitlist ang kaganapang ito. Walang nairehistro.';
+      'Naubos na ang lahat ng puwesto bago dumating ang iyong rehistro, at walang waitlist ang event na ito. Walang nairehistro.';
 
   @override
   String get eventsOutcomeClosedBody =>
-      'Nagsara ang pagpaparehistro para sa kaganapang ito bago dumating ang iyong rehistro. Walang nairehistro.';
+      'Nagsara ang pagpaparehistro para sa event na ito bago dumating ang iyong rehistro. Walang nairehistro.';
 
   @override
   String get eventsRefusedNeedsVerification =>
-      'Tumatanggap ang kaganapang ito ng rehistro mula sa mga na-verify na account lamang. I-verify muna ang iyong account, saka magparehistro.';
+      'Tumatanggap ang event na ito ng rehistro mula sa mga na-verify na account lamang. I-verify muna ang iyong account, saka magparehistro.';
 
   @override
   String get eventsRefusedNotAllowed =>
-      'Hindi available sa app ang pagpaparehistro sa kaganapan para sa account na ito.';
+      'Hindi available sa app ang pagpaparehistro sa event para sa account na ito.';
 
   @override
   String get eventsRefusedNotListed =>
-      'Hindi na nakalista ang kaganapang ito, kaya hindi makatanggap ang Taytay LGU ng rehistro para rito.';
+      'Hindi na nakalista ang event na ito, kaya hindi makatanggap ang Taytay LGU ng rehistro para rito.';
 
   @override
   String get eventsRefusedNotTaking =>
-      'Hindi tumatanggap ang Taytay LGU ng rehistro para sa kaganapang ito sa ngayon. Nakasaad sa pahina ng kaganapan kung magbubukas ang pagpaparehistro sa ibang pagkakataon.';
+      'Hindi tumatanggap ang Taytay LGU ng rehistro para sa event na ito sa ngayon. Nakasaad sa pahina ng event kung magbubukas ang pagpaparehistro sa ibang pagkakataon.';
 
   @override
   String get eventsRefusedNotAccepted =>
-      'Hindi matanggap ng Taytay LGU ang rehistrong ito gaya ng pagkakapadala. Kung maulit ito, banggitin sa tanggapan ang reperensiya sa ibaba.';
+      'Hindi matanggap ng Taytay LGU ang rehistrong ito gaya ng pagkakapadala. Kung maulit ito, banggitin sa office ang reference sa ibaba.';
 
   @override
   String get eventsRegistrationUnconfirmed =>
-      'Hindi namin makumpirma kung natanggap ang iyong rehistro. Ligtas itong subukang muli: hindi ka mairerehistro nang dalawang beses.';
+      'Hindi namin makumpirma kung natanggap ang iyong rehistro. Ligtas itong subukan ulit: hindi ka mairerehistro nang dalawang beses.';
 
   @override
   String eventsRegistrationNotSent(String message) {
@@ -5501,7 +5490,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get balitaUnavailableBody =>
-      'Hindi namin maabot ang Taytay LGU. Pakisuri ang iyong koneksyon at subukang muli. Nakapaskil din ang mga abiso ng bayan sa munisipyo at sa mga barangay hall.';
+      'Hindi namin maabot ang Taytay LGU. Pakisuri ang iyong koneksyon at subukan ulit. Nakapaskil din ang mga abiso ng bayan sa munisipyo at sa mga barangay hall.';
 
   @override
   String get balitaEmptyTitle => 'Walang bago sa ngayon';
@@ -5532,7 +5521,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get balitaEmptyEventsBody =>
-      'Wala pang nai-post na paparating na kaganapan ng bayan. Aabisuhan ka namin kapag may inanunsyo ang LGU.';
+      'Wala pang nai-post na paparating na event ng bayan. Aabisuhan ka namin kapag may inanunsyo ang LGU.';
 
   @override
   String balitaEmptyCategoryBody(String category) {
@@ -5547,7 +5536,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get balitaShareCopied =>
-      'Nakopya na. Maaari mo itong i-paste sa kahit anong app.';
+      'Nakopya na. Puwede mo itong i-paste sa kahit anong app.';
 
   @override
   String get balitaShareUnavailable =>
@@ -5638,29 +5627,29 @@ class AppStringsFil extends AppStrings {
       'Laging ipinapadala ang mga pampublikong abiso at ang mga mensahe tungkol sa iyong account at seguridad. Sa pamamagitan ng mga ito ka naaabot ng Taytay LGU sa oras ng emergency, o nasasabihan kung may ibang nag-sign in bilang ikaw.';
 
   @override
-  String get dirOfficeDetails => 'Detalye ng tanggapan';
+  String get dirOfficeDetails => 'Detalye ng office';
 
   @override
-  String get dirOfficeNotShownTitle => 'Hindi maipakita ang tanggapang ito';
+  String get dirOfficeNotShownTitle => 'Hindi maipakita ang office na ito';
 
   @override
   String get dirOfficeNotShownBody =>
-      'Hindi maabot ang Taytay LGU, o wala na sa listahan ang tanggapan. Maaari mong subukang muli.';
+      'Hindi maabot ang Taytay LGU, o wala na sa listahan ang office. Puwede mong subukan ulit.';
 
   @override
-  String get dirLoadingOffice => 'Kinukuha ang tanggapan';
+  String get dirLoadingOffice => 'Kinukuha ang office';
 
   @override
   String get dirSearchTitle => 'Maghanap';
 
   @override
-  String get dirMunicipalOffices => 'Mga tanggapan ng munisipyo';
+  String get dirMunicipalOffices => 'Mga office ng munisipyo';
 
   @override
   String get dirNotifications => 'Mga notification';
 
   @override
-  String get dirSearchHint => 'Maghanap ng tanggapan o serbisyo';
+  String get dirSearchHint => 'Maghanap ng office o serbisyo';
 
   @override
   String get dirCategory => 'Kategorya';
@@ -5669,11 +5658,11 @@ class AppStringsFil extends AppStrings {
   String get dirChipAll => 'Lahat';
 
   @override
-  String get dirNoOfficesInCategory => 'Walang tanggapan sa kategoryang ito';
+  String get dirNoOfficesInCategory => 'Walang office sa kategoryang ito';
 
   @override
   String dirNoOfficesFound(String query) {
-    return 'Walang nahanap na tanggapan para sa “$query”';
+    return 'Walang nahanap na office para sa “$query”';
   }
 
   @override
@@ -5681,14 +5670,14 @@ class AppStringsFil extends AppStrings {
       'Sumubok ng ibang salita, o tumingin ayon sa kategorya.';
 
   @override
-  String get dirBrowseAll => 'Tingnan ang lahat ng tanggapan';
+  String get dirBrowseAll => 'Tingnan ang lahat ng office';
 
   @override
   String dirOfficeCountNoun(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'tanggapan',
+      other: 'office',
     );
     return '$_temp0';
   }
@@ -5701,7 +5690,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get dirCantLoadBody =>
-      'Pakisuri ang iyong mobile data o Wi-Fi, saka subukang muli. Nakalista sa ibaba ang mga naka-save na numero ng tanggapan.';
+      'Pakisuri ang iyong mobile data o Wi-Fi, saka subukan ulit. Nakalista sa ibaba ang mga naka-save na numero ng office.';
 
   @override
   String get dirSavedOnPhone => 'Naka-save sa teleponong ito';
@@ -5719,11 +5708,11 @@ class AppStringsFil extends AppStrings {
   }
 
   @override
-  String get dirRepresentativePhoto => 'Halimbawang larawan';
+  String get dirRepresentativePhoto => 'Halimbawang photo';
 
   @override
   String dirRepresentativePhotoCredit(String credit) {
-    return 'Halimbawang larawan · $credit';
+    return 'Halimbawang photo · $credit';
   }
 
   @override
@@ -5742,10 +5731,10 @@ class AppStringsFil extends AppStrings {
   String get dirFactLocation => 'Lokasyon';
 
   @override
-  String get dirFactHours => 'Oras ng tanggapan';
+  String get dirFactHours => 'Oras ng office';
 
   @override
-  String get dirFactPhone => 'Telepono';
+  String get dirFactPhone => 'Contact number';
 
   @override
   String get dirFactEmail => 'Email';
@@ -5760,11 +5749,11 @@ class AppStringsFil extends AppStrings {
   String get dirNewMessage => 'Bagong mensahe';
 
   @override
-  String get dirOfficeDidNotLoadTitle => 'Hindi na-load ang tanggapang ito';
+  String get dirOfficeDidNotLoadTitle => 'Hindi na-load ang office na ito';
 
   @override
   String get dirOfficeDidNotLoadBody =>
-      'Subukang muli, o bumalik sa direktoryo.';
+      'Subukan ulit, o bumalik sa direktoryo.';
 
   @override
   String get dirTopic => 'Paksa';
@@ -5794,7 +5783,7 @@ class AppStringsFil extends AppStrings {
   String get dirTo => 'Para sa';
 
   @override
-  String get dirAttach => 'Mag-attach ng litrato o PDF (opsyonal)';
+  String get dirAttach => 'Mag-attach ng photo o PDF (optional)';
 
   @override
   String get dirEmergencyHeading =>
@@ -5819,7 +5808,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get dirMessageSentBody =>
-      'Aabisuhan ka namin, at naka-save ang usapan sa Aking Account › Mga mensahe.';
+      'Aabisuhan ka namin, at naka-save ang usapan sa Aking account › Mga mensahe.';
 
   @override
   String get dirGoToMessages => 'Pumunta sa Mga mensahe';
@@ -5848,18 +5837,18 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get tulongNoteInformationOnly =>
-      'Impormasyon tungkol sa mga programa ng munisipyo. Mga pahina ito ng impormasyon, hindi aplikasyon.';
+      'Impormasyon tungkol sa mga programa ng munisipyo. Mga pahina ito ng impormasyon; hindi ito tumatanggap ng Tulong request.';
 
   @override
   String get tulongNoteSomeApply =>
-      'Impormasyon tungkol sa mga programa ng munisipyo. May ilang pahina na tumatanggap din ng aplikasyon sa app: buksan ang pahina para makita kung tumatanggap ito.';
+      'Impormasyon tungkol sa mga programa ng munisipyo. May ilang pahina na tumatanggap din ng Tulong request sa app: buksan ang pahina para makita kung tumatanggap ito.';
 
   @override
   String get tulongStaleHeading => 'Hindi ma-refresh ang listahan';
 
   @override
   String tulongStaleMessage(String timestamp) {
-    return 'Ipinapakita ang listahan noong $timestamp. Maaaring nagbago na ito.';
+    return 'Ipinapakita ang listahan noong $timestamp. Puwedeng nagbago na ito.';
   }
 
   @override
@@ -5874,7 +5863,7 @@ class AppStringsFil extends AppStrings {
   String get tulongLoading => 'Kinukuha ang mga programa';
 
   @override
-  String get tulongTryingAgain => 'Sinusubukang muli…';
+  String get tulongTryingAgain => 'Sinusubukan ulit…';
 
   @override
   String get tulongNoMatchTitle => 'Walang programang tugma sa hinanap mo.';
@@ -5927,7 +5916,7 @@ class AppStringsFil extends AppStrings {
   String get tulongShare => 'Ibahagi sa kapamilya';
 
   @override
-  String get tulongFactOffice => 'Tanggapan';
+  String get tulongFactOffice => 'Office';
 
   @override
   String get tulongFactHours => 'Oras';
@@ -5948,22 +5937,21 @@ class AppStringsFil extends AppStrings {
   String get tulongContactOther => 'Kontak';
 
   @override
-  String get tulongNoPhone =>
-      'Wala pang inilalathalang numero ng telepono ang tanggapang ito.';
+  String get tulongNoPhone => 'Wala pang contact number ang office na ito.';
 
   @override
   String get tulongNoCalling => 'Hindi puwedeng tumawag sa device na ito.';
 
   @override
   String get tulongNoAddress =>
-      'Wala pang inilalathalang address ang tanggapang ito.';
+      'Wala pang inilalathalang address ang office na ito.';
 
   @override
   String get tulongNoMaps => 'Hindi mabuksan ang mapa sa device na ito.';
 
   @override
   String get tulongNoOffice =>
-      'Hindi nakaugnay sa isang tanggapan ang programang ito.';
+      'Hindi nakaugnay sa isang office ang programang ito.';
 
   @override
   String get tulongShareSignature => 'Mula sa Taytay LGU';
@@ -5984,7 +5972,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get tulongCheckConnection =>
-      'Pakisuri ang iyong koneksyon at subukang muli.';
+      'Pakisuri ang iyong koneksyon at subukan ulit.';
 
   @override
   String get tulongLoadingOne => 'Kinukuha ang programa';
@@ -5993,33 +5981,32 @@ class AppStringsFil extends AppStrings {
   String get homeGuestTitle => 'Tumitingin bilang bisita';
 
   @override
-  String get homeGuestBody =>
-      'Mag-sign up para makapagmensahe sa mga tanggapan.';
+  String get homeGuestBody => 'Mag-sign up para makapagmensahe sa mga office.';
 
   @override
   String get homeNotVerifiedTitle => 'Hindi pa verified';
 
   @override
   String get homeNotSentBody =>
-      'Wala pang naipapadalang ID. Magpadala sa app, o magpa-verify nang personal sa MSWDO. Mabubuksan ang pagmemensahe sa mga tanggapan kapag verified ka na.';
+      'Wala pang naipapadalang ID. Magpadala sa app, o magpa-verify nang personal sa MSWDO. Mabubuksan ang pagmemensahe sa mga office kapag verified ka na.';
 
   @override
   String get homePendingTitle => 'Hinihintay ang verification';
 
   @override
   String get homePendingBody =>
-      'Sinusuri ng Taytay LGU ang iyong ID. Mabubuksan ang pagmemensahe sa mga tanggapan kapag verified ka na.';
+      'Sinusuri ng Taytay LGU ang iyong ID. Mabubuksan ang pagmemensahe sa mga office kapag verified ka na.';
 
   @override
   String get homeRejectedTitle => 'Hindi tinanggap ang iyong ID';
 
   @override
   String get homeRejectedBody =>
-      'Tingnan kung ano ang aayusin at ipadala itong muli, o magpa-verify nang personal sa MSWDO. Mabubuksan ang pagmemensahe sa mga tanggapan kapag verified ka na.';
+      'Tingnan kung ano ang aayusin at ipadala ito ulit, o magpa-verify nang personal sa MSWDO. Mabubuksan ang pagmemensahe sa mga office kapag verified ka na.';
 
   @override
   String get homeUnlocksOnceVerified =>
-      'Mabubuksan ang pagmemensahe sa mga tanggapan kapag verified ka na.';
+      'Mabubuksan ang pagmemensahe sa mga office kapag verified ka na.';
 
   @override
   String get homeFixAction => 'Tingnan ang aayusin';
@@ -6060,7 +6047,7 @@ class AppStringsFil extends AppStrings {
   String get homeHotlines => 'Mga hotline';
 
   @override
-  String get homeEvents => 'Mga Kaganapan';
+  String get homeEvents => 'Mga event';
 
   @override
   String get homeReadBalita => 'Basahin ang Balita';
@@ -6102,11 +6089,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get coreFailureTimeout =>
-      'Mas natatagalan ito kaysa sa inaasahan. Pakisubukang muli.';
+      'Mas natatagalan ito kaysa sa inaasahan. Pakisubukan ulit.';
 
   @override
   String get coreFailureUnauthenticated =>
-      'Natapos na ang iyong session. Mag-sign in muli para magpatuloy.';
+      'Natapos na ang iyong session. Mag-sign in ulit para magpatuloy.';
 
   @override
   String get coreFailureForbidden =>
@@ -6118,48 +6105,48 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get coreFailureBiometricConsent =>
-      'Walang naipadala. Kailangan ng selfie ang iyong pahintulot sa tekstong tungkol sa selfie na inilalathala ngayon ng Taytay LGU. Sumang-ayon dito, o magpa-beripika nang personal.';
+      'Walang naipadala. Kailangan ng selfie ang iyong pahintulot sa tekstong tungkol sa selfie na inilalathala ngayon ng Taytay LGU. Sumang-ayon dito, o magpa-verify nang personal.';
 
   @override
   String get coreFailureValidation =>
-      'Pakisuri ang mga naka-highlight na detalye at subukang muli.';
+      'Pakisuri ang mga naka-highlight na detalye at subukan ulit.';
 
   @override
   String get coreFailureConflict =>
-      'Naipadala na ito. I-refresh para makita ang pinakabagong katayuan.';
+      'Naipadala na ito. I-refresh para makita ang pinakabagong status.';
 
   @override
   String get coreFailureInvalidStateTransition =>
-      'Umusad na ang hiling na ito. I-refresh para makita ang kasalukuyang katayuan nito.';
+      'Umusad na ang request na ito. I-refresh para makita ang kasalukuyang status nito.';
 
   @override
   String get coreFailureBarangayHeldByOffice =>
-      'Beripikado ang iyong account, kaya sa tanggapan ng MSWDO pinapalitan ang iyong barangay. Para palitan ang iyong barangay, pumunta sa tanggapan ng MSWDO dala ang patunay ng iyong bagong address.';
+      'Verified ang iyong account, kaya sa MSWDO pinapalitan ang iyong barangay. Para palitan ang iyong barangay, pumunta sa MSWDO dala ang patunay ng iyong bagong address.';
 
   @override
   String coreFailureRateLimitedFor(int seconds) {
-    return 'Masyadong maraming subok. Subukang muli pagkalipas ng $seconds segundo.';
+    return 'Masyadong maraming subok. Subukan ulit pagkalipas ng $seconds segundo.';
   }
 
   @override
   String get coreFailureServiceUnavailable =>
-      'Pansamantalang hindi available ang serbisyo. Pakisubukang muli mamaya.';
+      'Pansamantalang hindi available ang serbisyo. Pakisubukan ulit mamaya.';
 
   @override
   String get coreFailureServer =>
-      'May nagkaproblema sa aming panig. Pakisubukang muli.';
+      'May nagkaproblema sa aming panig. Pakisubukan ulit.';
 
   @override
   String get coreFailureContract =>
-      'Hindi namin mabasa ang sagot mula sa server. Pakisubukang muli.';
+      'Hindi namin mabasa ang sagot mula sa server. Pakisubukan ulit.';
 
   @override
   String get coreFailureUnexpected =>
-      'May nangyaring mali. Pakisubukang muli, o makipag-ugnayan sa LGU kung paulit-ulit itong mangyari.';
+      'May nangyaring mali. Pakisubukan ulit, o makipag-ugnayan sa LGU kung paulit-ulit itong mangyari.';
 
   @override
   String get coreFailureFileTooLarge =>
-      'Masyadong malaki ang file na iyon para ipadala. Subukan ang mas maliit na litrato o mas mababang setting ng kalidad.';
+      'Masyadong malaki ang file na iyon para ipadala. Subukan ang mas maliit na photo o mas mababang setting ng kalidad.';
 
   @override
   String get coreFailureCodeInvalid => 'Hindi tinanggap ang code na iyon.';
@@ -6182,11 +6169,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get coreDeepLinkUnavailable =>
-      'Hindi mabuksan ang link na iyon. Maaaring para ito sa mas bagong bersyon ng app, o maaaring wala na ang item na iyon.';
+      'Hindi mabuksan ang link na iyon. Puwedeng para ito sa mas bagong bersyon ng app, o puwedeng wala na ang item na iyon.';
 
   @override
   String get coreDeepLinkActionRefused =>
-      'Sinubukan ng link na iyon na gumawa ng isang bagay para sa iyo. Hindi kailanman kumikilos ang Taytay LGU IDS mula sa isang link — buksan ang item at ikaw mismo ang pumili.';
+      'Sinubukan ng link na iyon na gumawa ng isang bagay para sa iyo. Hindi kailanman kumikilos ang Taytay Social Welfare mula sa isang link — buksan ang item at ikaw mismo ang pumili.';
 
   @override
   String get coreRouteNotFoundTitle => 'Hindi makita ang pahina';
@@ -6203,20 +6190,20 @@ class AppStringsFil extends AppStrings {
       'Kumpirmahin na ikaw ito bago i-on ang app lock';
 
   @override
-  String get coreAppLockUnlockReason => 'Buksan ang Taytay LGU IDS';
+  String get coreAppLockUnlockReason => 'Buksan ang Taytay Social Welfare';
 
   @override
   String get coreSealSemanticLabel => 'Selyo ng Bayan ng Taytay, Rizal';
 
   @override
-  String get corePhotoMunicipalHall => 'Litrato: Munisipyo ng Taytay';
+  String get corePhotoMunicipalHall => 'Photo: Munisipyo ng Taytay';
 
   @override
-  String get corePhotoTiangge => 'Litrato: Tiangge ng Taytay';
+  String get corePhotoTiangge => 'Photo: Tiangge ng Taytay';
 
   @override
   String get corePhotoParishChurch =>
-      'Litrato: Simbahan ng Parokya ni San Juan Bautista';
+      'Photo: Simbahan ng Parokya ni San Juan Bautista';
 
   @override
   String get sharedBiometricDialogTitle =>
@@ -6227,7 +6214,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get sharedBiometricWhat =>
-      'Isang selfie: litrato ng iyong mukha. Ikinukumpara ito ng staff ng Taytay LGU sa litrato sa iyong ID para kumpirmahin na sa iyo ang account na ito, at ito ang litrato sa iyong Taytay digital ID kapag na-verify ka na. Ang litrato ng mukha na ginagamit para kumpirmahin kung sino ang isang tao ay itinuturing na biometric data, kaya hinihingi ng app ang iyong pahintulot bago bumukas ang camera.';
+      'Isang selfie: photo ng iyong mukha. Ikinukumpara ito ng staff ng Taytay LGU sa photo sa iyong ID para kumpirmahin na sa iyo ang account na ito, at ito ang photo sa iyong Taytay Digital ID kapag na-verify ka na. Ang photo ng mukha na ginagamit para kumpirmahin kung sino ang isang tao ay itinuturing na biometric data, kaya hinihingi ng app ang iyong pahintulot bago bumukas ang camera.';
 
   @override
   String get sharedBiometricTextHeading =>
@@ -6240,7 +6227,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get sharedBiometricChoice =>
-      'Ikaw ang magpapasya kung papayag ka. Kung hindi ka papayag, maaari ka pa ring ma-verify nang personal, nang walang selfie. Maaari mong bawiin ang pahintulot na ito anumang oras sa Account, Mga pahintulot at hiling tungkol sa account; kapag binawi mo ito, mabubura ang iyong mga selfie.';
+      'Ikaw ang magpapasya kung papayag ka. Kung hindi ka papayag, puwede ka pa ring ma-verify nang personal, nang walang selfie. Puwede mong bawiin ang pahintulot na ito anumang oras sa Account, Mga pahintulot at request tungkol sa account; kapag binawi mo ito, mabubura ang iyong mga selfie.';
 
   @override
   String get sharedBiometricTick =>
@@ -6278,7 +6265,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String sharedBiometricInPersonPhone(String phone) {
-    return 'Telepono: $phone';
+    return 'Contact number: $phone';
   }
 
   @override
@@ -6294,19 +6281,19 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get sharedBiometricFailed =>
-      'Walang selfie na makukuha hangga\'t hindi alam ng app ang katayuan ng iyong pahintulot. Pakisuri ang iyong koneksyon at subukang muli.';
+      'Walang selfie na makukuha hangga\'t hindi alam ng app ang status ng iyong pahintulot. Pakisuri ang iyong koneksyon at subukan ulit.';
 
   @override
   String get sharedBiometricNotRecorded =>
-      'Hindi naitala ang iyong pahintulot, kaya walang kinuhang selfie. Maaari mong subukang muli.';
+      'Hindi naitala ang iyong pahintulot, kaya walang kinuhang selfie. Puwede mong subukan ulit.';
 
   @override
   String get sharedBiometricNotConfirmed =>
-      'Hindi namin makumpirma kung naitala ang iyong pahintulot, kaya wala pang kinuhang selfie. Ligtas na subukang muli: isang beses lang ito itatala.';
+      'Hindi namin makumpirma kung naitala ang iyong pahintulot, kaya wala pang kinuhang selfie. Ligtas na subukan ulit: isang beses lang ito itatala.';
 
   @override
   String get sharedBiometricWithdrawEffects =>
-      'Kapag binawi mo ito, mabubura sa mismong sandaling iyon ang bawat selfie na ipinadala mo. Ang hiling na ma-verify na naghihintay pa ng pagsusuri ay mangangailangan ng bagong selfie bago ito maaprubahan ng staff, at mawawalan ng litrato ang Taytay digital ID. Mananatili ang mga nagawa na: hindi umaatras ang bisa ng pagbawi.';
+      'Kapag binawi mo ito, mabubura sa mismong sandaling iyon ang bawat selfie na ipinadala mo. Ang request na ma-verify na naghihintay pa ng pagsusuri ay mangangailangan ng bagong selfie bago ito maaprubahan ng staff, at mawawalan ng photo ang Taytay Digital ID. Mananatili ang mga nagawa na: hindi umaatras ang bisa ng pagbawi.';
 
   @override
   String get sharedBiometricWithdrawButton =>
@@ -6353,11 +6340,11 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get sharedBarangayPickerEmpty =>
-      'Wala pang nakalistang barangay. Pakisubukang muli mamaya.';
+      'Wala pang nakalistang barangay. Pakisubukan ulit mamaya.';
 
   @override
   String get sharedBarangayPickerFailed =>
-      'Hindi namin ma-load ang listahan ng mga barangay. Pakisuri ang iyong koneksyon at subukang muli.';
+      'Hindi namin ma-load ang listahan ng mga barangay. Pakisuri ang iyong koneksyon at subukan ulit.';
 
   @override
   String get sharedHoursOpen => 'Bukas';
@@ -6451,7 +6438,7 @@ class AppStringsFil extends AppStrings {
   String get sharedComposerRemoveAttachment => 'Alisin ang attachment';
 
   @override
-  String get sharedComposerAttach => 'Maglakip ng litrato o PDF';
+  String get sharedComposerAttach => 'Maglakip ng photo o PDF';
 
   @override
   String get sharedComposerSend => 'Ipadala';
@@ -6478,7 +6465,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get sharedOfflineMessage =>
-      'Hindi maabot ang Taytay LGU. Pakisuri ang iyong koneksyon at subukang muli.';
+      'Hindi maabot ang Taytay LGU. Pakisuri ang iyong koneksyon at subukan ulit.';
 
   @override
   String get sharedSampleTag => 'HALIMBAWA';
@@ -6496,7 +6483,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get sharedIllustrationSuccess =>
-      'Ilustrasyon: isang tsek, ibig sabihin ay natapos ang hiling.';
+      'Ilustrasyon: isang tsek, ibig sabihin ay natapos ang request.';
 
   @override
   String get sharedConfigStopTitle =>

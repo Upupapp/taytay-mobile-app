@@ -202,7 +202,8 @@ void main() {
       // `.idbtn`: at least 50 tall, the width of the header.
       final Finder id = find.byWidgetPredicate(
         (Widget widget) =>
-            widget is Semantics && widget.properties.label == 'Taytay Digital ID',
+            widget is Semantics &&
+            widget.properties.label == 'Taytay Digital ID',
       );
       expect(
         tester.getSize(id).height,
