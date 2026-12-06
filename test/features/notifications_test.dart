@@ -740,65 +740,67 @@ void main() {
     // TV-20 (owner decision): the app words a keyed notice itself, in the
     // phone's language; status names stay English; no key shows what was
     // sent.
-    for (final (Locale locale, String title, String body) in <(
-      Locale,
-      String,
-      String,
-    )>[
-      (
-        const Locale('en'),
-        'Payout scheduled',
-        'Your payout for Tulong request TUL-2026-00001 is on Aug 18, 2026 at '
-            'Covered court.',
-      ),
-      (
-        const Locale('fil'),
-        'May schedule na ang payout',
-        'Ang payout mo para sa Tulong request TUL-2026-00001 ay sa Aug 18, '
-            '2026, sa Covered court.',
-      ),
-    ]) {
-      testWidgets('a keyed notice is worded by the app (${locale.languageCode})', (
-        tester,
-      ) async {
-        tester.platformDispatcher.localeTestValue = locale;
-        tester.platformDispatcher.localesTestValue = <Locale>[locale];
-        addTearDown(tester.platformDispatcher.clearLocaleTestValue);
-        addTearDown(tester.platformDispatcher.clearLocalesTestValue);
-        await bootInbox(
-          tester,
-          items: <ResidentNotification>[
-            ResidentNotification(
-              id: 'n-key',
-              title: 'Sent title',
-              body: 'Sent body.',
-              sentAt: fixedNow.subtract(const Duration(minutes: 5)),
-              readAt: null,
-              noticeKey: 'tulong.payout-scheduled',
-              params: const NoticeParams(
-                reference: 'TUL-2026-00001',
-                payoutDate: '2026-08-18',
-                venue: 'Covered court',
+    for (final (Locale locale, String title, String body)
+        in <(Locale, String, String)>[
+          (
+            const Locale('en'),
+            'Payout scheduled',
+            'Your payout for Tulong request TUL-2026-00001 is on Aug 18, 2026 at '
+                'Covered court.',
+          ),
+          (
+            const Locale('fil'),
+            'May schedule na ang payout',
+            'Ang payout mo para sa Tulong request TUL-2026-00001 ay sa Aug 18, '
+                '2026, sa Covered court.',
+          ),
+        ]) {
+      testWidgets(
+        'a keyed notice is worded by the app (${locale.languageCode})',
+        (tester) async {
+          tester.platformDispatcher.localeTestValue = locale;
+          tester.platformDispatcher.localesTestValue = <Locale>[locale];
+          addTearDown(tester.platformDispatcher.clearLocaleTestValue);
+          addTearDown(tester.platformDispatcher.clearLocalesTestValue);
+          await bootInbox(
+            tester,
+            items: <ResidentNotification>[
+              ResidentNotification(
+                id: 'n-key',
+                title: 'Sent title',
+                body: 'Sent body.',
+                sentAt: fixedNow.subtract(const Duration(minutes: 5)),
+                readAt: null,
+                noticeKey: 'tulong.payout-scheduled',
+                params: const NoticeParams(
+                  reference: 'TUL-2026-00001',
+                  payoutDate: '2026-08-18',
+                  venue: 'Covered court',
+                ),
               ),
-            ),
-            notification(
-              id: 'n-old',
-              title: 'An older notice',
-              body: 'Worded by the server.',
-            ),
-          ],
-        );
+              notification(
+                id: 'n-old',
+                title: 'An older notice',
+                body: 'Worded by the server.',
+              ),
+            ],
+          );
 
-        expect(find.text(title), findsOneWidget);
-        expect(find.text(body), findsOneWidget);
-        expect(find.text('Sent body.'), findsNothing);
-        expect(find.text('An older notice'), findsOneWidget);
-        expect(find.text('Worded by the server.'), findsOneWidget);
-        expect(
-          find.text(locale.languageCode == 'en' ? '5 min ago' : '5 minuto ang nakalipas'),
-          findsOneWidget,
-        );
-      });
+          expect(find.text(title), findsOneWidget);
+          expect(find.text(body), findsOneWidget);
+          expect(find.text('Sent body.'), findsNothing);
+          expect(find.text('An older notice'), findsOneWidget);
+          expect(find.text('Worded by the server.'), findsOneWidget);
+          expect(
+            find.text(
+              locale.languageCode == 'en'
+                  ? '5 min ago'
+                  : '5 minuto ang nakalipas',
+            ),
+            findsOneWidget,
+          );
+        },
+      );
     }
 
     testWidgets('tapping a targeted message opens that place', (tester) async {

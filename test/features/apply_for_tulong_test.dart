@@ -1230,7 +1230,10 @@ void main() {
       expect(find.text('Sample medical certificate'), findsOneWidget);
       expect(find.text('Photo, 8 bytes'), findsOneWidget);
       expect(find.text('Sent on'), findsOneWidget);
-      expect(find.textContaining(RegExp(r'\d{4}, \d{1,2}:\d{2} [AP]M')), findsOneWidget);
+      expect(
+        find.textContaining(RegExp(r'\d{4}, \d{1,2}:\d{2} [AP]M')),
+        findsOneWidget,
+      );
       expect(find.textContaining('Open the request any time'), findsOneWidget);
 
       await _tap(tester, find.text('Back to the request'));
@@ -1805,7 +1808,10 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.text('Sent on'), findsNothing);
-      expect(find.textContaining(RegExp(r'\d{4}, \d{1,2}:\d{2} [AP]M')), findsNothing);
+      expect(
+        find.textContaining(RegExp(r'\d{4}, \d{1,2}:\d{2} [AP]M')),
+        findsNothing,
+      );
     });
 
     testWidgets('it fits every phone, at 200% text', (tester) async {

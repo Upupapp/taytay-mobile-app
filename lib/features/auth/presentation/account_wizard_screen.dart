@@ -741,9 +741,7 @@ class _AccountWizardScreenState extends State<AccountWizardScreen> {
         _emailVerified = value.emailVerified;
         // The account was opened with no name; the one just saved is what
         // Home greets and draws initials from (D-228).
-        AppDependencies.of(
-          context,
-        ).session.applyGreetingName(
+        AppDependencies.of(context).session.applyGreetingName(
           _first.text.trim(),
           replace: true,
           isFirstName: true,
@@ -1056,10 +1054,8 @@ class _AccountWizardScreenState extends State<AccountWizardScreen> {
     final String? picked = await AppSheet.show<String>(
       context: context,
       title: AppStrings.of(context).verifIdType,
-      builder: (BuildContext sheet) => _IdTypeSheet(
-        selected: _idTypeWire,
-        keys: _idTypeKeys,
-      ),
+      builder: (BuildContext sheet) =>
+          _IdTypeSheet(selected: _idTypeWire, keys: _idTypeKeys),
     );
     if (picked == null || !mounted) return;
     if (!_idTypeKeys.contains(picked)) return;

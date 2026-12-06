@@ -19,7 +19,6 @@ import '../../../l10n/app_localizations.dart';
 import '../../../shared/widgets/outcome_feedback.dart';
 import '../../citizen_api/domain/citizen_contract.dart';
 import '../../news/domain/announcement_repository.dart';
-import '../../profile/domain/profile_fields.dart';
 import '../../profile/domain/resident_profile_detail.dart';
 import '../data/home_catalogue.dart';
 import '../domain/home_content.dart';

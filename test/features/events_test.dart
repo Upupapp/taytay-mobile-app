@@ -342,10 +342,7 @@ void main() {
 
       expect(ManilaTime.formatTime(instant), '10:00 AM');
       expect(ManilaTime.formatDate(instant), 'Aug 5, 2026');
-      expect(
-        ManilaTime.formatDateTime(instant),
-        'Aug 5, 2026, 10:00 AM',
-      );
+      expect(ManilaTime.formatDateTime(instant), 'Aug 5, 2026, 10:00 AM');
     });
 
     test('a device in another timezone reads the same Manila time', () {
@@ -625,7 +622,10 @@ void main() {
       );
 
       expect(find.textContaining('Aug 5, 2026'), findsOneWidget);
-      expect(find.textContaining(RegExp(r'\d{4}, \d{1,2}:\d{2} [AP]M')), findsOneWidget);
+      expect(
+        find.textContaining(RegExp(r'\d{4}, \d{1,2}:\d{2} [AP]M')),
+        findsOneWidget,
+      );
     });
 
     testWidgets('remaining places show only when the office stated them', (

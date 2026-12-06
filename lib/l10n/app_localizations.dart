@@ -1820,49 +1820,49 @@ abstract class AppStrings {
   /// **'Received'**
   String get assistanceStageReceived;
 
-  /// Status of an assistance request: assessment or endorsed (D-223). Which desk holds it is never said. The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A Tulong request's stage, the resident phrase beside its status name (standards round).
   ///
   /// In en, this message translates to:
   /// **'Being assessed'**
   String get assistanceStageBeingAssessed;
 
-  /// Status of an assistance request: approved (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A Tulong request's stage, the resident phrase beside its status name (standards round).
   ///
   /// In en, this message translates to:
   /// **'Approved'**
   String get assistanceStageApproved;
 
-  /// Status of an assistance request: scheduled (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A Tulong request's stage, the resident phrase beside its status name (standards round).
   ///
   /// In en, this message translates to:
   /// **'Payout scheduled'**
   String get assistanceStagePayoutScheduled;
 
-  /// Status of an assistance request: released or completed (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A Tulong request's stage, the resident phrase beside its status name (standards round).
   ///
   /// In en, this message translates to:
   /// **'Released'**
   String get assistanceStageReleased;
 
-  /// Status of an assistance request: returned (D-223). The office's reason is never sent to the app. The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A Tulong request's stage, the resident phrase beside its status name (standards round).
   ///
   /// In en, this message translates to:
   /// **'The office needs more from you — please visit or contact the MSWDO'**
   String get assistanceStageNeedsMore;
 
-  /// Status of an assistance request the office returned, once the resident has sent from the app every document it named (A10). The Filipino text was written by Claude and not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A Tulong request's stage, the resident phrase beside its status name (standards round).
   ///
   /// In en, this message translates to:
   /// **'Sent — waiting for the office to review what you sent'**
   String get assistanceStageDocumentsSent;
 
-  /// Status of an assistance request: rejected (D-223). The office's reason is never sent to the app. The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A Tulong request's stage, the resident phrase beside its status name (standards round).
   ///
   /// In en, this message translates to:
   /// **'Not approved — the MSWDO can tell you why'**
   String get assistanceStageNotApproved;
 
-  /// Status of an assistance request: cancelled (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never "Claimed".
   ///
   /// In en, this message translates to:
   /// **'Cancelled'**
@@ -1874,7 +1874,7 @@ abstract class AppStrings {
   /// **'Expired'**
   String get assistanceStageExpired;
 
-  /// Status of an assistance request this build does not know (D-223): neutral, never a guess. The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// A Tulong request's stage, the resident phrase beside its status name (standards round).
   ///
   /// In en, this message translates to:
   /// **'Status: updated'**
@@ -6584,49 +6584,49 @@ abstract class AppStrings {
   /// **'Edit'**
   String get verifEdit;
 
-  /// Document request status: submitted, not yet picked up by the office. Also a history line.
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never "Claimed".
   ///
   /// In en, this message translates to:
-  /// **'Sent to the office'**
+  /// **'Submitted'**
   String get issuanceStatusSubmitted;
 
-  /// Document request status: the office is reviewing it.
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never "Claimed".
   ///
   /// In en, this message translates to:
-  /// **'Being reviewed'**
+  /// **'Under review'**
   String get issuanceStatusUnderReview;
 
-  /// Document request status: the office asked the resident for more.
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never "Claimed".
   ///
   /// In en, this message translates to:
-  /// **'Needs more from you'**
+  /// **'Returned'**
   String get issuanceStatusNeedsInfo;
 
-  /// Document request status: approved; the document is being prepared.
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never "Claimed".
   ///
   /// In en, this message translates to:
-  /// **'Approved, being prepared'**
+  /// **'Approved'**
   String get issuanceStatusApproved;
 
-  /// Document request status: ready to collect at the office. Also a history line and the next step on the timeline.
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never "Claimed".
   ///
   /// In en, this message translates to:
-  /// **'Ready to claim'**
+  /// **'Ready for pickup'**
   String get issuanceStatusReadyForPickup;
 
-  /// Document request status: the resident has collected the document.
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never "Claimed".
   ///
   /// In en, this message translates to:
-  /// **'Claimed'**
+  /// **'Released'**
   String get issuanceStatusReleased;
 
-  /// Document request status: the office refused to issue the document.
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never "Claimed".
   ///
   /// In en, this message translates to:
-  /// **'Not issued'**
+  /// **'Rejected'**
   String get issuanceStatusRejected;
 
-  /// Document request status this app version does not know (newer server).
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never "Claimed".
   ///
   /// In en, this message translates to:
   /// **'Updated'**
@@ -6740,10 +6740,10 @@ abstract class AppStrings {
   /// **'The request was updated'**
   String get issuanceHistoryUpdated;
 
-  /// Greyed next step on the timeline once the document is ready.
+  /// Request history: the step still to come after ready for pickup (the status is Released; never "Claimed").
   ///
   /// In en, this message translates to:
-  /// **'Claimed at the office'**
+  /// **'Released at the office'**
   String get issuanceHistoryClaimedNext;
 
   /// Under the greyed next step.
@@ -8378,19 +8378,19 @@ abstract class AppStrings {
   /// **'Loading your sectors'**
   String get sectorsLoading;
 
-  /// Status pill: the sector is on the resident's record. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a sector the office recorded.
   ///
   /// In en, this message translates to:
   /// **'Recorded'**
   String get sectorsRecorded;
 
-  /// Status pill: an application is with the MSWDO. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a sector application waiting for the office, as the console calls it.
   ///
   /// In en, this message translates to:
-  /// **'Being checked'**
+  /// **'Waiting'**
   String get sectorsBeingChecked;
 
-  /// Status pill: the MSWDO returned the application. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a sector application the office returned.
   ///
   /// In en, this message translates to:
   /// **'Returned'**
@@ -11371,6 +11371,636 @@ abstract class AppStrings {
   /// In en, this message translates to:
   /// **'Not said'**
   String get householdRelationNotSaid;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): message.received title.
+  ///
+  /// In en, this message translates to:
+  /// **'New message'**
+  String get noticeMessageReceivedTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): message.received body.
+  ///
+  /// In en, this message translates to:
+  /// **'You have a new message from an office.'**
+  String get noticeMessageReceivedBody;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): message.office-received title (staff).
+  ///
+  /// In en, this message translates to:
+  /// **'New office message'**
+  String get noticeMessageOfficeTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): message.office-received body (staff).
+  ///
+  /// In en, this message translates to:
+  /// **'A resident sent a message to your office.'**
+  String get noticeMessageOfficeBody;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): verification.* title.
+  ///
+  /// In en, this message translates to:
+  /// **'Verification update'**
+  String get noticeVerificationTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): verification.approved body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your identity review was approved.'**
+  String get noticeVerificationApprovedBody;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): verification.rejected body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your identity review was rejected.'**
+  String get noticeVerificationRejectedBody;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): verification.verified-in-person body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your identity was verified in person at the office.'**
+  String get noticeVerificationInPersonBody;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): document-request.* title.
+  ///
+  /// In en, this message translates to:
+  /// **'Document request update'**
+  String get noticeDocumentTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): document-request.under-review body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your document request {reference} is being reviewed.'**
+  String noticeDocumentUnderReview(String reference);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): document-request.needs-info body: the status is called Returned (TD-24).
+  ///
+  /// In en, this message translates to:
+  /// **'Your document request {reference} was returned to you: the office needs more from you. Open it to read their message.'**
+  String noticeDocumentReturned(String reference);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): document-request.approved body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your document request {reference} was approved. The office is preparing it.'**
+  String noticeDocumentApproved(String reference);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): document-request.rejected body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your document request {reference} was rejected. Open it to read the reason.'**
+  String noticeDocumentRejected(String reference);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): document-request.ready-for-pickup body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your document for request {reference} is ready for pickup. Open it to see when and where.'**
+  String noticeDocumentReadyForPickup(String reference);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): document-request.released body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your document for request {reference} was released.'**
+  String noticeDocumentReleased(String reference);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): document-request.<any other status> body; status is the English status name.
+  ///
+  /// In en, this message translates to:
+  /// **'Your document request {reference} is now {status}.'**
+  String noticeDocumentOther(String reference, String status);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.cancelled title.
+  ///
+  /// In en, this message translates to:
+  /// **'An event you registered for is cancelled'**
+  String get noticeEventCancelledTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.cancelled body.
+  ///
+  /// In en, this message translates to:
+  /// **'“{title}” has been called off by the office. There is nothing you need to do.'**
+  String noticeEventCancelledBody(String title);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.registration.* title.
+  ///
+  /// In en, this message translates to:
+  /// **'Your event registration changed'**
+  String get noticeEventRegistrationTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.registration.registered body.
+  ///
+  /// In en, this message translates to:
+  /// **'You now have a place at “{title}”.'**
+  String noticeEventRegistered(String title);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.registration.waitlisted body.
+  ///
+  /// In en, this message translates to:
+  /// **'You are on the waitlist for “{title}”. The office moves people up when a place opens.'**
+  String noticeEventWaitlisted(String title);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.registration.cancelled body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your registration for “{title}” was cancelled by the office. Ask the office if you did not expect this.'**
+  String noticeEventRegistrationCancelled(String title);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.changed title.
+  ///
+  /// In en, this message translates to:
+  /// **'An event you registered for has changed'**
+  String get noticeEventChangedTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.changed body, first sentence.
+  ///
+  /// In en, this message translates to:
+  /// **'“{title}” has changed.'**
+  String noticeEventChangedLead(String title);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.changed: the new and the old date and time.
+  ///
+  /// In en, this message translates to:
+  /// **'It is now {now} (it was {before}).'**
+  String noticeEventChangedWhen(String now, String before);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.changed: the same venue, its map link or barangay corrected.
+  ///
+  /// In en, this message translates to:
+  /// **'The venue’s map link or barangay was corrected: {venue}.'**
+  String noticeEventVenueCorrected(String venue);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.changed: the new and the old venue.
+  ///
+  /// In en, this message translates to:
+  /// **'The venue is now {now} (it was {before}).'**
+  String noticeEventVenueChanged(String now, String before);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.changed: who may register now (verified-residents).
+  ///
+  /// In en, this message translates to:
+  /// **'Open to residents whose ID the office has verified.'**
+  String get noticeEventOpenToVerified;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.changed: who may register now (app-accounts).
+  ///
+  /// In en, this message translates to:
+  /// **'Open to anyone signed in to the app. You do not need a verified ID to register.'**
+  String get noticeEventOpenToApp;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.changed: fewer places.
+  ///
+  /// In en, this message translates to:
+  /// **'The office reduced the number of places.'**
+  String get noticeEventFewerPlaces;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.changed body, last sentence.
+  ///
+  /// In en, this message translates to:
+  /// **'Your registration still stands. If you can no longer go, you can give up your place in the app.'**
+  String get noticeEventStillStands;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated title.
+  ///
+  /// In en, this message translates to:
+  /// **'An event you registered for was updated'**
+  String get noticeEventUpdatedTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated body; fields is a list of what changed.
+  ///
+  /// In en, this message translates to:
+  /// **'The office updated {fields} for “{title}”. Open the event to read it. Your registration still stands.'**
+  String noticeEventUpdatedBody(String fields, String title);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'the title'**
+  String get noticeEventFieldTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'the one-line summary'**
+  String get noticeEventFieldSummary;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'the description'**
+  String get noticeEventFieldDetails;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'the category'**
+  String get noticeEventFieldCategory;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'the cover image'**
+  String get noticeEventFieldCover;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'when it starts'**
+  String get noticeEventFieldStartsAt;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'when it ends'**
+  String get noticeEventFieldEndsAt;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'the venue'**
+  String get noticeEventFieldVenue;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'who to ask'**
+  String get noticeEventFieldContact;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'when registration opens or closes'**
+  String get noticeEventFieldRegistrationWindow;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'the number of places'**
+  String get noticeEventFieldCapacity;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'the safe limit'**
+  String get noticeEventFieldSafeLimit;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'the waitlist'**
+  String get noticeEventFieldWaitlist;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'who may register'**
+  String get noticeEventFieldEligibility;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'whether it gives out cash, goods or a benefit'**
+  String get noticeEventFieldGivesOutBenefit;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'who the event is for'**
+  String get noticeEventFieldParticipationNote;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'what to bring'**
+  String get noticeEventFieldReminders;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): Joins the last item of a list in a notice: "a, b and c".
+  ///
+  /// In en, this message translates to:
+  /// **'{first} and {last}'**
+  String noticeListAnd(String first, String last);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): sector.recorded title.
+  ///
+  /// In en, this message translates to:
+  /// **'Sector recorded'**
+  String get noticeSectorRecordedTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): sector.recorded body.
+  ///
+  /// In en, this message translates to:
+  /// **'The office recorded you as {sector}.'**
+  String noticeSectorRecordedBody(String sector);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): sector.returned title.
+  ///
+  /// In en, this message translates to:
+  /// **'Application returned'**
+  String get noticeSectorReturnedTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): sector.returned body.
+  ///
+  /// In en, this message translates to:
+  /// **'The office returned your application to be recorded as {sector}. Open it to read why.'**
+  String noticeSectorReturnedBody(String sector);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): A sector inside a notice sentence.
+  ///
+  /// In en, this message translates to:
+  /// **'a senior citizen'**
+  String get noticeSectorSenior;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): A sector inside a notice sentence.
+  ///
+  /// In en, this message translates to:
+  /// **'a person with disability'**
+  String get noticeSectorPwd;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): A sector inside a notice sentence.
+  ///
+  /// In en, this message translates to:
+  /// **'a solo parent'**
+  String get noticeSectorSoloParent;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.received title.
+  ///
+  /// In en, this message translates to:
+  /// **'Tulong request received'**
+  String get noticeTulongReceivedTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.received body.
+  ///
+  /// In en, this message translates to:
+  /// **'The MSWDO received your Tulong request {reference}. You will get a notice here when it is decided, or if the office needs more documents from you.'**
+  String noticeTulongReceivedBody(String reference);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.returned-contact title.
+  ///
+  /// In en, this message translates to:
+  /// **'Request returned: please contact the MSWDO'**
+  String get noticeTulongReturnedContactTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.returned-contact body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Tulong request {reference} was returned to you because the MSWDO needs more from you before it can go on. Visit or contact the MSWDO to find out what.'**
+  String noticeTulongReturnedContactBody(String reference);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.returned-documents title.
+  ///
+  /// In en, this message translates to:
+  /// **'Request returned: documents needed'**
+  String get noticeTulongReturnedDocumentsTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.returned-documents body; documents is a list joined with semicolons.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Tulong request {reference} was returned to you because the MSWDO still needs: {documents}. Send them from this request in the app, or bring them to the MSWDO.'**
+  String noticeTulongReturnedDocumentsBody(String reference, String documents);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.returned-documents: a document sent that could not be used.
+  ///
+  /// In en, this message translates to:
+  /// **'a new copy of the {document}'**
+  String noticeTulongNewCopy(String document);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.approved title.
+  ///
+  /// In en, this message translates to:
+  /// **'Request approved'**
+  String get noticeTulongApprovedTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.approved body, no program named.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Tulong request {reference} was approved. The MSWDO will tell you when and where to collect it.'**
+  String noticeTulongApprovedBody(String reference);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.approved body with the program.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Tulong request {reference} for {program} was approved. The MSWDO will tell you when and where to collect it.'**
+  String noticeTulongApprovedForBody(String reference, String program);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.payout-postponed title.
+  ///
+  /// In en, this message translates to:
+  /// **'Payout postponed'**
+  String get noticeTulongPayoutPostponedTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.payout-postponed body.
+  ///
+  /// In en, this message translates to:
+  /// **'The payout for your Tulong request {reference} did not go ahead as planned. You do not need to do anything; the MSWDO will tell you the new date.'**
+  String noticeTulongPayoutPostponedBody(String reference);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.payout-scheduled title.
+  ///
+  /// In en, this message translates to:
+  /// **'Payout scheduled'**
+  String get noticeTulongPayoutScheduledTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.payout-scheduled body with the venue; date like Dec 6, 2026.
+  ///
+  /// In en, this message translates to:
+  /// **'Your payout for Tulong request {reference} is on {date} at {venue}.'**
+  String noticeTulongPayoutAtBody(String reference, String date, String venue);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.payout-scheduled body, no venue yet.
+  ///
+  /// In en, this message translates to:
+  /// **'Your payout for Tulong request {reference} is on {date}. The MSWDO will tell you where.'**
+  String noticeTulongPayoutOnBody(String reference, String date);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.released title.
+  ///
+  /// In en, this message translates to:
+  /// **'Tulong released'**
+  String get noticeTulongReleasedTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.released body with the day.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Tulong request {reference} was recorded as handed over to you on {date}. If you did not receive it, contact the MSWDO.'**
+  String noticeTulongReleasedOnBody(String reference, String date);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.released body, no day.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Tulong request {reference} was recorded as handed over to you. If you did not receive it, contact the MSWDO.'**
+  String noticeTulongReleasedBody(String reference);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.rejected title.
+  ///
+  /// In en, this message translates to:
+  /// **'Request rejected'**
+  String get noticeTulongRejectedTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.rejected body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Tulong request {reference} was rejected. The MSWDO can tell you why: visit or contact the office.'**
+  String noticeTulongRejectedBody(String reference);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.cancelled title.
+  ///
+  /// In en, this message translates to:
+  /// **'Request cancelled'**
+  String get noticeTulongCancelledTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.cancelled body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Tulong request {reference} was cancelled. Contact the MSWDO if you did not expect this.'**
+  String noticeTulongCancelledBody(String reference);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.expired title.
+  ///
+  /// In en, this message translates to:
+  /// **'Request expired'**
+  String get noticeTulongExpiredTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): tulong.expired body.
+  ///
+  /// In en, this message translates to:
+  /// **'Your Tulong request {reference} expired before it was finished. Contact the MSWDO if you still need help.'**
+  String noticeTulongExpiredBody(String reference);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): record.* title.
+  ///
+  /// In en, this message translates to:
+  /// **'Your record at the MSWDO'**
+  String get noticeRecordTitle;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): record.corrected body; details like "your name and birth date".
+  ///
+  /// In en, this message translates to:
+  /// **'The MSWDO corrected {details} on its record of you. Open your profile in the app to see your record as the office keeps it.'**
+  String noticeRecordCorrectedBody(String details);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): record.linked body.
+  ///
+  /// In en, this message translates to:
+  /// **'The MSWDO linked your account to its record of you. The app now shows the Tulong and sectors the office records for you.'**
+  String get noticeRecordLinkedBody;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): record.linked: the details corrected at the same time.
+  ///
+  /// In en, this message translates to:
+  /// **'It also corrected {details} on that record to match your ID. Open your profile in the app to see them.'**
+  String noticeRecordLinkedCorrected(String details);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): record.unlinked body.
+  ///
+  /// In en, this message translates to:
+  /// **'The MSWDO unlinked your account from a record it keeps. The app no longer shows Tulong or sectors from that record. If you think this is a mistake, visit the MSWDO.'**
+  String get noticeRecordUnlinkedBody;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): record.*: the details as hers, "your name and sex".
+  ///
+  /// In en, this message translates to:
+  /// **'your {details}'**
+  String noticeRecordYour(String details);
+
+  /// Notice worded by the app from its key (TV-20, owner decision): record.*: a record detail inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'name'**
+  String get noticeRecordName;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): record.*: a record detail inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'sex'**
+  String get noticeRecordSex;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): record.*: a record detail inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'birth date'**
+  String get noticeRecordBirthDate;
+
+  /// Notice worded by the app from its key (TV-20, owner decision): record.*: a record detail inside a list.
+  ///
+  /// In en, this message translates to:
+  /// **'barangay'**
+  String get noticeRecordBarangay;
+
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitted'**
+  String get statusSubmitted;
+
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill.
+  ///
+  /// In en, this message translates to:
+  /// **'Intake review'**
+  String get statusIntakeReview;
+
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill.
+  ///
+  /// In en, this message translates to:
+  /// **'Returned'**
+  String get statusReturned;
+
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill.
+  ///
+  /// In en, this message translates to:
+  /// **'Assessment'**
+  String get statusAssessment;
+
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill.
+  ///
+  /// In en, this message translates to:
+  /// **'Endorsed'**
+  String get statusEndorsed;
+
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved'**
+  String get statusApproved;
+
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill.
+  ///
+  /// In en, this message translates to:
+  /// **'Rejected'**
+  String get statusRejected;
+
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill.
+  ///
+  /// In en, this message translates to:
+  /// **'Scheduled'**
+  String get statusScheduled;
+
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill.
+  ///
+  /// In en, this message translates to:
+  /// **'Released'**
+  String get statusReleased;
+
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill.
+  ///
+  /// In en, this message translates to:
+  /// **'Completed'**
+  String get statusCompleted;
+
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancelled'**
+  String get statusCancelled;
+
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill.
+  ///
+  /// In en, this message translates to:
+  /// **'Expired'**
+  String get statusExpired;
+
+  /// Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill.
+  ///
+  /// In en, this message translates to:
+  /// **'Updated'**
+  String get statusUpdated;
 }
 
 class _AppStringsDelegate extends LocalizationsDelegate<AppStrings> {

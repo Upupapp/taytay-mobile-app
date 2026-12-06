@@ -1,3 +1,5 @@
+import 'package:flutter/foundation.dart' show immutable;
+
 /// A person's name in its four parts (standards round, 6 Dec 2026).
 ///
 /// The server keeps names as first, middle (optional), last and suffix
@@ -7,6 +9,7 @@
 /// not split one for certain it says so (`name_parts_unsure`) and the app asks
 /// the resident for the parts. Joining parts for a greeting or a stand-in is
 /// fine; taking a string apart is not.
+@immutable
 class PersonNameParts {
   const PersonNameParts({
     this.first = '',

@@ -375,7 +375,11 @@ void main() {
       expect(dependencies.session.accessLevel, AccessLevel.unverified);
 
       final RegistrationProfile? saved = auth.savedRegistration;
-      expect(saved?.fullName, 'Juana Dela Cruz');
+      // The name in its parts, never put together or split by the app.
+      expect(saved?.givenName, 'Juana');
+      expect(saved?.familyName, 'Dela Cruz');
+      expect(saved?.middleName, '');
+      expect(saved?.suffix, '');
       expect(saved?.mobile, '09171234567');
       expect(saved?.email, 'juana.delacruz@example.com');
       expect(saved?.barangayId, _doloresId);
@@ -859,7 +863,10 @@ void main() {
       await _toTerms(tester);
 
       expect(find.byKey(wizardNoticePublishedKey), findsOneWidget);
-      expect(find.text('Version 2026.1 · Updated Nov 20, 2026'), findsOneWidget);
+      expect(
+        find.text('Version 2026.1 · Updated Nov 20, 2026'),
+        findsOneWidget,
+      );
       expect(find.text('Ano ang kinokolekta'), findsOneWidget);
       expect(find.textContaining('DRAFT'), findsNothing);
       expect(find.textContaining('to be inserted'), findsNothing);

@@ -66,13 +66,12 @@ abstract final class AssistanceCopy {
 
   /// What the resident is to do or know beside the status name: only for a
   /// stage whose words say more than the name does.
-  static String? phrase(AppStrings s, AssistanceStage stage) =>
-      switch (stage) {
-        AssistanceStage.needsMore ||
-        AssistanceStage.documentsSent ||
-        AssistanceStage.notApproved => AssistanceCopy.stage(s, stage),
-        _ => null,
-      };
+  static String? phrase(AppStrings s, AssistanceStage stage) => switch (stage) {
+    AssistanceStage.needsMore ||
+    AssistanceStage.documentsSent ||
+    AssistanceStage.notApproved => AssistanceCopy.stage(s, stage),
+    _ => null,
+  };
 
   static IconData icon(AssistanceStage stage) => switch (stage) {
     AssistanceStage.received => TaytayIcons.inbox,

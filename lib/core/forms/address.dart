@@ -27,7 +27,10 @@ String addressLine({
 String purokShown(String purok) {
   final String value = purok.trim();
   if (value.isEmpty) return '';
-  if (RegExp(r'^(purok|prk\.?|sitio)\b', caseSensitive: false).hasMatch(value)) {
+  if (RegExp(
+    r'^(purok|prk\.?|sitio)\b',
+    caseSensitive: false,
+  ).hasMatch(value)) {
     return value;
   }
   return 'Purok $value';

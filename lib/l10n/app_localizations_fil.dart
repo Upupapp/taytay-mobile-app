@@ -1022,37 +1022,37 @@ class AppStringsFil extends AppStrings {
   String get assistanceStageReceived => 'Natanggap';
 
   @override
-  String get assistanceStageBeingAssessed => 'Sinusuri';
+  String get assistanceStageBeingAssessed => 'Ina-assess pa';
 
   @override
-  String get assistanceStageApproved => 'Aprubado';
+  String get assistanceStageApproved => 'Approved na';
 
   @override
-  String get assistanceStagePayoutScheduled => 'Nakaiskedyul na ang pagkuha';
+  String get assistanceStagePayoutScheduled => 'May schedule na ang payout';
 
   @override
-  String get assistanceStageReleased => 'Naibigay na';
+  String get assistanceStageReleased => 'Released na';
 
   @override
   String get assistanceStageNeedsMore =>
-      'May kailangan pa sa iyo ang tanggapan — pakibisita o kontakin ang MSWDO';
+      'May kailangan pa ang office mula sa iyo — pumunta o kontakin ang MSWDO';
 
   @override
   String get assistanceStageDocumentsSent =>
-      'Naipadala na — hinihintay ang pagsusuri ng tanggapan';
+      'Naipadala na — hinihintay na ma-review ng office ang ipinadala mo';
 
   @override
   String get assistanceStageNotApproved =>
-      'Hindi naaprubahan — masasabi sa iyo ng MSWDO kung bakit';
+      'Hindi na-approve — masasabi sa iyo ng MSWDO kung bakit';
 
   @override
-  String get assistanceStageCancelled => 'Kinansela';
+  String get assistanceStageCancelled => 'Cancelled';
 
   @override
   String get assistanceStageExpired => 'Nag-expire';
 
   @override
-  String get assistanceStageUpdated => 'Katayuan: may update';
+  String get assistanceStageUpdated => 'Status: may update';
 
   @override
   String get myRequestDetailTitle => 'Tulong request';
@@ -3820,28 +3820,28 @@ class AppStringsFil extends AppStrings {
   String get verifEdit => 'I-edit';
 
   @override
-  String get issuanceStatusSubmitted => 'Naipadala na sa tanggapan';
+  String get issuanceStatusSubmitted => 'Submitted';
 
   @override
-  String get issuanceStatusUnderReview => 'Sinusuri na';
+  String get issuanceStatusUnderReview => 'Under review';
 
   @override
-  String get issuanceStatusNeedsInfo => 'May kailangan pa sa iyo';
+  String get issuanceStatusNeedsInfo => 'Returned';
 
   @override
-  String get issuanceStatusApproved => 'Aprubado, inihahanda na';
+  String get issuanceStatusApproved => 'Approved';
 
   @override
-  String get issuanceStatusReadyForPickup => 'Handa nang kunin';
+  String get issuanceStatusReadyForPickup => 'Ready for pickup';
 
   @override
-  String get issuanceStatusReleased => 'Nakuha na';
+  String get issuanceStatusReleased => 'Released';
 
   @override
-  String get issuanceStatusRejected => 'Hindi inisyu';
+  String get issuanceStatusRejected => 'Rejected';
 
   @override
-  String get issuanceStatusUpdated => 'May update';
+  String get issuanceStatusUpdated => 'Updated';
 
   @override
   String get issuanceExplainSubmitted =>
@@ -3906,7 +3906,7 @@ class AppStringsFil extends AppStrings {
   String get issuanceHistoryUpdated => 'Na-update ang request';
 
   @override
-  String get issuanceHistoryClaimedNext => 'Makukuha sa office';
+  String get issuanceHistoryClaimedNext => 'Ire-release sa office';
 
   @override
   String get issuanceHistoryUpcoming => 'Makikita mo ito rito';
@@ -4874,13 +4874,13 @@ class AppStringsFil extends AppStrings {
   String get sectorsLoading => 'Nilo-load ang iyong mga sektor';
 
   @override
-  String get sectorsRecorded => 'Nakatala';
+  String get sectorsRecorded => 'Recorded';
 
   @override
-  String get sectorsBeingChecked => 'Sinusuri';
+  String get sectorsBeingChecked => 'Waiting';
 
   @override
-  String get sectorsReturned => 'Ibinalik';
+  String get sectorsReturned => 'Returned';
 
   @override
   String get sectorsLapsed => 'Expired na ang ID';
@@ -6632,4 +6632,411 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get householdRelationNotSaid => 'Hindi sinabi';
+
+  @override
+  String get noticeMessageReceivedTitle => 'Bagong message';
+
+  @override
+  String get noticeMessageReceivedBody =>
+      'May bago kang message mula sa isang office.';
+
+  @override
+  String get noticeMessageOfficeTitle => 'Bagong message sa office';
+
+  @override
+  String get noticeMessageOfficeBody =>
+      'May resident na nag-message sa office ninyo.';
+
+  @override
+  String get noticeVerificationTitle => 'Update sa verification';
+
+  @override
+  String get noticeVerificationApprovedBody =>
+      'Approved na ang review ng identity mo.';
+
+  @override
+  String get noticeVerificationRejectedBody =>
+      'Rejected ang review ng identity mo.';
+
+  @override
+  String get noticeVerificationInPersonBody =>
+      'Na-verify na ang identity mo nang personal sa office.';
+
+  @override
+  String get noticeDocumentTitle => 'Update sa document request';
+
+  @override
+  String noticeDocumentUnderReview(String reference) {
+    return 'Nire-review na ang document request mo na $reference.';
+  }
+
+  @override
+  String noticeDocumentReturned(String reference) {
+    return 'Ibinalik sa iyo ang document request mo na $reference: may kailangan pa ang office mula sa iyo. Buksan ito para mabasa ang message nila.';
+  }
+
+  @override
+  String noticeDocumentApproved(String reference) {
+    return 'Approved na ang document request mo na $reference. Inihahanda na ito ng office.';
+  }
+
+  @override
+  String noticeDocumentRejected(String reference) {
+    return 'Rejected ang document request mo na $reference. Buksan ito para mabasa ang dahilan.';
+  }
+
+  @override
+  String noticeDocumentReadyForPickup(String reference) {
+    return 'Ready for pickup na ang document mo para sa request $reference. Buksan ito para makita kung kailan at saan.';
+  }
+
+  @override
+  String noticeDocumentReleased(String reference) {
+    return 'Released na ang document mo para sa request $reference.';
+  }
+
+  @override
+  String noticeDocumentOther(String reference, String status) {
+    return '$status na ang document request mo na $reference.';
+  }
+
+  @override
+  String get noticeEventCancelledTitle =>
+      'Cancelled ang event na ni-registeran mo';
+
+  @override
+  String noticeEventCancelledBody(String title) {
+    return 'Kinansela ng office ang “$title”. Wala kang kailangang gawin.';
+  }
+
+  @override
+  String get noticeEventRegistrationTitle =>
+      'May update sa registration mo sa event';
+
+  @override
+  String noticeEventRegistered(String title) {
+    return 'May slot ka na sa “$title”.';
+  }
+
+  @override
+  String noticeEventWaitlisted(String title) {
+    return 'Nasa waitlist ka para sa “$title”. Iaakyat ka ng office kapag may nabakanteng slot.';
+  }
+
+  @override
+  String noticeEventRegistrationCancelled(String title) {
+    return 'Kinansela ng office ang registration mo sa “$title”. Magtanong sa office kung hindi mo ito inaasahan.';
+  }
+
+  @override
+  String get noticeEventChangedTitle =>
+      'May binago sa event na ni-registeran mo';
+
+  @override
+  String noticeEventChangedLead(String title) {
+    return 'May binago sa “$title”.';
+  }
+
+  @override
+  String noticeEventChangedWhen(String now, String before) {
+    return '$now na ito ngayon (dati: $before).';
+  }
+
+  @override
+  String noticeEventVenueCorrected(String venue) {
+    return 'Inayos ang map link o barangay ng venue: $venue.';
+  }
+
+  @override
+  String noticeEventVenueChanged(String now, String before) {
+    return 'Ang venue ngayon ay $now (dati: $before).';
+  }
+
+  @override
+  String get noticeEventOpenToVerified =>
+      'Para sa mga resident na na-verify na ng office ang ID.';
+
+  @override
+  String get noticeEventOpenToApp =>
+      'Puwede ang kahit sinong naka-sign in sa app. Hindi kailangan ng verified ID para mag-register.';
+
+  @override
+  String get noticeEventFewerPlaces =>
+      'Binawasan ng office ang bilang ng slots.';
+
+  @override
+  String get noticeEventStillStands =>
+      'Tuloy pa rin ang registration mo. Kung hindi ka na makakapunta, puwede mong bitawan ang slot mo sa app.';
+
+  @override
+  String get noticeEventUpdatedTitle =>
+      'Na-update ang event na ni-registeran mo';
+
+  @override
+  String noticeEventUpdatedBody(String fields, String title) {
+    return 'Na-update ng office ang $fields ng “$title”. Buksan ang event para mabasa. Tuloy pa rin ang registration mo.';
+  }
+
+  @override
+  String get noticeEventFieldTitle => 'title';
+
+  @override
+  String get noticeEventFieldSummary => 'maikling summary';
+
+  @override
+  String get noticeEventFieldDetails => 'description';
+
+  @override
+  String get noticeEventFieldCategory => 'category';
+
+  @override
+  String get noticeEventFieldCover => 'cover image';
+
+  @override
+  String get noticeEventFieldStartsAt => 'kung kailan magsisimula';
+
+  @override
+  String get noticeEventFieldEndsAt => 'kung kailan matatapos';
+
+  @override
+  String get noticeEventFieldVenue => 'venue';
+
+  @override
+  String get noticeEventFieldContact => 'kung sino ang tatanungin';
+
+  @override
+  String get noticeEventFieldRegistrationWindow =>
+      'kung kailan bukas o sarado ang registration';
+
+  @override
+  String get noticeEventFieldCapacity => 'bilang ng slots';
+
+  @override
+  String get noticeEventFieldSafeLimit => 'safe limit';
+
+  @override
+  String get noticeEventFieldWaitlist => 'waitlist';
+
+  @override
+  String get noticeEventFieldEligibility =>
+      'kung sino ang puwedeng mag-register';
+
+  @override
+  String get noticeEventFieldGivesOutBenefit =>
+      'kung may ibibigay na pera, gamit o benepisyo';
+
+  @override
+  String get noticeEventFieldParticipationNote => 'kung para kanino ang event';
+
+  @override
+  String get noticeEventFieldReminders => 'mga dadalhin';
+
+  @override
+  String noticeListAnd(String first, String last) {
+    return '$first at $last';
+  }
+
+  @override
+  String get noticeSectorRecordedTitle => 'Na-record ang sector';
+
+  @override
+  String noticeSectorRecordedBody(String sector) {
+    return 'Na-record ka ng office bilang $sector.';
+  }
+
+  @override
+  String get noticeSectorReturnedTitle => 'Ibinalik ang application';
+
+  @override
+  String noticeSectorReturnedBody(String sector) {
+    return 'Ibinalik ng office ang application mo para ma-record bilang $sector. Buksan ito para mabasa kung bakit.';
+  }
+
+  @override
+  String get noticeSectorSenior => 'senior citizen';
+
+  @override
+  String get noticeSectorPwd => 'person with disability (PWD)';
+
+  @override
+  String get noticeSectorSoloParent => 'solo parent';
+
+  @override
+  String get noticeTulongReceivedTitle => 'Natanggap ang Tulong request';
+
+  @override
+  String noticeTulongReceivedBody(String reference) {
+    return 'Natanggap na ng MSWDO ang Tulong request mo na $reference. Makakatanggap ka ng notice dito kapag may desisyon na, o kung may kailangan pang documents ang office mula sa iyo.';
+  }
+
+  @override
+  String get noticeTulongReturnedContactTitle =>
+      'Ibinalik ang request: kontakin ang MSWDO';
+
+  @override
+  String noticeTulongReturnedContactBody(String reference) {
+    return 'Ibinalik sa iyo ang Tulong request mo na $reference dahil may kailangan pa ang MSWDO mula sa iyo bago ito maituloy. Pumunta o kontakin ang MSWDO para malaman kung ano.';
+  }
+
+  @override
+  String get noticeTulongReturnedDocumentsTitle =>
+      'Ibinalik ang request: may kailangang documents';
+
+  @override
+  String noticeTulongReturnedDocumentsBody(String reference, String documents) {
+    return 'Ibinalik sa iyo ang Tulong request mo na $reference dahil kailangan pa ng MSWDO ang: $documents. Ipadala ang mga ito mula sa request na ito sa app, o dalhin sa MSWDO.';
+  }
+
+  @override
+  String noticeTulongNewCopy(String document) {
+    return 'bagong kopya ng $document';
+  }
+
+  @override
+  String get noticeTulongApprovedTitle => 'Approved ang request';
+
+  @override
+  String noticeTulongApprovedBody(String reference) {
+    return 'Approved na ang Tulong request mo na $reference. Sasabihan ka ng MSWDO kung kailan at saan ito kukunin.';
+  }
+
+  @override
+  String noticeTulongApprovedForBody(String reference, String program) {
+    return 'Approved na ang Tulong request mo na $reference para sa $program. Sasabihan ka ng MSWDO kung kailan at saan ito kukunin.';
+  }
+
+  @override
+  String get noticeTulongPayoutPostponedTitle => 'Na-postpone ang payout';
+
+  @override
+  String noticeTulongPayoutPostponedBody(String reference) {
+    return 'Hindi natuloy ang payout para sa Tulong request mo na $reference. Wala kang kailangang gawin; sasabihan ka ng MSWDO ng bagong petsa.';
+  }
+
+  @override
+  String get noticeTulongPayoutScheduledTitle => 'May schedule na ang payout';
+
+  @override
+  String noticeTulongPayoutAtBody(String reference, String date, String venue) {
+    return 'Ang payout mo para sa Tulong request $reference ay sa $date, sa $venue.';
+  }
+
+  @override
+  String noticeTulongPayoutOnBody(String reference, String date) {
+    return 'Ang payout mo para sa Tulong request $reference ay sa $date. Sasabihan ka ng MSWDO kung saan.';
+  }
+
+  @override
+  String get noticeTulongReleasedTitle => 'Released na ang Tulong';
+
+  @override
+  String noticeTulongReleasedOnBody(String reference, String date) {
+    return 'Naka-record na naibigay na sa iyo ang Tulong request mo na $reference noong $date. Kung hindi mo ito natanggap, kontakin ang MSWDO.';
+  }
+
+  @override
+  String noticeTulongReleasedBody(String reference) {
+    return 'Naka-record na naibigay na sa iyo ang Tulong request mo na $reference. Kung hindi mo ito natanggap, kontakin ang MSWDO.';
+  }
+
+  @override
+  String get noticeTulongRejectedTitle => 'Rejected ang request';
+
+  @override
+  String noticeTulongRejectedBody(String reference) {
+    return 'Rejected ang Tulong request mo na $reference. Masasabi sa iyo ng MSWDO kung bakit: pumunta o kontakin ang office.';
+  }
+
+  @override
+  String get noticeTulongCancelledTitle => 'Cancelled ang request';
+
+  @override
+  String noticeTulongCancelledBody(String reference) {
+    return 'Cancelled ang Tulong request mo na $reference. Kontakin ang MSWDO kung hindi mo ito inaasahan.';
+  }
+
+  @override
+  String get noticeTulongExpiredTitle => 'Expired ang request';
+
+  @override
+  String noticeTulongExpiredBody(String reference) {
+    return 'Nag-expire ang Tulong request mo na $reference bago ito natapos. Kontakin ang MSWDO kung kailangan mo pa ng tulong.';
+  }
+
+  @override
+  String get noticeRecordTitle => 'Ang record mo sa MSWDO';
+
+  @override
+  String noticeRecordCorrectedBody(String details) {
+    return 'Inayos ng MSWDO ang $details sa record nito tungkol sa iyo. Buksan ang profile mo sa app para makita ang record mo ayon sa office.';
+  }
+
+  @override
+  String get noticeRecordLinkedBody =>
+      'Na-link na ng MSWDO ang account mo sa record nito tungkol sa iyo. Makikita mo na sa app ang Tulong at sectors na naka-record sa office para sa iyo.';
+
+  @override
+  String noticeRecordLinkedCorrected(String details) {
+    return 'Inayos din nito ang $details sa record na iyon para tumugma sa ID mo. Buksan ang profile mo sa app para makita.';
+  }
+
+  @override
+  String get noticeRecordUnlinkedBody =>
+      'Inalis ng MSWDO ang link ng account mo sa isang record nito. Hindi na ipapakita ng app ang Tulong o sectors mula sa record na iyon. Kung sa tingin mo ay mali ito, pumunta sa MSWDO.';
+
+  @override
+  String noticeRecordYour(String details) {
+    return '$details mo';
+  }
+
+  @override
+  String get noticeRecordName => 'pangalan';
+
+  @override
+  String get noticeRecordSex => 'sex';
+
+  @override
+  String get noticeRecordBirthDate => 'birth date';
+
+  @override
+  String get noticeRecordBarangay => 'barangay';
+
+  @override
+  String get statusSubmitted => 'Submitted';
+
+  @override
+  String get statusIntakeReview => 'Intake review';
+
+  @override
+  String get statusReturned => 'Returned';
+
+  @override
+  String get statusAssessment => 'Assessment';
+
+  @override
+  String get statusEndorsed => 'Endorsed';
+
+  @override
+  String get statusApproved => 'Approved';
+
+  @override
+  String get statusRejected => 'Rejected';
+
+  @override
+  String get statusScheduled => 'Scheduled';
+
+  @override
+  String get statusReleased => 'Released';
+
+  @override
+  String get statusCompleted => 'Completed';
+
+  @override
+  String get statusCancelled => 'Cancelled';
+
+  @override
+  String get statusExpired => 'Expired';
+
+  @override
+  String get statusUpdated => 'Updated';
 }

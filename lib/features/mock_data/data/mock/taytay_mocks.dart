@@ -289,7 +289,8 @@ class MockAuthRepository implements AuthRepository {
   Future<Result<SavedProfile>> saveRegistrationProfile(
     RegistrationProfile profile,
   ) {
-    if (profile.fullName.isEmpty ||
+    if (profile.givenName.trim().isEmpty ||
+        profile.familyName.trim().isEmpty ||
         profile.email.trim().isEmpty ||
         profile.barangayId.trim().isEmpty) {
       return Future<Result<SavedProfile>>.value(

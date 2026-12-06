@@ -72,7 +72,8 @@ void main() {
         'id': 'n-1',
         'type': 'assistance_request_updated',
         'title': 'Payout scheduled',
-        'body': 'Your payout for Tulong request TUL-2026-00001 is on Dec 8, 2026.',
+        'body':
+            'Your payout for Tulong request TUL-2026-00001 is on Dec 8, 2026.',
         'key': 'tulong.payout-scheduled',
         'params': <String, Object?>{
           'reference': 'TUL-2026-00001',
@@ -224,8 +225,13 @@ void main() {
         ),
       );
       expect(words.title, 'Your record at the MSWDO');
-      expect(words.body, startsWith('The MSWDO corrected your name and birth '
-          'date on its record of you.'));
+      expect(
+        words.body,
+        startsWith(
+          'The MSWDO corrected your name and birth '
+          'date on its record of you.',
+        ),
+      );
     });
 
     test('Tulong stays Tulong (TV-16)', () {
@@ -245,8 +251,13 @@ void main() {
         _notice('tulong.received', const NoticeParams(reference: 'TUL-1')),
       );
       expect(words.title, 'Natanggap ang Tulong request');
-      expect(words.body, startsWith('Natanggap na ng MSWDO ang Tulong request '
-          'mo na TUL-1.'));
+      expect(
+        words.body,
+        startsWith(
+          'Natanggap na ng MSWDO ang Tulong request '
+          'mo na TUL-1.',
+        ),
+      );
     });
 
     test('status names stay English inside the sentence', () {

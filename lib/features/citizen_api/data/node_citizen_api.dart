@@ -119,7 +119,8 @@ class NodeCitizenApi {
       name: name,
       number: number,
       // The label of the one category list (TD-15); the key on an older API.
-      category: _string(map['category_label']) ?? _string(map['category']) ?? '',
+      category:
+          _string(map['category_label']) ?? _string(map['category']) ?? '',
       kind: HotlineKind.parse(map['kind']),
       sortOrder: map['sort_order'] is int ? map['sort_order'] as int : 0,
       active: map['active'] != false,
@@ -184,7 +185,8 @@ class NodeCitizenApi {
       phone: _string(map['phone']) ?? '',
       email: _string(map['email']) ?? '',
       address: _string(map['address']) ?? '',
-      category: _string(map['category_label']) ?? _string(map['category']) ?? '',
+      category:
+          _string(map['category_label']) ?? _string(map['category']) ?? '',
     );
   }
 

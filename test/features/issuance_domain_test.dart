@@ -64,7 +64,7 @@ void main() {
       }
     });
 
-    test('the labels a resident reads: the console's English names', () {
+    test('the labels a resident reads: the English names of the console', () {
       // TV-08/TV-10: status names stay English; needs-info is Returned
       // (TD-24); "Claimed" never names a status.
       expect(issuanceStatusLabel(IssuanceStatus.needsInfo), 'Returned');

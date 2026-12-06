@@ -200,7 +200,8 @@ class ResidentProfileApiRepository implements ResidentProfileRepository {
       suffix: _plain(map, 'suffix') ?? '',
     );
     final Object? singleName = map['name'];
-    final String resolvedName = singleName is String && singleName.trim().isNotEmpty
+    final String resolvedName =
+        singleName is String && singleName.trim().isNotEmpty
         ? singleName.trim()
         : parts.display;
     if (resolvedName.isNotEmpty) {

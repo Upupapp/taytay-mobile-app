@@ -145,7 +145,10 @@ class ResidentRecordApiRepository implements ResidentRecordRepository {
       path: createHouseholdPath,
       authenticated: true,
       idempotencyKey: _key('household-create'),
-      body: <String, Object?>{'address': street, 'barangay_id': draft.barangayId},
+      body: <String, Object?>{
+        'address': street,
+        'barangay_id': draft.barangayId,
+      },
       decode: (_) {},
     );
   }

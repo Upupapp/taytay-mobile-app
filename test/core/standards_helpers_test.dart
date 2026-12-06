@@ -39,7 +39,10 @@ void main() {
     });
 
     test('the greeting is the first name, never a split of the last', () {
-      expect(greetingName(firstName: 'Ana Marie', displayName: 'X'), 'Ana Marie');
+      expect(
+        greetingName(firstName: 'Ana Marie', displayName: 'X'),
+        'Ana Marie',
+      );
       expect(greetingName(displayName: 'Pedro Reyes'), 'Pedro');
       expect(greetingName(), isNull);
     });
@@ -67,7 +70,11 @@ void main() {
     });
 
     test('what is not a mobile is refused', () {
-      for (final String typed in <String>['02 8123 4567', '0917123456', 'abc']) {
+      for (final String typed in <String>[
+        '02 8123 4567',
+        '0917123456',
+        'abc',
+      ]) {
         expect(PhilippineMobile.reads(typed), isFalse, reason: typed);
       }
     });
@@ -83,11 +90,19 @@ void main() {
   group('addresses (TD-12, TV-26)', () {
     test('built from parts, small to large', () {
       expect(
-        addressLine(street: '12 Rizal Ave', purok: '3', barangayName: 'Dolores'),
+        addressLine(
+          street: '12 Rizal Ave',
+          purok: '3',
+          barangayName: 'Dolores',
+        ),
         '12 Rizal Ave, Purok 3, Brgy. Dolores',
       );
       expect(
-        addressLine(street: '12 Rizal Ave', barangayName: 'Dolores', withTown: true),
+        addressLine(
+          street: '12 Rizal Ave',
+          barangayName: 'Dolores',
+          withTown: true,
+        ),
         '12 Rizal Ave, Brgy. Dolores, Taytay, Rizal',
       );
     });
@@ -140,14 +155,22 @@ void main() {
 
   group('household relation: the one list (TD-16)', () {
     test('reads each key; a stored "other" is Not said, never the head', () {
-      expect(HouseholdRelationship.fromRaw('non-relative'),
-          HouseholdRelationship.nonRelative);
-      expect(HouseholdRelationship.fromRaw(' sibling '),
-          HouseholdRelationship.sibling);
-      expect(HouseholdRelationship.fromRaw('other'),
-          HouseholdRelationship.notSaid);
-      expect(HouseholdRelationship.fromRaw(null),
-          HouseholdRelationship.notSaid);
+      expect(
+        HouseholdRelationship.fromRaw('non-relative'),
+        HouseholdRelationship.nonRelative,
+      );
+      expect(
+        HouseholdRelationship.fromRaw(' sibling '),
+        HouseholdRelationship.sibling,
+      );
+      expect(
+        HouseholdRelationship.fromRaw('other'),
+        HouseholdRelationship.notSaid,
+      );
+      expect(
+        HouseholdRelationship.fromRaw(null),
+        HouseholdRelationship.notSaid,
+      );
       expect(HouseholdRelationship.fromRaw(''), HouseholdRelationship.notSaid);
     });
   });

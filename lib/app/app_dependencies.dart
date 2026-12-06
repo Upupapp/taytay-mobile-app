@@ -67,7 +67,6 @@ import '../features/notifications/domain/notification_repository.dart';
 import '../features/platform/data/platform_api_repository.dart';
 import '../features/platform/domain/platform_repository.dart';
 import '../features/profile/data/resident_profile_api_repository.dart';
-import '../features/profile/domain/profile_fields.dart';
 import '../features/profile/domain/resident_profile_detail.dart';
 import '../features/profile/domain/resident_profile_repository.dart';
 import '../features/programs/data/program_api_repository.dart';
