@@ -7,6 +7,7 @@ import '../../../core/api/paginated.dart';
 import '../../../core/result/result.dart';
 import '../../../core/router/deep_link.dart';
 import '../../../core/session/push_registration.dart';
+import '../domain/notice_params.dart';
 import '../domain/notification_repository.dart';
 
 /// Talks to `me/notifications` and `me/notification-preferences`.
@@ -303,6 +304,53 @@ class NotificationApiRepository
       verificationOutcome: rawType == 'verification_decided'
           ? _verificationOutcome(entry['outcome'])
           : null,
+      noticeKey: switch (entry['key']) {
+        final String key when key.trim().isNotEmpty => key.trim(),
+        _ => null,
+      },
+      params: _params(entry['params']),
+    );
+  }
+
+  /// The values a notice is worded from (TV-20). Each is read by its own
+  /// type; one of the wrong type is left out, so the notice falls back to the
+  /// words it was sent with rather than showing a wrong value.
+  static NoticeParams _params(Object? raw) {
+    if (raw is! Map<String, dynamic>) return NoticeParams.none;
+    String? text(String name) => switch (raw[name]) {
+      final String value when value.trim().isNotEmpty => value.trim(),
+      _ => null,
+    };
+    List<String> texts(String name) => switch (raw[name]) {
+      final List<dynamic> values => <String>[
+        for (final Object? value in values)
+          if (value is String && value.trim().isNotEmpty) value.trim(),
+      ],
+      _ => const <String>[],
+    };
+    DateTime? instant(String name) =>
+        DateTime.tryParse(text(name) ?? '')?.toUtc();
+    return NoticeParams(
+      reference: text('reference'),
+      status: text('status'),
+      program: text('program'),
+      payoutDate: text('payout_date'),
+      releasedOn: text('released_on'),
+      venue: text('venue'),
+      documentsNeeded: texts('documents_needed'),
+      documentsToReplace: texts('documents_to_replace'),
+      sector: text('sector'),
+      eventTitle: text('event_title'),
+      changed: texts('changed'),
+      capacityCut: raw['capacity_cut'] == true,
+      startsAt: instant('starts_at'),
+      endsAt: instant('ends_at'),
+      previousStartsAt: instant('previous_starts_at'),
+      previousEndsAt: instant('previous_ends_at'),
+      previousVenue: text('previous_venue'),
+      eligibility: text('eligibility'),
+      details: texts('details'),
+      corrected: texts('corrected'),
     );
   }
 

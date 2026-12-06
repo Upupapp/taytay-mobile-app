@@ -12,7 +12,6 @@ import '../../../core/live/live_refresh.dart';
 import '../../../core/result/result.dart';
 import '../../../core/router/deep_link.dart';
 import '../../../core/session/resident_capability.dart';
-import '../../../core/time/manila_time.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../shared/widgets/app_sheet.dart';
 import '../../../shared/widgets/blue_header.dart';
@@ -28,6 +27,7 @@ import '../../../shared/widgets/soft_note.dart';
 import '../../../shared/widgets/taytay_states.dart';
 import '../domain/notification_filter.dart';
 import '../domain/notification_repository.dart';
+import 'notice_wording.dart';
 import 'notification_centre.dart';
 import 'notification_inbox_controller.dart';
 
@@ -72,6 +72,9 @@ class _NotificationInboxScreenState extends State<NotificationInboxScreen>
         NotificationInboxController(
             repository: dependencies.notificationRepository,
             clock: dependencies.clock,
+            // The search finds the words a row shows, in her language.
+            shownWords: (ResidentNotification notice) =>
+                mounted ? noticeShownText(AppStrings.of(context), notice) : '',
           )
           ..addListener(_onChanged)
           ..refresh();
@@ -374,19 +377,20 @@ class _Inbox extends StatelessWidget {
     }
 
     final List<NoticeRow> earlier = <NoticeRow>[];
+    final DateTime now = AppDependencies.of(context).clock();
     NoticeSection? current;
     for (final InboxSection section in controller.sections) {
       final List<NoticeRow> rows = <NoticeRow>[
         for (final ResidentNotification item in section.items)
           NoticeRow(
             eyebrow: _eyebrow(context, item),
-            title: item.title,
-            body: item.body,
+            // Worded by the app from the notice's key, in her language
+            // (TV-20); a notice without one shows what was sent.
+            title: noticeWords(strings, item).title,
+            body: noticeWords(strings, item).body,
+            // "Just now", "5 min ago", "Yesterday", then the date (TV-05).
             when: switch (item.sentAt) {
-              final DateTime sent => ManilaTime.formatDateTime(
-                sent,
-                languageCode: Localizations.localeOf(context).languageCode,
-              ),
+              final DateTime sent => timeAgoText(strings, sent, now: now),
               null => '',
             },
             unread: item.isUnread,

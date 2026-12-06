@@ -3332,10 +3332,10 @@ abstract class AppStrings {
   /// **'Try again in'**
   String get authHoldClockWaiting;
 
-  /// Create account: a mobile number that is not 11 digits starting with 09.
+  /// Sign-up: the mobile does not read as a Philippine mobile. Any form is accepted (+63, 63, 0, with spaces or dashes); the server saves it 09XXXXXXXXX.
   ///
   /// In en, this message translates to:
-  /// **'Enter an 11-digit mobile number starting with 09.'**
+  /// **'Enter a mobile number, like 0917 123 4567.'**
   String get authMobileShape;
 
   /// Create account: ends the wizard when no selfie can be sent; the account is kept.
@@ -3686,10 +3686,10 @@ abstract class AppStrings {
   /// **'Choose'**
   String get authWizardChoose;
 
-  /// Create account: street field label.
+  /// Sign-up: the account address holds the house number and street only (standards round, TD-12); the barangay is its own field.
   ///
   /// In en, this message translates to:
-  /// **'Street / Purok'**
+  /// **'House no. and street'**
   String get authWizardStreetLabel;
 
   /// Create account: the address as it will read, under the street field.
@@ -8102,10 +8102,10 @@ abstract class AppStrings {
   /// **'Enter your mobile number.'**
   String get profMobileEmpty;
 
-  /// Field error: the mobile number is not 11 digits starting with 09. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
+  /// Contact details: the mobile does not read as a Philippine mobile. Any form is accepted (+63, 63, 0, with spaces or dashes); the server saves it 09XXXXXXXXX.
   ///
   /// In en, this message translates to:
-  /// **'Enter an 11-digit mobile number starting with 09.'**
+  /// **'Enter a mobile number, like 0917 123 4567.'**
   String get profMobileShape;
 
   /// Field error for an optional email that does not look like one. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT.
@@ -11257,6 +11257,120 @@ abstract class AppStrings {
   /// In en, this message translates to:
   /// **'Unread: {title}'**
   String inboxUnreadTitle(String title);
+
+  /// Time-ago scale (standards round, 6 Dec 2026): under a minute.
+  ///
+  /// In en, this message translates to:
+  /// **'Just now'**
+  String get timeAgoJustNow;
+
+  /// Time-ago scale: under an hour.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} min ago'**
+  String timeAgoMinutes(int count);
+
+  /// Time-ago scale: under a day.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} hr ago'**
+  String timeAgoHours(int count);
+
+  /// Time-ago scale: the Manila day before today.
+  ///
+  /// In en, this message translates to:
+  /// **'Yesterday'**
+  String get timeAgoYesterday;
+
+  /// Name form label (standards round, 6 Dec 2026): the middle name may be left blank.
+  ///
+  /// In en, this message translates to:
+  /// **'Middle name (optional)'**
+  String get nameMiddleOptional;
+
+  /// Name form label for the suffix select: None, Jr., Sr., II, III, IV, V.
+  ///
+  /// In en, this message translates to:
+  /// **'Suffix (optional)'**
+  String get nameSuffixLabel;
+
+  /// Title of the suffix picker sheet.
+  ///
+  /// In en, this message translates to:
+  /// **'Suffix'**
+  String get nameSuffixPickTitle;
+
+  /// The suffix select's first choice: no suffix.
+  ///
+  /// In en, this message translates to:
+  /// **'None'**
+  String get nameSuffixNone;
+
+  /// Shown when GET /me says name_parts_unsure: the server could not split the name for certain, so the resident gives the parts.
+  ///
+  /// In en, this message translates to:
+  /// **'Type your name in its parts, as on your ID: first name, middle name, last name and suffix.'**
+  String get namePartsAsk;
+
+  /// A name form saved without its first or last name.
+  ///
+  /// In en, this message translates to:
+  /// **'Type your first name and last name.'**
+  String get nameFirstLastRequired;
+
+  /// A mobile that does not read as a Philippine mobile (09, +63 or 63, then ten digits).
+  ///
+  /// In en, this message translates to:
+  /// **'That is not a mobile number. Type it like 0917 123 4567.'**
+  String get mobileNotAMobile;
+
+  /// Relation to the household head (owner decision TD-16): the head.
+  ///
+  /// In en, this message translates to:
+  /// **'Head'**
+  String get householdRelationHead;
+
+  /// Relation to the household head.
+  ///
+  /// In en, this message translates to:
+  /// **'Spouse'**
+  String get householdRelationSpouse;
+
+  /// Relation to the household head.
+  ///
+  /// In en, this message translates to:
+  /// **'Child'**
+  String get householdRelationChild;
+
+  /// Relation to the household head.
+  ///
+  /// In en, this message translates to:
+  /// **'Parent'**
+  String get householdRelationParent;
+
+  /// Relation to the household head.
+  ///
+  /// In en, this message translates to:
+  /// **'Sibling'**
+  String get householdRelationSibling;
+
+  /// Relation to the household head.
+  ///
+  /// In en, this message translates to:
+  /// **'Relative'**
+  String get householdRelationRelative;
+
+  /// Relation to the household head.
+  ///
+  /// In en, this message translates to:
+  /// **'Non-relative'**
+  String get householdRelationNonRelative;
+
+  /// A stored relation the one list does not hold (the old `other`): the office checks it.
+  ///
+  /// In en, this message translates to:
+  /// **'Not said'**
+  String get householdRelationNotSaid;
 }
 
 class _AppStringsDelegate extends LocalizationsDelegate<AppStrings> {

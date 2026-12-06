@@ -1916,7 +1916,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get authMobileShape =>
-      'Maglagay ng 11-digit na numero ng cellphone na nagsisimula sa 09.';
+      'Maglagay ng mobile number, gaya ng 0917 123 4567.';
 
   @override
   String get authWizardFinishForNow => 'Tapusin muna';
@@ -2138,7 +2138,7 @@ class AppStringsFil extends AppStrings {
   String get authWizardChoose => 'Pumili';
 
   @override
-  String get authWizardStreetLabel => 'Kalye / Purok';
+  String get authWizardStreetLabel => 'House no. at street';
 
   @override
   String authWizardAddressHint(String street, String barangay) {
@@ -4708,7 +4708,7 @@ class AppStringsFil extends AppStrings {
 
   @override
   String get profMobileShape =>
-      'Maglagay ng 11-digit na numero ng cellphone na nagsisimula sa 09.';
+      'Maglagay ng mobile number, gaya ng 0917 123 4567.';
 
   @override
   String get profContactEmailInvalid =>
@@ -6569,4 +6569,67 @@ class AppStringsFil extends AppStrings {
   String inboxUnreadTitle(String title) {
     return 'Hindi pa nababasa: $title';
   }
+
+  @override
+  String get timeAgoJustNow => 'Ngayon lang';
+
+  @override
+  String timeAgoMinutes(int count) {
+    return '$count minuto ang nakalipas';
+  }
+
+  @override
+  String timeAgoHours(int count) {
+    return '$count oras ang nakalipas';
+  }
+
+  @override
+  String get timeAgoYesterday => 'Kahapon';
+
+  @override
+  String get nameMiddleOptional => 'Middle name (optional)';
+
+  @override
+  String get nameSuffixLabel => 'Suffix (optional)';
+
+  @override
+  String get nameSuffixPickTitle => 'Suffix';
+
+  @override
+  String get nameSuffixNone => 'Wala';
+
+  @override
+  String get namePartsAsk =>
+      'I-type ang pangalan mo ayon sa bahagi nito, gaya ng nasa ID mo: first name, middle name, last name at suffix.';
+
+  @override
+  String get nameFirstLastRequired => 'I-type ang first name at last name mo.';
+
+  @override
+  String get mobileNotAMobile =>
+      'Hindi ito mobile number. I-type nang ganito: 0917 123 4567.';
+
+  @override
+  String get householdRelationHead => 'Head';
+
+  @override
+  String get householdRelationSpouse => 'Asawa';
+
+  @override
+  String get householdRelationChild => 'Anak';
+
+  @override
+  String get householdRelationParent => 'Magulang';
+
+  @override
+  String get householdRelationSibling => 'Kapatid';
+
+  @override
+  String get householdRelationRelative => 'Kamag-anak';
+
+  @override
+  String get householdRelationNonRelative => 'Hindi kamag-anak';
+
+  @override
+  String get householdRelationNotSaid => 'Hindi sinabi';
 }

@@ -20,6 +20,7 @@ import 'package:taytay_resident/core/session/session_state.dart';
 import 'package:taytay_resident/core/session/session_store.dart';
 import 'package:taytay_resident/core/startup/launch_controller.dart';
 import 'package:taytay_resident/core/storage/secure_secret_store.dart';
+import 'package:taytay_resident/features/notifications/domain/notice_params.dart';
 import 'package:taytay_resident/features/notifications/domain/notification_filter.dart';
 import 'package:taytay_resident/features/notifications/domain/notification_repository.dart';
 import 'package:taytay_resident/features/notifications/presentation/notification_centre.dart';
@@ -721,7 +722,9 @@ void main() {
       expect(find.text('Notifications are not available yet'), findsNothing);
     });
 
-    testWidgets('a message shows its category and Manila time', (tester) async {
+    testWidgets('a message shows its category and how long ago', (
+      tester,
+    ) async {
       await bootInbox(
         tester,
         items: <ResidentNotification>[
@@ -730,8 +733,73 @@ void main() {
       );
 
       expect(find.textContaining('ASSISTANCE UPDATES'), findsOneWidget);
-      expect(find.textContaining('PHT'), findsOneWidget);
+      // 10:00 in Manila, read at 20:00 the same day (TV-05).
+      expect(find.text('10 hr ago'), findsOneWidget);
     });
+
+    // TV-20 (owner decision): the app words a keyed notice itself, in the
+    // phone's language; status names stay English; no key shows what was
+    // sent.
+    for (final (Locale locale, String title, String body) in <(
+      Locale,
+      String,
+      String,
+    )>[
+      (
+        const Locale('en'),
+        'Payout scheduled',
+        'Your payout for Tulong request TUL-2026-00001 is on Aug 18, 2026 at '
+            'Covered court.',
+      ),
+      (
+        const Locale('fil'),
+        'May schedule na ang payout',
+        'Ang payout mo para sa Tulong request TUL-2026-00001 ay sa Aug 18, '
+            '2026, sa Covered court.',
+      ),
+    ]) {
+      testWidgets('a keyed notice is worded by the app (${locale.languageCode})', (
+        tester,
+      ) async {
+        tester.platformDispatcher.localeTestValue = locale;
+        tester.platformDispatcher.localesTestValue = <Locale>[locale];
+        addTearDown(tester.platformDispatcher.clearLocaleTestValue);
+        addTearDown(tester.platformDispatcher.clearLocalesTestValue);
+        await bootInbox(
+          tester,
+          items: <ResidentNotification>[
+            ResidentNotification(
+              id: 'n-key',
+              title: 'Sent title',
+              body: 'Sent body.',
+              sentAt: fixedNow.subtract(const Duration(minutes: 5)),
+              readAt: null,
+              noticeKey: 'tulong.payout-scheduled',
+              params: const NoticeParams(
+                reference: 'TUL-2026-00001',
+                payoutDate: '2026-08-18',
+                venue: 'Covered court',
+              ),
+            ),
+            notification(
+              id: 'n-old',
+              title: 'An older notice',
+              body: 'Worded by the server.',
+            ),
+          ],
+        );
+
+        expect(find.text(title), findsOneWidget);
+        expect(find.text(body), findsOneWidget);
+        expect(find.text('Sent body.'), findsNothing);
+        expect(find.text('An older notice'), findsOneWidget);
+        expect(find.text('Worded by the server.'), findsOneWidget);
+        expect(
+          find.text(locale.languageCode == 'en' ? '5 min ago' : '5 minuto ang nakalipas'),
+          findsOneWidget,
+        );
+      });
+    }
 
     testWidgets('tapping a targeted message opens that place', (tester) async {
       await bootInbox(

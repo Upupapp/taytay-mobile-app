@@ -1893,8 +1893,7 @@ class AppStringsEn extends AppStrings {
   String get authHoldClockWaiting => 'Try again in';
 
   @override
-  String get authMobileShape =>
-      'Enter an 11-digit mobile number starting with 09.';
+  String get authMobileShape => 'Enter a mobile number, like 0917 123 4567.';
 
   @override
   String get authWizardFinishForNow => 'Finish for now';
@@ -2109,7 +2108,7 @@ class AppStringsEn extends AppStrings {
   String get authWizardChoose => 'Choose';
 
   @override
-  String get authWizardStreetLabel => 'Street / Purok';
+  String get authWizardStreetLabel => 'House no. and street';
 
   @override
   String authWizardAddressHint(String street, String barangay) {
@@ -4643,8 +4642,7 @@ class AppStringsEn extends AppStrings {
   String get profMobileEmpty => 'Enter your mobile number.';
 
   @override
-  String get profMobileShape =>
-      'Enter an 11-digit mobile number starting with 09.';
+  String get profMobileShape => 'Enter a mobile number, like 0917 123 4567.';
 
   @override
   String get profContactEmailInvalid =>
@@ -6482,4 +6480,67 @@ class AppStringsEn extends AppStrings {
   String inboxUnreadTitle(String title) {
     return 'Unread: $title';
   }
+
+  @override
+  String get timeAgoJustNow => 'Just now';
+
+  @override
+  String timeAgoMinutes(int count) {
+    return '$count min ago';
+  }
+
+  @override
+  String timeAgoHours(int count) {
+    return '$count hr ago';
+  }
+
+  @override
+  String get timeAgoYesterday => 'Yesterday';
+
+  @override
+  String get nameMiddleOptional => 'Middle name (optional)';
+
+  @override
+  String get nameSuffixLabel => 'Suffix (optional)';
+
+  @override
+  String get nameSuffixPickTitle => 'Suffix';
+
+  @override
+  String get nameSuffixNone => 'None';
+
+  @override
+  String get namePartsAsk =>
+      'Type your name in its parts, as on your ID: first name, middle name, last name and suffix.';
+
+  @override
+  String get nameFirstLastRequired => 'Type your first name and last name.';
+
+  @override
+  String get mobileNotAMobile =>
+      'That is not a mobile number. Type it like 0917 123 4567.';
+
+  @override
+  String get householdRelationHead => 'Head';
+
+  @override
+  String get householdRelationSpouse => 'Spouse';
+
+  @override
+  String get householdRelationChild => 'Child';
+
+  @override
+  String get householdRelationParent => 'Parent';
+
+  @override
+  String get householdRelationSibling => 'Sibling';
+
+  @override
+  String get householdRelationRelative => 'Relative';
+
+  @override
+  String get householdRelationNonRelative => 'Non-relative';
+
+  @override
+  String get householdRelationNotSaid => 'Not said';
 }

@@ -159,15 +159,21 @@ final class NotificationFilter {
   /// Whether [notice] is shown under this filter, at [now].
   ///
   /// A notice with no date is shown only for any time: no day can be said to
-  /// hold it.
-  bool admits(ResidentNotification notice, {required DateTime now}) {
+  /// hold it. [shown] gives the words its row shows (the app words a notice
+  /// in the resident's language, TV-20); the search finds those as well as
+  /// the title and body it was sent with.
+  bool admits(
+    ResidentNotification notice, {
+    required DateTime now,
+    String Function(ResidentNotification notice)? shown,
+  }) {
     if (unreadOnly && !notice.isUnread) return false;
     if (kind case final NoticeKind chosen
         when NoticeKind.of(notice) != chosen) {
       return false;
     }
     if (!_inPeriod(notice.sentAt, now)) return false;
-    return _mentions(notice);
+    return _mentions(notice, shown);
   }
 
   bool _inPeriod(DateTime? sentAt, DateTime now) {
@@ -191,10 +197,16 @@ final class NotificationFilter {
     };
   }
 
-  bool _mentions(ResidentNotification notice) {
+  bool _mentions(
+    ResidentNotification notice,
+    String Function(ResidentNotification notice)? shown,
+  ) {
     final String term = words.trim().toLowerCase();
     if (term.isEmpty) return true;
-    return '${notice.title}\n${notice.body}'.toLowerCase().contains(term);
+    final String said = shown?.call(notice) ?? '';
+    return '${notice.title}\n${notice.body}\n$said'.toLowerCase().contains(
+      term,
+    );
   }
 
   @override
@@ -227,9 +239,10 @@ List<ResidentNotification> filterNotifications(
   Iterable<ResidentNotification> notices,
   NotificationFilter filter, {
   required DateTime now,
+  String Function(ResidentNotification notice)? shown,
 }) => <ResidentNotification>[
   for (final ResidentNotification notice in notices)
-    if (filter.admits(notice, now: now)) notice,
+    if (filter.admits(notice, now: now, shown: shown)) notice,
 ];
 
 /// The kinds [notices] hold, each with its count: the categories in

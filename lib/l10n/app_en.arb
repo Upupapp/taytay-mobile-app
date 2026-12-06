@@ -1247,35 +1247,35 @@
   },
   "assistanceStageBeingAssessed": "Being assessed",
   "@assistanceStageBeingAssessed": {
-    "description": "Status of an assistance request: assessment or endorsed (D-223). Which desk holds it is never said. The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "A Tulong request's stage, the resident phrase beside its status name (standards round)."
   },
   "assistanceStageApproved": "Approved",
   "@assistanceStageApproved": {
-    "description": "Status of an assistance request: approved (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "A Tulong request's stage, the resident phrase beside its status name (standards round)."
   },
   "assistanceStagePayoutScheduled": "Payout scheduled",
   "@assistanceStagePayoutScheduled": {
-    "description": "Status of an assistance request: scheduled (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "A Tulong request's stage, the resident phrase beside its status name (standards round)."
   },
   "assistanceStageReleased": "Released",
   "@assistanceStageReleased": {
-    "description": "Status of an assistance request: released or completed (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "A Tulong request's stage, the resident phrase beside its status name (standards round)."
   },
   "assistanceStageNeedsMore": "The office needs more from you — please visit or contact the MSWDO",
   "@assistanceStageNeedsMore": {
-    "description": "Status of an assistance request: returned (D-223). The office's reason is never sent to the app. The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "A Tulong request's stage, the resident phrase beside its status name (standards round)."
   },
   "assistanceStageDocumentsSent": "Sent — waiting for the office to review what you sent",
   "@assistanceStageDocumentsSent": {
-    "description": "Status of an assistance request the office returned, once the resident has sent from the app every document it named (A10). The Filipino text was written by Claude and not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "A Tulong request's stage, the resident phrase beside its status name (standards round)."
   },
   "assistanceStageNotApproved": "Not approved — the MSWDO can tell you why",
   "@assistanceStageNotApproved": {
-    "description": "Status of an assistance request: rejected (D-223). The office's reason is never sent to the app. The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "A Tulong request's stage, the resident phrase beside its status name (standards round)."
   },
   "assistanceStageCancelled": "Cancelled",
   "@assistanceStageCancelled": {
-    "description": "Status of an assistance request: cancelled (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never \"Claimed\"."
   },
   "assistanceStageExpired": "Expired",
   "@assistanceStageExpired": {
@@ -1283,7 +1283,7 @@
   },
   "assistanceStageUpdated": "Status: updated",
   "@assistanceStageUpdated": {
-    "description": "Status of an assistance request this build does not know (D-223): neutral, never a guess. The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "A Tulong request's stage, the resident phrase beside its status name (standards round)."
   },
   "myRequestDetailTitle": "Tulong request",
   "@myRequestDetailTitle": {
@@ -4813,37 +4813,37 @@
   "@verifEdit": {
     "description": "Link on a review card: change this section."
   },
-  "issuanceStatusSubmitted": "Sent to the office",
+  "issuanceStatusSubmitted": "Submitted",
   "@issuanceStatusSubmitted": {
-    "description": "Document request status: submitted, not yet picked up by the office. Also a history line."
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never \"Claimed\"."
   },
-  "issuanceStatusUnderReview": "Being reviewed",
+  "issuanceStatusUnderReview": "Under review",
   "@issuanceStatusUnderReview": {
-    "description": "Document request status: the office is reviewing it."
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never \"Claimed\"."
   },
-  "issuanceStatusNeedsInfo": "Needs more from you",
+  "issuanceStatusNeedsInfo": "Returned",
   "@issuanceStatusNeedsInfo": {
-    "description": "Document request status: the office asked the resident for more."
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never \"Claimed\"."
   },
-  "issuanceStatusApproved": "Approved, being prepared",
+  "issuanceStatusApproved": "Approved",
   "@issuanceStatusApproved": {
-    "description": "Document request status: approved; the document is being prepared."
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never \"Claimed\"."
   },
-  "issuanceStatusReadyForPickup": "Ready to claim",
+  "issuanceStatusReadyForPickup": "Ready for pickup",
   "@issuanceStatusReadyForPickup": {
-    "description": "Document request status: ready to collect at the office. Also a history line and the next step on the timeline."
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never \"Claimed\"."
   },
-  "issuanceStatusReleased": "Claimed",
+  "issuanceStatusReleased": "Released",
   "@issuanceStatusReleased": {
-    "description": "Document request status: the resident has collected the document."
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never \"Claimed\"."
   },
-  "issuanceStatusRejected": "Not issued",
+  "issuanceStatusRejected": "Rejected",
   "@issuanceStatusRejected": {
-    "description": "Document request status: the office refused to issue the document."
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never \"Claimed\"."
   },
   "issuanceStatusUpdated": "Updated",
   "@issuanceStatusUpdated": {
-    "description": "Document request status this app version does not know (newer server)."
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a document request's status pill; needs-info is called Returned (TD-24). Never \"Claimed\"."
   },
   "issuanceExplainSubmitted": "The office has your request. Nobody has started on it yet.",
   "@issuanceExplainSubmitted": {
@@ -4917,9 +4917,9 @@
   "@issuanceHistoryUpdated": {
     "description": "Timeline line for a status this build does not know."
   },
-  "issuanceHistoryClaimedNext": "Claimed at the office",
+  "issuanceHistoryClaimedNext": "Released at the office",
   "@issuanceHistoryClaimedNext": {
-    "description": "Greyed next step on the timeline once the document is ready."
+    "description": "Request history: the step still to come after ready for pickup (the status is Released; never \"Claimed\")."
   },
   "issuanceHistoryUpcoming": "You will see it here",
   "@issuanceHistoryUpcoming": {
@@ -6112,15 +6112,15 @@
   },
   "sectorsRecorded": "Recorded",
   "@sectorsRecorded": {
-    "description": "Status pill: the sector is on the resident's record. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a sector the office recorded."
   },
-  "sectorsBeingChecked": "Being checked",
+  "sectorsBeingChecked": "Waiting",
   "@sectorsBeingChecked": {
-    "description": "Status pill: an application is with the MSWDO. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a sector application waiting for the office, as the console calls it."
   },
   "sectorsReturned": "Returned",
   "@sectorsReturned": {
-    "description": "Status pill: the MSWDO returned the application. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a sector application the office returned."
   },
   "sectorsLapsed": "ID expired",
   "@sectorsLapsed": {
@@ -8362,5 +8362,638 @@
   "householdRelationNotSaid": "Not said",
   "@householdRelationNotSaid": {
     "description": "A stored relation the one list does not hold (the old `other`): the office checks it."
+  },
+  "noticeMessageReceivedTitle": "New message",
+  "@noticeMessageReceivedTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): message.received title."
+  },
+  "noticeMessageReceivedBody": "You have a new message from an office.",
+  "@noticeMessageReceivedBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): message.received body."
+  },
+  "noticeMessageOfficeTitle": "New office message",
+  "@noticeMessageOfficeTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): message.office-received title (staff)."
+  },
+  "noticeMessageOfficeBody": "A resident sent a message to your office.",
+  "@noticeMessageOfficeBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): message.office-received body (staff)."
+  },
+  "noticeVerificationTitle": "Verification update",
+  "@noticeVerificationTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): verification.* title."
+  },
+  "noticeVerificationApprovedBody": "Your identity review was approved.",
+  "@noticeVerificationApprovedBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): verification.approved body."
+  },
+  "noticeVerificationRejectedBody": "Your identity review was rejected.",
+  "@noticeVerificationRejectedBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): verification.rejected body."
+  },
+  "noticeVerificationInPersonBody": "Your identity was verified in person at the office.",
+  "@noticeVerificationInPersonBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): verification.verified-in-person body."
+  },
+  "noticeDocumentTitle": "Document request update",
+  "@noticeDocumentTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): document-request.* title."
+  },
+  "noticeDocumentUnderReview": "Your document request {reference} is being reviewed.",
+  "@noticeDocumentUnderReview": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): document-request.under-review body.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeDocumentReturned": "Your document request {reference} was returned to you: the office needs more from you. Open it to read their message.",
+  "@noticeDocumentReturned": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): document-request.needs-info body: the status is called Returned (TD-24).",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeDocumentApproved": "Your document request {reference} was approved. The office is preparing it.",
+  "@noticeDocumentApproved": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): document-request.approved body.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeDocumentRejected": "Your document request {reference} was rejected. Open it to read the reason.",
+  "@noticeDocumentRejected": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): document-request.rejected body.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeDocumentReadyForPickup": "Your document for request {reference} is ready for pickup. Open it to see when and where.",
+  "@noticeDocumentReadyForPickup": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): document-request.ready-for-pickup body.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeDocumentReleased": "Your document for request {reference} was released.",
+  "@noticeDocumentReleased": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): document-request.released body.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeDocumentOther": "Your document request {reference} is now {status}.",
+  "@noticeDocumentOther": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): document-request.<any other status> body; status is the English status name.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      },
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeEventCancelledTitle": "An event you registered for is cancelled",
+  "@noticeEventCancelledTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.cancelled title."
+  },
+  "noticeEventCancelledBody": "“{title}” has been called off by the office. There is nothing you need to do.",
+  "@noticeEventCancelledBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.cancelled body.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeEventRegistrationTitle": "Your event registration changed",
+  "@noticeEventRegistrationTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.registration.* title."
+  },
+  "noticeEventRegistered": "You now have a place at “{title}”.",
+  "@noticeEventRegistered": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.registration.registered body.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeEventWaitlisted": "You are on the waitlist for “{title}”. The office moves people up when a place opens.",
+  "@noticeEventWaitlisted": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.registration.waitlisted body.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeEventRegistrationCancelled": "Your registration for “{title}” was cancelled by the office. Ask the office if you did not expect this.",
+  "@noticeEventRegistrationCancelled": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.registration.cancelled body.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeEventChangedTitle": "An event you registered for has changed",
+  "@noticeEventChangedTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.changed title."
+  },
+  "noticeEventChangedLead": "“{title}” has changed.",
+  "@noticeEventChangedLead": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.changed body, first sentence.",
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeEventChangedWhen": "It is now {now} (it was {before}).",
+  "@noticeEventChangedWhen": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.changed: the new and the old date and time.",
+    "placeholders": {
+      "now": {
+        "type": "String"
+      },
+      "before": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeEventVenueCorrected": "The venue’s map link or barangay was corrected: {venue}.",
+  "@noticeEventVenueCorrected": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.changed: the same venue, its map link or barangay corrected.",
+    "placeholders": {
+      "venue": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeEventVenueChanged": "The venue is now {now} (it was {before}).",
+  "@noticeEventVenueChanged": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.changed: the new and the old venue.",
+    "placeholders": {
+      "now": {
+        "type": "String"
+      },
+      "before": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeEventOpenToVerified": "Open to residents whose ID the office has verified.",
+  "@noticeEventOpenToVerified": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.changed: who may register now (verified-residents)."
+  },
+  "noticeEventOpenToApp": "Open to anyone signed in to the app. You do not need a verified ID to register.",
+  "@noticeEventOpenToApp": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.changed: who may register now (app-accounts)."
+  },
+  "noticeEventFewerPlaces": "The office reduced the number of places.",
+  "@noticeEventFewerPlaces": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.changed: fewer places."
+  },
+  "noticeEventStillStands": "Your registration still stands. If you can no longer go, you can give up your place in the app.",
+  "@noticeEventStillStands": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.changed body, last sentence."
+  },
+  "noticeEventUpdatedTitle": "An event you registered for was updated",
+  "@noticeEventUpdatedTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated title."
+  },
+  "noticeEventUpdatedBody": "The office updated {fields} for “{title}”. Open the event to read it. Your registration still stands.",
+  "@noticeEventUpdatedBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated body; fields is a list of what changed.",
+    "placeholders": {
+      "fields": {
+        "type": "String"
+      },
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeEventFieldTitle": "the title",
+  "@noticeEventFieldTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeEventFieldSummary": "the one-line summary",
+  "@noticeEventFieldSummary": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeEventFieldDetails": "the description",
+  "@noticeEventFieldDetails": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeEventFieldCategory": "the category",
+  "@noticeEventFieldCategory": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeEventFieldCover": "the cover image",
+  "@noticeEventFieldCover": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeEventFieldStartsAt": "when it starts",
+  "@noticeEventFieldStartsAt": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeEventFieldEndsAt": "when it ends",
+  "@noticeEventFieldEndsAt": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeEventFieldVenue": "the venue",
+  "@noticeEventFieldVenue": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeEventFieldContact": "who to ask",
+  "@noticeEventFieldContact": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeEventFieldRegistrationWindow": "when registration opens or closes",
+  "@noticeEventFieldRegistrationWindow": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeEventFieldCapacity": "the number of places",
+  "@noticeEventFieldCapacity": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeEventFieldSafeLimit": "the safe limit",
+  "@noticeEventFieldSafeLimit": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeEventFieldWaitlist": "the waitlist",
+  "@noticeEventFieldWaitlist": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeEventFieldEligibility": "who may register",
+  "@noticeEventFieldEligibility": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeEventFieldGivesOutBenefit": "whether it gives out cash, goods or a benefit",
+  "@noticeEventFieldGivesOutBenefit": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeEventFieldParticipationNote": "who the event is for",
+  "@noticeEventFieldParticipationNote": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeEventFieldReminders": "what to bring",
+  "@noticeEventFieldReminders": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): event.updated: one field the office changed, inside a list."
+  },
+  "noticeListAnd": "{first} and {last}",
+  "@noticeListAnd": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): Joins the last item of a list in a notice: \"a, b and c\".",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "last": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeSectorRecordedTitle": "Sector recorded",
+  "@noticeSectorRecordedTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): sector.recorded title."
+  },
+  "noticeSectorRecordedBody": "The office recorded you as {sector}.",
+  "@noticeSectorRecordedBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): sector.recorded body.",
+    "placeholders": {
+      "sector": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeSectorReturnedTitle": "Application returned",
+  "@noticeSectorReturnedTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): sector.returned title."
+  },
+  "noticeSectorReturnedBody": "The office returned your application to be recorded as {sector}. Open it to read why.",
+  "@noticeSectorReturnedBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): sector.returned body.",
+    "placeholders": {
+      "sector": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeSectorSenior": "a senior citizen",
+  "@noticeSectorSenior": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): A sector inside a notice sentence."
+  },
+  "noticeSectorPwd": "a person with disability",
+  "@noticeSectorPwd": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): A sector inside a notice sentence."
+  },
+  "noticeSectorSoloParent": "a solo parent",
+  "@noticeSectorSoloParent": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): A sector inside a notice sentence."
+  },
+  "noticeTulongReceivedTitle": "Tulong request received",
+  "@noticeTulongReceivedTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.received title."
+  },
+  "noticeTulongReceivedBody": "The MSWDO received your Tulong request {reference}. You will get a notice here when it is decided, or if the office needs more documents from you.",
+  "@noticeTulongReceivedBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.received body.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeTulongReturnedContactTitle": "Request returned: please contact the MSWDO",
+  "@noticeTulongReturnedContactTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.returned-contact title."
+  },
+  "noticeTulongReturnedContactBody": "Your Tulong request {reference} was returned to you because the MSWDO needs more from you before it can go on. Visit or contact the MSWDO to find out what.",
+  "@noticeTulongReturnedContactBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.returned-contact body.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeTulongReturnedDocumentsTitle": "Request returned: documents needed",
+  "@noticeTulongReturnedDocumentsTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.returned-documents title."
+  },
+  "noticeTulongReturnedDocumentsBody": "Your Tulong request {reference} was returned to you because the MSWDO still needs: {documents}. Send them from this request in the app, or bring them to the MSWDO.",
+  "@noticeTulongReturnedDocumentsBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.returned-documents body; documents is a list joined with semicolons.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      },
+      "documents": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeTulongNewCopy": "a new copy of the {document}",
+  "@noticeTulongNewCopy": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.returned-documents: a document sent that could not be used.",
+    "placeholders": {
+      "document": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeTulongApprovedTitle": "Request approved",
+  "@noticeTulongApprovedTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.approved title."
+  },
+  "noticeTulongApprovedBody": "Your Tulong request {reference} was approved. The MSWDO will tell you when and where to collect it.",
+  "@noticeTulongApprovedBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.approved body, no program named.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeTulongApprovedForBody": "Your Tulong request {reference} for {program} was approved. The MSWDO will tell you when and where to collect it.",
+  "@noticeTulongApprovedForBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.approved body with the program.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      },
+      "program": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeTulongPayoutPostponedTitle": "Payout postponed",
+  "@noticeTulongPayoutPostponedTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.payout-postponed title."
+  },
+  "noticeTulongPayoutPostponedBody": "The payout for your Tulong request {reference} did not go ahead as planned. You do not need to do anything; the MSWDO will tell you the new date.",
+  "@noticeTulongPayoutPostponedBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.payout-postponed body.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeTulongPayoutScheduledTitle": "Payout scheduled",
+  "@noticeTulongPayoutScheduledTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.payout-scheduled title."
+  },
+  "noticeTulongPayoutAtBody": "Your payout for Tulong request {reference} is on {date} at {venue}.",
+  "@noticeTulongPayoutAtBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.payout-scheduled body with the venue; date like Dec 6, 2026.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      },
+      "venue": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeTulongPayoutOnBody": "Your payout for Tulong request {reference} is on {date}. The MSWDO will tell you where.",
+  "@noticeTulongPayoutOnBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.payout-scheduled body, no venue yet.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeTulongReleasedTitle": "Tulong released",
+  "@noticeTulongReleasedTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.released title."
+  },
+  "noticeTulongReleasedOnBody": "Your Tulong request {reference} was recorded as handed over to you on {date}. If you did not receive it, contact the MSWDO.",
+  "@noticeTulongReleasedOnBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.released body with the day.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeTulongReleasedBody": "Your Tulong request {reference} was recorded as handed over to you. If you did not receive it, contact the MSWDO.",
+  "@noticeTulongReleasedBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.released body, no day.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeTulongRejectedTitle": "Request rejected",
+  "@noticeTulongRejectedTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.rejected title."
+  },
+  "noticeTulongRejectedBody": "Your Tulong request {reference} was rejected. The MSWDO can tell you why: visit or contact the office.",
+  "@noticeTulongRejectedBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.rejected body.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeTulongCancelledTitle": "Request cancelled",
+  "@noticeTulongCancelledTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.cancelled title."
+  },
+  "noticeTulongCancelledBody": "Your Tulong request {reference} was cancelled. Contact the MSWDO if you did not expect this.",
+  "@noticeTulongCancelledBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.cancelled body.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeTulongExpiredTitle": "Request expired",
+  "@noticeTulongExpiredTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.expired title."
+  },
+  "noticeTulongExpiredBody": "Your Tulong request {reference} expired before it was finished. Contact the MSWDO if you still need help.",
+  "@noticeTulongExpiredBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): tulong.expired body.",
+    "placeholders": {
+      "reference": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeRecordTitle": "Your record at the MSWDO",
+  "@noticeRecordTitle": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): record.* title."
+  },
+  "noticeRecordCorrectedBody": "The MSWDO corrected {details} on its record of you. Open your profile in the app to see your record as the office keeps it.",
+  "@noticeRecordCorrectedBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): record.corrected body; details like \"your name and birth date\".",
+    "placeholders": {
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeRecordLinkedBody": "The MSWDO linked your account to its record of you. The app now shows the Tulong and sectors the office records for you.",
+  "@noticeRecordLinkedBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): record.linked body."
+  },
+  "noticeRecordLinkedCorrected": "It also corrected {details} on that record to match your ID. Open your profile in the app to see them.",
+  "@noticeRecordLinkedCorrected": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): record.linked: the details corrected at the same time.",
+    "placeholders": {
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeRecordUnlinkedBody": "The MSWDO unlinked your account from a record it keeps. The app no longer shows Tulong or sectors from that record. If you think this is a mistake, visit the MSWDO.",
+  "@noticeRecordUnlinkedBody": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): record.unlinked body."
+  },
+  "noticeRecordYour": "your {details}",
+  "@noticeRecordYour": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): record.*: the details as hers, \"your name and sex\".",
+    "placeholders": {
+      "details": {
+        "type": "String"
+      }
+    }
+  },
+  "noticeRecordName": "name",
+  "@noticeRecordName": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): record.*: a record detail inside a list."
+  },
+  "noticeRecordSex": "sex",
+  "@noticeRecordSex": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): record.*: a record detail inside a list."
+  },
+  "noticeRecordBirthDate": "birth date",
+  "@noticeRecordBirthDate": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): record.*: a record detail inside a list."
+  },
+  "noticeRecordBarangay": "barangay",
+  "@noticeRecordBarangay": {
+    "description": "Notice worded by the app from its key (TV-20, owner decision): record.*: a record detail inside a list."
+  },
+  "statusSubmitted": "Submitted",
+  "@statusSubmitted": {
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill."
+  },
+  "statusIntakeReview": "Intake review",
+  "@statusIntakeReview": {
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill."
+  },
+  "statusReturned": "Returned",
+  "@statusReturned": {
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill."
+  },
+  "statusAssessment": "Assessment",
+  "@statusAssessment": {
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill."
+  },
+  "statusEndorsed": "Endorsed",
+  "@statusEndorsed": {
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill."
+  },
+  "statusApproved": "Approved",
+  "@statusApproved": {
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill."
+  },
+  "statusRejected": "Rejected",
+  "@statusRejected": {
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill."
+  },
+  "statusScheduled": "Scheduled",
+  "@statusScheduled": {
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill."
+  },
+  "statusReleased": "Released",
+  "@statusReleased": {
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill."
+  },
+  "statusCompleted": "Completed",
+  "@statusCompleted": {
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill."
+  },
+  "statusCancelled": "Cancelled",
+  "@statusCancelled": {
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill."
+  },
+  "statusExpired": "Expired",
+  "@statusExpired": {
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill."
+  },
+  "statusUpdated": "Updated",
+  "@statusUpdated": {
+    "description": "Status name (TV-08/TV-10, owner rule: status names stay English in both languages, as the console shows them): a Tulong request's status pill."
   }
 }

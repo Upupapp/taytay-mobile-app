@@ -93,8 +93,13 @@ class NotificationInboxController extends ChangeNotifier {
   NotificationInboxController({
     required NotificationRepository repository,
     DateTime Function()? clock,
+    this.shownWords,
   }) : _repository = repository,
        _clock = clock ?? DateTime.now;
+
+  /// The words a row shows for a notice, in the resident's language (TV-20),
+  /// so the search finds what she reads as well as what was sent.
+  final String Function(ResidentNotification notice)? shownWords;
 
   /// How many pages [refresh] reads before it stops and leaves the rest to
   /// Load older: 200 notices at the API's default 25 a page.
@@ -147,7 +152,7 @@ class NotificationInboxController extends ChangeNotifier {
 
   /// The notices [filter] shows, in the server's order.
   List<ResidentNotification> get visibleItems =>
-      filterNotifications(_items, _filter, now: _clock());
+      filterNotifications(_items, _filter, now: _clock(), shown: shownWords);
 
   /// The inbox holds notices, and the filters leave none of them.
   bool get hasNoMatch => _items.isNotEmpty && visibleItems.isEmpty;
@@ -195,7 +200,12 @@ class NotificationInboxController extends ChangeNotifier {
     final now = _clock();
     final buckets = <InboxGroup, List<ResidentNotification>>{};
 
-    for (final item in filterNotifications(_items, _filter, now: now)) {
+    for (final item in filterNotifications(
+      _items,
+      _filter,
+      now: now,
+      shown: shownWords,
+    )) {
       final group = InboxGroup.of(item.sentAt, now: now);
       buckets.putIfAbsent(group, () => <ResidentNotification>[]).add(item);
     }
@@ -404,5 +414,7 @@ class NotificationInboxController extends ChangeNotifier {
     category: item.category,
     target: item.target,
     verificationOutcome: item.verificationOutcome,
+    noticeKey: item.noticeKey,
+    params: item.params,
   );
 }

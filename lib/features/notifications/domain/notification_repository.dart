@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 
 import '../../../core/result/result.dart';
 import '../../services/domain/lgu_service.dart';
+import 'notice_params.dart';
 
 export '../../../core/api/server_value.dart';
 
@@ -114,6 +115,8 @@ class ResidentNotification {
     this.category,
     this.target = const <String, String>{},
     this.verificationOutcome,
+    this.noticeKey,
+    this.params = NoticeParams.none,
   });
 
   final String id;
@@ -143,6 +146,15 @@ class ResidentNotification {
   /// decided; null for any other notice and for an outcome this build does
   /// not know (D-231, D-232).
   final VerificationNoticeOutcome? verificationOutcome;
+
+  /// What the notice is, as a stable key (TV-20): `tulong.payout-scheduled`,
+  /// `document-request.ready-for-pickup`. The app words a key it knows from
+  /// it and [params], in the resident's language; null on a notice written
+  /// before the server gave keys, which shows [title] and [body] as sent.
+  final String? noticeKey;
+
+  /// The values [noticeKey] is worded from.
+  final NoticeParams params;
 
   bool get isUnread => readAt == null;
 
