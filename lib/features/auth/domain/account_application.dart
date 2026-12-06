@@ -15,7 +15,7 @@ class AccountApplication {
     required this.barangay,
     this.hasGovernmentId = false,
     this.selfieTaken = false,
-    this.idTypeLabel = 'PhilSys National ID',
+    this.idType = 'philid',
     this.noticeVersion = noticeDraft,
     this.idFrontBytes,
     this.idFrontName,
@@ -44,8 +44,9 @@ class AccountApplication {
   final bool hasGovernmentId;
   final bool selfieTaken;
 
-  /// The label the resident picked. The repository maps it to the wire enum.
-  final String idTypeLabel;
+  /// The ID type's vocabulary key (`philid`, `drivers_license`, ...), sent as
+  /// it is: never a label mapped back (standards round, TD-17).
+  final String idType;
 
   /// Kept for the draft the screen used to label itself with.
   ///
@@ -78,9 +79,11 @@ class AccountApplication {
 /// first `GET /me`, and `POST /auth/email-otp/send` refuses a profile with no
 /// email. So these are saved before a code is asked for.
 ///
-/// One [fullName], because `ProfilePatch` has one `name` (gap 4). [barangayId]
-/// is the UUID `GET /barangays` published, never a typed name. Nothing here is
-/// authority-shaped, and [toString] is redacted.
+/// The name in its parts (standards round, 6 Dec 2026): `PATCH /me` takes
+/// `first_name`, `middle_name`, `last_name` and `suffix`, and the server writes
+/// every shape of it. [barangayId] is the UUID `GET /barangays` published,
+/// never a typed name. Nothing here is authority-shaped, and [toString] is
+/// redacted.
 class RegistrationProfile {
   const RegistrationProfile({
     required this.givenName,
@@ -88,21 +91,28 @@ class RegistrationProfile {
     required this.mobile,
     required this.email,
     required this.barangayId,
+    this.middleName = '',
+    this.suffix = '',
     this.street = '',
   });
 
   final String givenName;
   final String familyName;
 
-  /// Digits only, as `09XXXXXXXXX`.
+  /// Optional; empty is none.
+  final String middleName;
+
+  /// Optional, from the suffix list; empty is none.
+  final String suffix;
+
+  /// As the resident typed it: the server saves any Philippine mobile as
+  /// `09XXXXXXXXX`.
   final String mobile;
   final String email;
   final String barangayId;
 
-  /// The "Street / Purok" line. Empty clears it on the server.
+  /// The house number and street only. Empty clears it on the server.
   final String street;
-
-  String get fullName => '${givenName.trim()} ${familyName.trim()}'.trim();
 
   @override
   String toString() => 'RegistrationProfile(redacted)';

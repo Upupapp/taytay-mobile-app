@@ -197,14 +197,22 @@ class SessionController extends ChangeNotifier {
   /// nothing, and a guest has nothing to name. A session that already has a
   /// name keeps it unless [replace] says the resident has just saved a new
   /// one. Greeting only: it grants nothing.
-  void applyGreetingName(String? name, {bool replace = false}) {
+  void applyGreetingName(
+    String? name, {
+    bool replace = false,
+    bool isFirstName = false,
+  }) {
     final current = _state;
     if (current is! AuthenticatedSession) return;
     final String trimmed = name?.trim() ?? '';
     if (trimmed.isEmpty) return;
     final String held = current.resident.displayName?.trim() ?? '';
     if (held.isNotEmpty && !replace) return;
-    final String first = trimmed.split(RegExp(r'\s+')).first;
+    // A first name the server sent ("Ma. Luisa") is the greeting as it is;
+    // anything else greets by its first word.
+    final String first = isFirstName
+        ? trimmed
+        : trimmed.split(RegExp(r'\s+')).first;
     if (first == current.resident.displayName) return;
     _set(AuthenticatedSession(current.resident.copyWith(displayName: first)));
   }

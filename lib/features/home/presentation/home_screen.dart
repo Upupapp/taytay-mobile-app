@@ -138,7 +138,8 @@ class _HomeScreenState extends State<HomeScreen> with LiveRefresh<HomeScreen> {
           dependencies.session.applyVerificationTier(tier);
         }
         dependencies.session.applyGreetingName(
-          value.valueOf(ResidentProfileField.fullName),
+          value.greeting,
+          isFirstName: value.nameParts.first.isNotEmpty,
         );
       case Err<ResidentProfileDetail>():
         if (quiet && _tierAccount == resident.accountId) return;

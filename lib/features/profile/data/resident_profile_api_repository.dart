@@ -1,5 +1,6 @@
 import '../../../core/api/api_client.dart';
 import '../../../core/api/api_transport.dart';
+import '../../../core/forms/person_name.dart';
 import '../../../core/result/result.dart';
 import '../domain/office_record.dart';
 import '../domain/profile_fields.dart';
@@ -189,19 +190,19 @@ class ResidentProfileApiRepository implements ResidentProfileRepository {
       }
     }
 
-    // The name is three fields on the wire and one on a screen. Joined here
-    // rather than in the widget so that every surface showing a name shows the
-    // same one.
-    final String fullName = <String?>[
-      map['first_name'] as String?,
-      map['middle_name'] as String?,
-      map['last_name'] as String?,
-      map['suffix'] as String?,
-    ].whereType<String>().where((String p) => p.trim().isNotEmpty).join(' ');
+    // The name a screen shows is the server's display form, `name`
+    // ("Juan S. Dela Cruz Jr."); the parts are kept for the edit form and are
+    // never made by splitting a string here (standards round, TD-02, TD-05).
+    final PersonNameParts parts = PersonNameParts(
+      first: _plain(map, 'first_name') ?? '',
+      middle: _plain(map, 'middle_name') ?? '',
+      last: _plain(map, 'last_name') ?? '',
+      suffix: _plain(map, 'suffix') ?? '',
+    );
     final Object? singleName = map['name'];
-    final String resolvedName = fullName.isNotEmpty
-        ? fullName
-        : (singleName is String ? singleName.trim() : '');
+    final String resolvedName = singleName is String && singleName.trim().isNotEmpty
+        ? singleName.trim()
+        : parts.display;
     if (resolvedName.isNotEmpty) {
       values[ResidentProfileField.fullName] = resolvedName;
     }
@@ -266,6 +267,8 @@ class ResidentProfileApiRepository implements ResidentProfileRepository {
         _ => null,
       },
       officeRecord: _officeRecord(map['office_record']),
+      nameParts: parts,
+      namePartsUnsure: map['name_parts_unsure'] == true,
     );
   }
 

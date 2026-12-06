@@ -5,6 +5,7 @@ import '../../../app/app_dependencies.dart';
 import '../../../core/design/design_tokens.dart';
 import '../../../core/design/taytay_icons.dart';
 import '../../../core/haptics/app_haptics.dart';
+import '../../../core/forms/phone.dart';
 import '../../../core/l10n/app_locales.dart';
 import '../../../core/motion/motion_tokens.dart';
 import '../../../core/result/result.dart';
@@ -279,18 +280,20 @@ class _ContactDetailsScreenState extends State<ContactDetailsScreen> {
         // offering a "next" that goes nowhere.
         textInputAction: TextInputAction.done,
         inputFormatters: <TextInputFormatter>[
-          FilteringTextInputFormatter.digitsOnly,
-          LengthLimitingTextInputFormatter(SignInIdentifier.length),
+          // Digits with the separators a number is typed with ("+63 917
+          // 123-4567"); the server reads any of them.
+          FilteringTextInputFormatter.allow(RegExp(r'[0-9+ \-]')),
+          LengthLimitingTextInputFormatter(20),
         ],
         decoration: InputDecoration(
-          hintText: '09XXXXXXXXX',
+          hintText: '0917 123 4567',
           // Stated before submission: changing this changes how they sign in.
           helperText: AppStrings.of(context).profContactMobileHelper,
           helperMaxLines: 2,
           prefixIcon: _icon(TaytayIcons.smartphone),
         ),
-        // The same rule as sign-in, from the same definition, so the two cannot
-        // disagree about what a valid Philippine mobile number looks like.
+        // Any Philippine mobile, however typed (standards round): the server
+        // saves it 09XXXXXXXXX, so it is sent as typed.
         validator: _validateMobile,
       ),
     ),
@@ -346,11 +349,11 @@ class _ContactDetailsScreenState extends State<ContactDetailsScreen> {
     _ => const SizedBox.shrink(),
   };
 
-  /// The sign-in rule, from the same definition as sign-in so the two cannot
-  /// disagree about a valid Philippine mobile number; only the words are this
-  /// screen's, in the resident's language (D-237).
+  /// Any Philippine mobile, however typed (`PhilippineMobile`, the server's
+  /// rule); only the words are this screen's, in the resident's language
+  /// (D-237).
   String? _validateMobile(String? value) {
-    if (SignInIdentifier.validate(value) == null) return null;
+    if (PhilippineMobile.reads(value)) return null;
     final strings = AppStrings.of(context);
     return (value?.trim() ?? '').isEmpty
         ? strings.profMobileEmpty

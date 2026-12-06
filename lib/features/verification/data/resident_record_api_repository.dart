@@ -1,5 +1,6 @@
 import '../../../core/api/api_client.dart';
 import '../../../core/api/api_transport.dart';
+import '../../../core/forms/person_name.dart';
 import '../../../core/result/result.dart';
 import '../domain/field_correction_note.dart';
 import '../domain/resident_record.dart';
@@ -58,11 +59,12 @@ class ResidentRecordApiRepository implements ResidentRecordRepository {
       path: profilePath,
       authenticated: true,
       idempotencyKey: _key('street'),
+      // The street and house only (standards round, TD-12): the purok and
+      // barangay are their own fields, and no composite line is written.
       body: <String, Object?>{
-        'street': draft.street,
-        'purok': draft.purok,
+        'street': draft.street.trim().isEmpty ? null : draft.street.trim(),
+        'purok': draft.purok.trim().isEmpty ? null : draft.purok.trim(),
         if (draft.barangayId.isNotEmpty) 'barangay_id': draft.barangayId,
-        'address': _addressLine(draft),
       },
       decode: (_) {},
     );
@@ -89,19 +91,25 @@ class ResidentRecordApiRepository implements ResidentRecordRepository {
   }
 
   Future<Result<void>> _patchProfile(PersonalDraft draft) {
-    final name = <String>[
-      draft.givenName,
-      draft.middleName,
-      draft.familyName,
-      draft.suffix,
-    ].where((String part) => part.trim().isNotEmpty).join(' ');
+    // The name in its four parts; the server writes every shape of it.
+    final PersonNameParts name = PersonNameParts(
+      first: draft.givenName,
+      middle: draft.middleName,
+      last: draft.familyName,
+      suffix: draft.suffix,
+    ).trimmed();
     return _apiClient.send<void>(
       method: HttpMethod.patch,
       path: profilePath,
       authenticated: true,
       idempotencyKey: _key('profile'),
       body: <String, Object?>{
-        if (name.isNotEmpty) 'name': name,
+        if (name.isComplete) ...<String, Object?>{
+          'first_name': name.first,
+          'middle_name': name.middle.isEmpty ? null : name.middle,
+          'last_name': name.last,
+          'suffix': name.suffix.isEmpty ? null : name.suffix,
+        },
         if (draft.birthdate.isNotEmpty) 'birthdate': draft.birthdate,
         if (_sexWire(draft.sex) != null) 'sex': _sexWire(draft.sex),
         if (draft.mobile.isNotEmpty) 'mobile': draft.mobile,
@@ -112,10 +120,12 @@ class ResidentRecordApiRepository implements ResidentRecordRepository {
   }
 
   Future<Result<void>> _writeHousehold(HouseholdDraft draft) async {
+    final String street = draft.street.trim();
     final body = <String, Object?>{
-      'address': _addressLine(draft),
+      if (street.isNotEmpty) 'address': street,
       if (draft.barangayId.isNotEmpty) 'barangay_id': draft.barangayId,
     };
+    if (body.isEmpty) return const Ok<void>(null);
     final patched = await _apiClient.send<void>(
       method: HttpMethod.patch,
       path: householdPath,
@@ -127,7 +137,7 @@ class ResidentRecordApiRepository implements ResidentRecordRepository {
     if (patched case Ok()) return const Ok<void>(null);
     final failure = patched.failureOrNull!;
     if (failure is! NotFoundFailure) return Err<void>(failure);
-    if (draft.barangayId.isEmpty || _addressLine(draft).isEmpty) {
+    if (draft.barangayId.isEmpty || street.isEmpty) {
       return const Ok<void>(null);
     }
     return _apiClient.send<void>(
@@ -135,10 +145,7 @@ class ResidentRecordApiRepository implements ResidentRecordRepository {
       path: createHouseholdPath,
       authenticated: true,
       idempotencyKey: _key('household-create'),
-      body: <String, Object?>{
-        'address': _addressLine(draft),
-        'barangay_id': draft.barangayId,
-      },
+      body: <String, Object?>{'address': street, 'barangay_id': draft.barangayId},
       decode: (_) {},
     );
   }
@@ -167,15 +174,15 @@ class ResidentRecordApiRepository implements ResidentRecordRepository {
     required Map<String, dynamic> profile,
     required Map<String, dynamic>? household,
   }) {
-    final name = _string(profile['name']);
-    final parts = name.split(RegExp(r'\s+')).where((String p) => p.isNotEmpty);
-    final list = parts.toList(growable: false);
-    final given = list.isNotEmpty ? list.first : '';
-    final family = list.length > 1 ? list.last : '';
-    final middle = list.length > 2
-        ? list.sublist(1, list.length - 1).join(' ')
-        : '';
-    final street = _string(profile['street']);
+    // The parts as the server keeps them, never split here (TD-02): a name
+    // held in one box shows empty parts until the resident gives them.
+    final given = _string(profile['first_name']);
+    final middle = _string(profile['middle_name']);
+    final family = _string(profile['last_name']);
+    final suffix = _string(profile['suffix']);
+    final street = _string(profile['street']).isNotEmpty
+        ? _string(profile['street'])
+        : _string(profile['street_address']);
     final purok = _string(profile['purok']);
     final barangayName = _string(household?['barangay_name']);
     final personal = given.isNotEmpty && family.isNotEmpty;
@@ -189,6 +196,7 @@ class ResidentRecordApiRepository implements ResidentRecordRepository {
       givenName: given,
       middleName: middle,
       familyName: family,
+      suffix: suffix,
       sex: _sexLabel(_string(profile['sex'])),
       birthdate: _string(profile['birthdate']),
       mobile: _string(profile['mobile']),
@@ -198,7 +206,7 @@ class ResidentRecordApiRepository implements ResidentRecordRepository {
           ? _string(profile['barangay_id'])
           : _string(household?['barangay_id']),
       barangayName: barangayName,
-      street: street.isNotEmpty ? street : _string(household?['address']),
+      street: street,
       purok: purok,
       yearsAtAddress: '',
       memberCount: _memberCount(household?['members']),
@@ -219,20 +227,6 @@ class ResidentRecordApiRepository implements ResidentRecordRepository {
   }
 
   static String _string(Object? value) => value is String ? value.trim() : '';
-
-  static String _addressLine(HouseholdDraft draft) {
-    final street = <String>[
-      draft.street,
-      if (draft.purok.isNotEmpty) 'Purok ${draft.purok}',
-    ].where((String part) => part.isNotEmpty).join(', ');
-    final place = <String>[
-      if (draft.barangayName.isNotEmpty) 'Brgy. ${draft.barangayName}',
-      'Taytay',
-      'Rizal',
-    ].join(', ');
-    if (street.isEmpty) return place == 'Taytay, Rizal' ? '' : place;
-    return '$street, $place';
-  }
 
   static String? _sexWire(String label) => switch (label.trim().toLowerCase()) {
     'female' => 'female',

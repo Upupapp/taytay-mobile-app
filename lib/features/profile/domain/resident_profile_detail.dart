@@ -1,5 +1,6 @@
 import 'package:flutter/foundation.dart';
 
+import '../../../core/forms/person_name.dart';
 import 'office_record.dart';
 import 'profile_fields.dart';
 
@@ -41,6 +42,8 @@ class ResidentProfileDetail {
     this.verificationMethod,
     this.linkedToOfficeRecord,
     this.officeRecord,
+    this.nameParts = const PersonNameParts(),
+    this.namePartsUnsure = false,
   });
 
   /// Only fields this app names. Anything else was dropped at the decoder.
@@ -120,6 +123,22 @@ class ResidentProfileDetail {
   /// her own session; a `registry_record_updated` notice names what changed
   /// and sends her here for the values (D-235).
   final OfficeRecord? officeRecord;
+
+  /// The account's name in its four parts (`first_name`, `middle_name`,
+  /// `last_name`, `suffix` on `GET /me`, standards round 6 Dec 2026). Empty
+  /// while the server holds the name in one box only; the app never splits
+  /// [ResidentProfileField.fullName] to fill it.
+  final PersonNameParts nameParts;
+
+  /// `name_parts_unsure` on `GET /me`: the server could not split the name
+  /// for certain, so the app asks the resident for the parts.
+  final bool namePartsUnsure;
+
+  /// The first name, for a greeting.
+  String? get greeting => greetingName(
+    firstName: nameParts.first,
+    displayName: values[ResidentProfileField.fullName],
+  );
 
   /// Who may change [field], preferring the office's answer.
   ///

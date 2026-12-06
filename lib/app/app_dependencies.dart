@@ -480,7 +480,10 @@ class AppDependencies {
     if (me case Ok(:final ResidentProfileDetail value)) {
       final String? tier = value.verificationTier;
       if (tier != null && tier.isNotEmpty) session.applyVerificationTier(tier);
-      session.applyGreetingName(value.valueOf(ResidentProfileField.fullName));
+      session.applyGreetingName(
+        value.greeting,
+        isFirstName: value.nameParts.first.isNotEmpty,
+      );
     }
   }
 

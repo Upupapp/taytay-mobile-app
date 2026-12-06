@@ -11,6 +11,8 @@ import '../../../core/design/taytay_icons.dart';
 import '../../../core/design/typography.dart';
 import '../../../core/documents/document_capture.dart';
 import '../../../core/documents/upload_policy.dart';
+import '../../../core/forms/person_name.dart';
+import '../../../core/forms/phone.dart';
 import '../../../core/l10n/app_locales.dart';
 import '../../../core/l10n/profile_copy.dart';
 import '../../../core/l10n/settings_copy.dart';
@@ -25,6 +27,7 @@ import '../../../shared/widgets/app_sheet.dart';
 import '../../../shared/widgets/barangay_picker.dart';
 import '../../../shared/widgets/pill_button_row.dart';
 import '../../../shared/widgets/soft_note.dart';
+import '../../../shared/widgets/suffix_picker.dart';
 import '../../../shared/widgets/taytay_icon.dart';
 import '../../messaging/domain/message_send_failure.dart';
 import '../../messaging/domain/office_messaging_repository.dart';
@@ -788,10 +791,24 @@ class EditProfileScreen extends StatefulWidget {
 class _EditProfileScreenState extends State<EditProfileScreen>
     with LiveRefresh<EditProfileScreen> {
   bool _started = false;
-  final TextEditingController _name = TextEditingController();
+  // The name in its four parts (standards round, 6 Dec 2026): first, middle,
+  // last and a suffix picked from the list. Never split from one string here.
+  final TextEditingController _first = TextEditingController();
+  final TextEditingController _middle = TextEditingController();
+  final TextEditingController _last = TextEditingController();
+  String _suffix = '';
+  PersonNameParts _nameOriginal = const PersonNameParts();
+
+  /// The name as the server shows it ("Juan S. Dela Cruz Jr."), for a locked
+  /// name and the initials.
+  String _nameShown = '';
+
+  /// `name_parts_unsure`: the server could not split the name, so the form
+  /// asks for the parts.
+  bool _nameUnsure = false;
+  List<String> _suffixes = nameSuffixes;
   final TextEditingController _mobile = TextEditingController();
   final TextEditingController _email = TextEditingController();
-  String _nameOriginal = '';
   NameLock _nameLock = NameLock.unknown;
 
   /// False until `GET /me` answered, so a loading screen does not say the
@@ -818,7 +835,9 @@ class _EditProfileScreenState extends State<EditProfileScreen>
 
   @override
   void dispose() {
-    _name.dispose();
+    _first.dispose();
+    _middle.dispose();
+    _last.dispose();
     _mobile.dispose();
     _email.dispose();
     super.dispose();
@@ -830,6 +849,7 @@ class _EditProfileScreenState extends State<EditProfileScreen>
     if (_started) return;
     _started = true;
     _load();
+    unawaited(_loadSuffixes());
     // A notice that the office linked, unlinked or corrected her record, or
     // verified her, shows here without a pull (D-218, D-235).
     listenLive(AppDependencies.of(context).live, const <String>{
@@ -919,11 +939,40 @@ class _EditProfileScreenState extends State<EditProfileScreen>
 
   /// The name and whether it is the resident's to change, from one read.
   void _showName(ResidentProfileDetail detail) {
-    final String name = detail.valueOf(ResidentProfileField.fullName) ?? '';
-    _name.text = name;
-    _nameOriginal = name.trim();
+    final PersonNameParts parts = detail.nameParts;
+    _first.text = parts.first;
+    _middle.text = parts.middle;
+    _last.text = parts.last;
+    _suffix = parts.suffix;
+    _nameOriginal = parts;
+    _nameShown = detail.valueOf(ResidentProfileField.fullName) ?? '';
+    _nameUnsure = detail.namePartsUnsure;
     _nameLock = NameLock.forTier(detail.verificationTier);
     _nameRead = true;
+  }
+
+  /// The suffix list from the server's vocabulary; the bundled one until then.
+  Future<void> _loadSuffixes() async {
+    final vocabulary = await AppDependencies.of(context).vocabulary.load();
+    if (!mounted) return;
+    setState(() => _suffixes = vocabulary.suffixes);
+  }
+
+  PersonNameParts get _nameTyped => PersonNameParts(
+    first: _first.text,
+    middle: _middle.text,
+    last: _last.text,
+    suffix: _suffix,
+  ).trimmed();
+
+  Future<void> _pickSuffix() async {
+    final String? picked = await showSuffixPicker(
+      context,
+      suffixes: _suffixes,
+      selected: _suffix,
+    );
+    if (picked == null || !mounted) return;
+    setState(() => _suffix = picked);
   }
 
   /// After a `409` on a name change, reads `GET /me` again.
@@ -967,16 +1016,17 @@ class _EditProfileScreenState extends State<EditProfileScreen>
     final barangayCopy = barangayLockCopy(context);
     final Map<String, Object?> changes = <String, Object?>{};
 
-    final String name = _name.text.trim();
+    final PersonNameParts name = _nameTyped;
     final String mobile = _mobile.text.trim();
     final String email = _email.text.trim();
-    // ProfilePatch.name is the legal name. There is no display-name field.
-    // It is sent only while it is the resident's to change: a locked name is
-    // drawn as text, so nothing typed reaches here (D-195).
-    if (_nameLock.allowsChange && name != _nameOriginal) {
-      final String? problem = name.isEmpty
-          ? nameCopy.emptyName
-          : name.length > NameLock.maxLength
+    // The legal name, in its four parts; the server writes every shape of it
+    // and never a client (standards round). Sent only while it is the
+    // resident's to change: a locked name is drawn as text, so nothing typed
+    // reaches here (D-195).
+    if (_nameLock.allowsChange && name != _nameOriginal.trimmed()) {
+      final String? problem = !name.isComplete
+          ? strings.nameFirstLastRequired
+          : name.display.length > NameLock.maxLength
           ? nameCopy.tooLong
           : null;
       if (problem != null) {
@@ -987,9 +1037,24 @@ class _EditProfileScreenState extends State<EditProfileScreen>
         );
         return;
       }
-      changes['name'] = name;
+      changes['first_name'] = name.first;
+      changes['middle_name'] = name.middle.isEmpty ? null : name.middle;
+      changes['last_name'] = name.last;
+      changes['suffix'] = name.suffix.isEmpty ? null : name.suffix;
     }
-    if (mobile != _mobileOriginal) changes['mobile'] = mobile;
+    // Sent as typed: the server saves any Philippine mobile as 09XXXXXXXXX.
+    // Read here only to say early that it is not one.
+    if (mobile != _mobileOriginal) {
+      if (mobile.isNotEmpty && !PhilippineMobile.reads(mobile)) {
+        await AppDialog.acknowledge(
+          context: context,
+          title: strings.acctNothingChangedTitle,
+          message: strings.mobileNotAMobile,
+        );
+        return;
+      }
+      changes['mobile'] = mobile;
+    }
     if (email != _emailOriginal) changes['email'] = email;
     // Never sent once verified: the office records where she lives (D-235).
     if (!_barangayLocked &&
@@ -1047,7 +1112,7 @@ class _EditProfileScreenState extends State<EditProfileScreen>
       // not say it was the name. The status read after it does, and the
       // server's message is never shown (Article 5.5).
       if (failure is ConflictFailure &&
-          changes.containsKey('name') &&
+          changes.containsKey('first_name') &&
           await _nameLockedSinceLoad()) {
         if (!mounted) return;
         final String explanation = nameLockExplanation(context, _nameLock);
@@ -1082,23 +1147,44 @@ class _EditProfileScreenState extends State<EditProfileScreen>
       // A skeleton until `GET /me` answers, never a blank form.
       loading: !_nameRead,
       title: strings.acctEditProfile,
-      initials: _initialsOf(_name.text),
+      initials: _initialsOf(
+        _nameLock.allowsChange && _nameTyped.isComplete
+            ? _nameTyped.display
+            : _nameShown,
+      ),
       showBack: true,
       showBell: false,
       onBack: () => context.goNamed(AppRoute.profile.routeName),
       showLegalNameNote: false,
       fields: <AccountField>[
-        if (_nameLock.allowsChange)
+        if (_nameLock.allowsChange) ...<AccountField>[
           AccountField(
-            label: nameLabel,
-            value: _name.text,
-            controller: _name,
+            label: strings.fieldFirstName,
+            value: _first.text,
+            controller: _first,
+            note: _nameUnsure ? strings.namePartsAsk : null,
+          ),
+          AccountField(
+            label: strings.nameMiddleOptional,
+            value: _middle.text,
+            controller: _middle,
+          ),
+          AccountField(
+            label: strings.fieldLastName,
+            value: _last.text,
+            controller: _last,
+          ),
+          AccountField(
+            label: strings.nameSuffixLabel,
+            value: suffixShown(strings, _suffix),
+            chevron: true,
+            onTap: _pickSuffix,
             note: nameNote,
-          )
-        else
+          ),
+        ] else
           AccountField(
             label: nameLabel,
-            value: _name.text,
+            value: _nameShown,
             locked: _nameRead,
             note: _nameRead ? nameNote : null,
           ),

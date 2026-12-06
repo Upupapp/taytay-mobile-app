@@ -3,6 +3,8 @@ import 'package:flutter/material.dart';
 import '../../../core/design/design_tokens.dart';
 import '../../../core/design/taytay_icons.dart';
 import '../../../core/design/typography.dart';
+import '../../../core/forms/address.dart';
+import '../../../core/forms/phone.dart';
 import '../../../core/l10n/verification_copy.dart';
 import '../../../core/time/manila_time.dart';
 import '../../../l10n/app_localizations.dart';
@@ -483,7 +485,7 @@ class _Personal extends StatelessWidget {
         S3Field(
           label: s.fieldMobileNumber,
           asterisk: true,
-          value: _shown(record.mobile),
+          value: PhilippineMobile.display(record.mobile),
           trailing: record.mobileVerified
               ? StatusChip(
                   label: s.verifyStageVerifiedLabel,
@@ -617,7 +619,10 @@ class _Review extends StatelessWidget {
                     '${_birth(record.birthdate, s)}',
               ),
               _Line(label: s.fieldCivilStatus, value: record.civilStatus),
-              _Line(label: s.verifMobile, value: record.mobile),
+              _Line(
+                label: s.verifMobile,
+                value: PhilippineMobile.display(record.mobile),
+              ),
             ],
           ),
         ),
@@ -909,10 +914,8 @@ class _Pair extends StatelessWidget {
 String _shown(String value) => value.trim().isEmpty ? '—' : value.trim();
 
 String _purok(String value) {
-  final String purok = value.trim();
-  if (purok.isEmpty) return '—';
-  if (purok.toLowerCase().startsWith('purok')) return purok;
-  return 'Purok $purok';
+  final String purok = purokShown(value);
+  return purok.isEmpty ? '—' : purok;
 }
 
 String _initials(ResidentRecord record) {
@@ -923,13 +926,8 @@ String _initials(ResidentRecord record) {
   return mark.isEmpty ? '?' : mark.toUpperCase();
 }
 
-String _shortAddress(ResidentRecord record) {
-  final Iterable<String> parts = <String>[
-    record.street,
-    if (record.purok.isNotEmpty) 'Purok ${record.purok}',
-  ].where((String part) => part.isNotEmpty);
-  return parts.join(', ');
-}
+String _shortAddress(ResidentRecord record) =>
+    addressLine(street: record.street, purok: record.purok);
 
 /// A `YYYY-MM-DD` birth date as "Oct 22, 1990", the month named in the
 /// resident's language (`verifDate`). A value that is not such a date is shown

@@ -11,6 +11,9 @@ import '../../../core/design/taytay_icons.dart';
 import '../../../core/design/typography.dart';
 import '../../../core/documents/document_capture.dart';
 import '../../../core/documents/upload_policy.dart';
+import '../../../core/forms/address.dart';
+import '../../../core/forms/person_name.dart';
+import '../../../core/forms/phone.dart';
 import '../../../core/l10n/app_locales.dart';
 import '../../../core/l10n/core_copy.dart';
 import '../../../core/l10n/verification_copy.dart';
@@ -28,6 +31,7 @@ import '../../../shared/widgets/legal_text_sheet.dart';
 import '../../../shared/widgets/loading_skeleton.dart';
 import '../../../shared/widgets/soft_note.dart';
 import '../../../shared/widgets/success_screen.dart';
+import '../../../shared/widgets/suffix_picker.dart';
 import '../../../shared/widgets/surface_cards.dart';
 import '../../../shared/widgets/taytay_buttons.dart';
 import '../../../shared/widgets/taytay_icon.dart';
@@ -130,6 +134,10 @@ const List<Barangay> _sampleBarangays = <Barangay>[
 /// Wizard error keys for the `ProfilePatch` fields `PATCH /me` can refuse.
 const Map<String, String> _profileFieldKeys = <String, String>{
   'name': 'first',
+  'first_name': 'first',
+  'middle_name': 'middle',
+  'last_name': 'last',
+  'suffix': 'suffix',
   'mobile': 'mobile',
   'email': 'email',
   'barangay_id': 'barangay',
@@ -138,7 +146,9 @@ const Map<String, String> _profileFieldKeys = <String, String>{
 
 const Set<String> _personalKeys = <String>{
   'first',
+  'middle',
   'last',
+  'suffix',
   'mobile',
   'barangay',
   'street',
@@ -147,7 +157,14 @@ const Set<String> _personalKeys = <String>{
 class _AccountWizardScreenState extends State<AccountWizardScreen> {
   late _Step _step;
   final _first = TextEditingController();
+  final _middle = TextEditingController();
   final _last = TextEditingController();
+
+  /// The suffix picked from the list (standards round): '' is none.
+  String _suffix = '';
+
+  /// What the suffix picker row holds; [_suffix] is what is sent.
+  final _suffixText = TextEditingController();
   final _email = TextEditingController();
   final _mobile = TextEditingController();
   final _barangay = TextEditingController();
@@ -155,9 +172,9 @@ class _AccountWizardScreenState extends State<AccountWizardScreen> {
   final _password = TextEditingController();
   final _code = TextEditingController();
 
-  /// The ID type's English label: what [AccountApplication.idTypeLabel]
-  /// sends, which the repository maps back to its wire code. The screen shows
-  /// [_idTypeWire] in the reader's language instead.
+  /// The ID type's English label, for the field's text. What is sent is
+  /// [_idTypeWire], the vocabulary's key (standards round, TD-17); the screen
+  /// shows it in the reader's language.
   final _idType = TextEditingController(text: 'PhilSys National ID');
   String _idTypeWire = 'philid';
   final _summary = FocusNode();
@@ -366,6 +383,8 @@ class _AccountWizardScreenState extends State<AccountWizardScreen> {
       ..dispose();
     _clock?.cancel();
     _first.dispose();
+    _middle.dispose();
+    _suffixText.dispose();
     _last.dispose();
     _email.dispose();
     _mobile.dispose();
@@ -392,8 +411,8 @@ class _AccountWizardScreenState extends State<AccountWizardScreen> {
     final errors = <String, String>{};
     if (_first.text.trim().isEmpty) errors['first'] = strings.a11yRequired;
     if (_last.text.trim().isEmpty) errors['last'] = strings.a11yRequired;
-    final mobile = _mobile.text.replaceAll(' ', '');
-    if (!RegExp(r'^09\d{9}$').hasMatch(mobile)) {
+    // Any Philippine mobile, however typed; the server saves it 09XXXXXXXXX.
+    if (!PhilippineMobile.reads(_mobile.text)) {
       errors['mobile'] = strings.authMobileShape;
     }
     if (_barangayId == null || _barangay.text.trim().isEmpty) {
@@ -687,8 +706,10 @@ class _AccountWizardScreenState extends State<AccountWizardScreen> {
     final Result<SavedProfile> saved = await auth.saveRegistrationProfile(
       RegistrationProfile(
         givenName: _first.text.trim(),
+        middleName: _middle.text.trim(),
         familyName: _last.text.trim(),
-        mobile: _mobile.text.replaceAll(' ', ''),
+        suffix: _suffix,
+        mobile: _mobile.text.trim(),
         email: _email.text.trim(),
         barangayId: _barangayId ?? '',
         street: _street.text.trim(),
@@ -722,7 +743,11 @@ class _AccountWizardScreenState extends State<AccountWizardScreen> {
         // Home greets and draws initials from (D-228).
         AppDependencies.of(
           context,
-        ).session.applyGreetingName(_first.text.trim(), replace: true);
+        ).session.applyGreetingName(
+          _first.text.trim(),
+          replace: true,
+          isFirstName: true,
+        );
     }
     if (_emailVerified) {
       setState(() {
@@ -845,7 +870,7 @@ class _AccountWizardScreenState extends State<AccountWizardScreen> {
     // The photos compare by identity: one picked again is a new object, and
     // a retry sends the very same ones.
     final String key = _submitKey.takeFor((
-      _idType.text.trim(),
+      _idTypeWire,
       _SameObject(front?.bytes),
       _SameObject(back?.bytes),
       _SameObject(selfie?.bytes),
@@ -853,13 +878,13 @@ class _AccountWizardScreenState extends State<AccountWizardScreen> {
     final application = AccountApplication(
       email: _email.text.trim(),
       password: _password.text,
-      mobile: _mobile.text.replaceAll(' ', ''),
+      mobile: _mobile.text.trim(),
       givenName: _first.text.trim(),
       familyName: _last.text.trim(),
       barangay: _barangay.text.trim(),
       hasGovernmentId: front != null,
       selfieTaken: _selfie || selfie != null,
-      idTypeLabel: _idType.text.trim(),
+      idType: _idTypeWire,
       idFrontBytes: front?.bytes,
       idFrontName: front?.fileName,
       idFrontMime: front?.mimeType,
@@ -1031,14 +1056,43 @@ class _AccountWizardScreenState extends State<AccountWizardScreen> {
     final String? picked = await AppSheet.show<String>(
       context: context,
       title: AppStrings.of(context).verifIdType,
-      builder: (BuildContext sheet) =>
-          _IdTypeSheet(selectedLabel: _idType.text.trim()),
+      builder: (BuildContext sheet) => _IdTypeSheet(
+        selected: _idTypeWire,
+        keys: _idTypeKeys,
+      ),
     );
     if (picked == null || !mounted) return;
-    if (!verificationIdTypes.contains(picked)) return;
+    if (!_idTypeKeys.contains(picked)) return;
     setState(() {
       _idTypeWire = picked;
       _idType.text = idTypeLabel(picked);
+    });
+  }
+
+  /// The ID types the server's vocabulary lists, in its order; the bundled
+  /// list until it is read.
+  List<String> get _idTypeKeys {
+    final List<String> served = AppDependencies.of(context)
+        .vocabulary
+        .current
+        .idTypes
+        .map((entry) => entry.key)
+        .toList(growable: false);
+    return served.isEmpty ? verificationIdTypes : served;
+  }
+
+  Future<void> _chooseSuffix() async {
+    final vocabulary = await AppDependencies.of(context).vocabulary.load();
+    if (!mounted) return;
+    final String? picked = await showSuffixPicker(
+      context,
+      suffixes: vocabulary.suffixes,
+      selected: _suffix,
+    );
+    if (picked == null || !mounted) return;
+    setState(() {
+      _suffix = picked;
+      _suffixText.text = picked;
     });
   }
 
@@ -1269,12 +1323,32 @@ class _AccountWizardScreenState extends State<AccountWizardScreen> {
         ),
         const SizedBox(height: Spacing.formGap),
         _box(
+          strings.nameMiddleOptional,
+          _middle,
+          icon: TaytayIcons.user,
+          error: _errors['middle'],
+          autofillHints: const <String>[AutofillHints.middleName],
+        ),
+        const SizedBox(height: Spacing.formGap),
+        _box(
           strings.fieldLastName,
           _last,
           icon: TaytayIcons.user,
           error: _errors['last'],
           requiredField: true,
           autofillHints: const <String>[AutofillHints.familyName],
+        ),
+        const SizedBox(height: Spacing.formGap),
+        _picker(
+          strings,
+          strings.nameSuffixLabel,
+          _suffixText,
+          icon: TaytayIcons.user,
+          error: _errors['suffix'],
+          placeholder: strings.nameSuffixNone,
+          shown: suffixShown(strings, _suffix),
+          tapKey: const Key('suffix-picker'),
+          onTap: _busy ? null : _chooseSuffix,
         ),
         const SizedBox(height: Spacing.sm),
         Text(
@@ -1832,16 +1906,11 @@ class _AccountWizardScreenState extends State<AccountWizardScreen> {
     );
   }
 
-  String get _addressLine {
-    final street = _street.text.trim();
-    final barangay = _barangay.text.trim();
-    final parts = <String>[
-      if (street.isNotEmpty) street,
-      if (barangay.isNotEmpty) 'Brgy. $barangay',
-      if (street.isNotEmpty || barangay.isNotEmpty) 'Taytay, Rizal',
-    ];
-    return parts.join(', ');
-  }
+  String get _addressLine => addressLine(
+    street: _street.text,
+    barangayName: _barangay.text,
+    withTown: true,
+  );
 
   String _idSummary(AppStrings strings) {
     final type = _idType.text.trim().isEmpty
@@ -1865,7 +1934,12 @@ class _AccountWizardScreenState extends State<AccountWizardScreen> {
   }
 
   Widget _review(AppStrings strings) {
-    final name = '${_first.text.trim()} ${_last.text.trim()}'.trim();
+    final name = PersonNameParts(
+      first: _first.text,
+      middle: _middle.text,
+      last: _last.text,
+      suffix: _suffix,
+    ).trimmed().display;
     final List<Widget> rows = <Widget>[
       _row(strings, strings.authWizardRowName, name, _Step.personal),
       // The email is fixed with the account, so it has no Edit link.
@@ -1879,7 +1953,7 @@ class _AccountWizardScreenState extends State<AccountWizardScreen> {
       _row(
         strings,
         strings.authWizardRowMobile,
-        _mobile.text.trim(),
+        PhilippineMobile.display(_mobile.text),
         _Step.personal,
       ),
       _row(strings, strings.authWizardRowAddress, _addressLine, _Step.personal),
@@ -2922,9 +2996,13 @@ class _SelfieTip extends StatelessWidget {
 /// The kinds of ID `POST /me/verification-requests` accepts for `id_type`.
 /// Pops the wire value.
 class _IdTypeSheet extends StatelessWidget {
-  const _IdTypeSheet({required this.selectedLabel});
+  const _IdTypeSheet({required this.selected, required this.keys});
 
-  final String selectedLabel;
+  /// The key picked so far.
+  final String selected;
+
+  /// The vocabulary's ID type keys, in its order.
+  final List<String> keys;
 
   @override
   Widget build(BuildContext context) {
@@ -2932,11 +3010,11 @@ class _IdTypeSheet extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: <Widget>[
-        for (final String wire in verificationIdTypes)
+        for (final String wire in keys)
           PickerChoiceRow(
             rowKey: Key('id-type-$wire'),
             label: localisedIdTypeLabel(AppStrings.of(context), wire),
-            selected: idTypeLabel(wire) == selectedLabel,
+            selected: wire == selected,
             onTap: () => Navigator.of(context).pop(wire),
           ),
       ],

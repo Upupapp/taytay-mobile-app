@@ -5,6 +5,7 @@ import '../../../app/app_dependencies.dart';
 import '../../../core/design/design_tokens.dart';
 import '../../../core/design/taytay_icons.dart';
 import '../../../core/design/typography.dart';
+import '../../../core/forms/phone.dart';
 import '../../../core/l10n/app_locales.dart';
 import '../../../core/router/app_routes.dart';
 import '../../../core/session/access_level.dart';
@@ -110,7 +111,13 @@ class ProfileFieldList extends StatelessWidget {
               for (final field in fields)
                 _FieldRow(
                   field: field,
-                  value: detail?.valueOf(field),
+                  value: switch (field) {
+                    // "0917 123 4567", however it was stored (standards round).
+                    ResidentProfileField.mobileNumber
+                        when detail?.valueOf(field) != null =>
+                      PhilippineMobile.display(detail?.valueOf(field)),
+                    _ => detail?.valueOf(field),
+                  },
                   unavailable: unavailable,
                   onEdit: onEdit,
                 ),

@@ -1,5 +1,7 @@
 import 'package:flutter/foundation.dart';
 
+import '../../../core/forms/address.dart' as address;
+import '../../../core/forms/person_name.dart';
 import 'field_correction_note.dart';
 
 /// The resident's own profile, held by the screen that fetched it.
@@ -74,29 +76,28 @@ class ResidentRecord {
   final bool personalComplete;
   final bool householdStarted;
 
-  String get displayName {
-    final parts = <String>[
-      givenName,
-      middleName,
-      familyName,
-      suffix,
-    ].where((String part) => part.trim().isNotEmpty);
-    return parts.join(' ');
-  }
+  /// "Juan S. Dela Cruz Jr.", the display form (standards round).
+  String get displayName => PersonNameParts(
+    first: givenName,
+    middle: middleName,
+    last: familyName,
+    suffix: suffix,
+  ).display;
 
+  /// The one address line (`addressLine` in `core/forms/address.dart`).
   String get addressLine {
-    final streetLine = <String>[
-      street,
-      if (purok.isNotEmpty) 'Purok $purok',
-    ].where((String part) => part.isNotEmpty).join(', ');
-    final place = <String>[
-      if (barangayName.isNotEmpty) 'Brgy. $barangayName',
+    final String line = address.addressLine(
+      street: street,
+      purok: purok,
+      barangayName: barangayName,
+    );
+    final String place = <String>[
       municipality,
       province,
     ].where((String part) => part.isNotEmpty).join(', ');
-    if (streetLine.isEmpty) return place;
-    if (place.isEmpty) return streetLine;
-    return '$streetLine, $place';
+    if (line.isEmpty) return place;
+    if (place.isEmpty) return line;
+    return '$line, $place';
   }
 
   /// Redacted. A crash report must not carry a name or an address.

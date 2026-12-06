@@ -4,6 +4,7 @@ import 'dart:typed_data';
 import '../../../core/api/api_client.dart';
 import '../../../core/api/api_envelope.dart';
 import '../../../core/api/api_transport.dart';
+import '../../../core/forms/person_name.dart';
 import '../../../core/result/result.dart';
 import '../../../core/session/access_level.dart';
 import '../../../core/session/session_state.dart';
@@ -151,22 +152,19 @@ class AuthApiRepository implements AuthRepository {
     }
     final Object? tier = map['verification_status'];
     final Object? name = map['name'];
+    final Object? first = map['first_name'];
     return ResidentSession(
       accountId: id,
       accessLevel: AccessLevel.fromVerificationTier(
         tier is String ? tier : null,
       ),
-      displayName: _greeting(name),
+      // The first name greets (standards round): `first_name`, else the first
+      // word of the display name. Nothing is stored from a split.
+      displayName: greetingName(
+        firstName: first is String ? first : null,
+        displayName: name is String ? name : null,
+      ),
     );
-  }
-
-  /// First word of the published name, for the greeting only.
-  static String? _greeting(Object? name) {
-    if (name is! String) return null;
-    final String trimmed = name.trim();
-    if (trimmed.isEmpty) return null;
-    final int space = trimmed.indexOf(' ');
-    return space < 0 ? trimmed : trimmed.substring(0, space);
   }
 
   @override
@@ -406,7 +404,7 @@ class AuthApiRepository implements AuthRepository {
       // The key goes in the multipart body: this API reads no
       // `Idempotency-Key` header (backend `0ff7682`, D-213).
       body: <String, Object?>{
-        'id_type': _idTypeWire(application.idTypeLabel),
+        'id_type': _idTypeKey(application.idType),
         'idempotency_key': ?_key(application.idempotencyKey),
       },
       files: <MultipartFile>[
@@ -441,11 +439,16 @@ class AuthApiRepository implements AuthRepository {
   Future<Result<SavedProfile>> saveRegistrationProfile(
     RegistrationProfile profile,
   ) async {
-    final String name = profile.fullName;
+    final String first = profile.givenName.trim();
+    final String last = profile.familyName.trim();
     final String email = profile.email.trim();
-    final String mobile = profile.mobile.replaceAll(' ', '');
+    final String mobile = profile.mobile.trim();
     final String barangayId = profile.barangayId.trim();
-    if (name.isEmpty || email.isEmpty || mobile.isEmpty || barangayId.isEmpty) {
+    if (first.isEmpty ||
+        last.isEmpty ||
+        email.isEmpty ||
+        mobile.isEmpty ||
+        barangayId.isEmpty) {
       return const Err<SavedProfile>(
         ValidationFailure(
           debugMessage: 'A name, email, mobile and barangay are required.',
@@ -457,11 +460,17 @@ class AuthApiRepository implements AuthRepository {
       method: HttpMethod.patch,
       path: 'me',
       authenticated: true,
-      // ProfilePatch is strict: an undeclared key is a 422. These five are
-      // the ones it declares that the wizard collects. `null` clears a street
+      // ProfilePatch is strict: an undeclared key is a 422. The name goes in
+      // its four parts, never split here; the mobile as typed (the server
+      // saves it 09XXXXXXXXX). `null` clears a middle name, suffix or street
       // the resident emptied on the way back through the wizard.
       body: <String, Object?>{
-        'name': name,
+        'first_name': first,
+        'middle_name': profile.middleName.trim().isEmpty
+            ? null
+            : profile.middleName.trim(),
+        'last_name': last,
+        'suffix': profile.suffix.trim().isEmpty ? null : profile.suffix.trim(),
         'mobile': mobile,
         'email': email,
         'barangay_id': barangayId,
@@ -565,20 +574,11 @@ class AuthApiRepository implements AuthRepository {
         mime.isEmpty;
   }
 
-  /// Published `id_type` values. An unrecognised label is `other`.
-  static String _idTypeWire(String label) {
-    return switch (label.trim().toLowerCase()) {
-      'philsys national id' || 'philid' || 'philsys' => 'philid',
-      "driver's license" ||
-      'drivers license' ||
-      'driver license' => 'drivers_license',
-      'passport' => 'passport',
-      'umid' => 'umid',
-      'postal id' || 'postal' => 'postal',
-      "voter's id" || 'voters id' || 'voters' => 'voters',
-      'sss' => 'sss',
-      _ => 'other',
-    };
+  /// The ID type's key as picked (the vocabulary's `id_type`); a blank one
+  /// is `other`. Never a label read back into a key (TD-17).
+  static String _idTypeKey(String key) {
+    final String trimmed = key.trim();
+    return trimmed.isEmpty ? 'other' : trimmed;
   }
 
   /// Ends the local session.

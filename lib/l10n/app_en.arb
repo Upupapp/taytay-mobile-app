@@ -2406,9 +2406,9 @@
   "@authHoldClockWaiting": {
     "description": "Too many attempts: label over the countdown (the time is shown below it)."
   },
-  "authMobileShape": "Enter an 11-digit mobile number starting with 09.",
+  "authMobileShape": "Enter a mobile number, like 0917 123 4567.",
   "@authMobileShape": {
-    "description": "Create account: a mobile number that is not 11 digits starting with 09."
+    "description": "Sign-up: the mobile does not read as a Philippine mobile. Any form is accepted (+63, 63, 0, with spaces or dashes); the server saves it 09XXXXXXXXX."
   },
   "authWizardFinishForNow": "Finish for now",
   "@authWizardFinishForNow": {
@@ -2678,9 +2678,9 @@
   "@authWizardChoose": {
     "description": "Create account: placeholder in a picker with nothing chosen."
   },
-  "authWizardStreetLabel": "Street / Purok",
+  "authWizardStreetLabel": "House no. and street",
   "@authWizardStreetLabel": {
-    "description": "Create account: street field label."
+    "description": "Sign-up: the account address holds the house number and street only (standards round, TD-12); the barangay is its own field."
   },
   "authWizardAddressHint": "Address: {street}, Brgy. {barangay}, Taytay, Rizal",
   "@authWizardAddressHint": {
@@ -5920,9 +5920,9 @@
   "@profMobileEmpty": {
     "description": "Field error: the mobile number is empty. Same rule as sign-in. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "profMobileShape": "Enter an 11-digit mobile number starting with 09.",
+  "profMobileShape": "Enter a mobile number, like 0917 123 4567.",
   "@profMobileShape": {
-    "description": "Field error: the mobile number is not 11 digits starting with 09. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Contact details: the mobile does not read as a Philippine mobile. Any form is accepted (+63, 63, 0, with spaces or dashes); the server saves it 09XXXXXXXXX."
   },
   "profContactEmailInvalid": "Enter an email address, or leave this blank.",
   "@profContactEmailInvalid": {
@@ -8302,5 +8302,65 @@
   "timeAgoYesterday": "Yesterday",
   "@timeAgoYesterday": {
     "description": "Time-ago scale: the Manila day before today."
+  },
+  "nameMiddleOptional": "Middle name (optional)",
+  "@nameMiddleOptional": {
+    "description": "Name form label (standards round, 6 Dec 2026): the middle name may be left blank."
+  },
+  "nameSuffixLabel": "Suffix (optional)",
+  "@nameSuffixLabel": {
+    "description": "Name form label for the suffix select: None, Jr., Sr., II, III, IV, V."
+  },
+  "nameSuffixPickTitle": "Suffix",
+  "@nameSuffixPickTitle": {
+    "description": "Title of the suffix picker sheet."
+  },
+  "nameSuffixNone": "None",
+  "@nameSuffixNone": {
+    "description": "The suffix select's first choice: no suffix."
+  },
+  "namePartsAsk": "Type your name in its parts, as on your ID: first name, middle name, last name and suffix.",
+  "@namePartsAsk": {
+    "description": "Shown when GET /me says name_parts_unsure: the server could not split the name for certain, so the resident gives the parts."
+  },
+  "nameFirstLastRequired": "Type your first name and last name.",
+  "@nameFirstLastRequired": {
+    "description": "A name form saved without its first or last name."
+  },
+  "mobileNotAMobile": "That is not a mobile number. Type it like 0917 123 4567.",
+  "@mobileNotAMobile": {
+    "description": "A mobile that does not read as a Philippine mobile (09, +63 or 63, then ten digits)."
+  },
+  "householdRelationHead": "Head",
+  "@householdRelationHead": {
+    "description": "Relation to the household head (owner decision TD-16): the head."
+  },
+  "householdRelationSpouse": "Spouse",
+  "@householdRelationSpouse": {
+    "description": "Relation to the household head."
+  },
+  "householdRelationChild": "Child",
+  "@householdRelationChild": {
+    "description": "Relation to the household head."
+  },
+  "householdRelationParent": "Parent",
+  "@householdRelationParent": {
+    "description": "Relation to the household head."
+  },
+  "householdRelationSibling": "Sibling",
+  "@householdRelationSibling": {
+    "description": "Relation to the household head."
+  },
+  "householdRelationRelative": "Relative",
+  "@householdRelationRelative": {
+    "description": "Relation to the household head."
+  },
+  "householdRelationNonRelative": "Non-relative",
+  "@householdRelationNonRelative": {
+    "description": "Relation to the household head."
+  },
+  "householdRelationNotSaid": "Not said",
+  "@householdRelationNotSaid": {
+    "description": "A stored relation the one list does not hold (the old `other`): the office checks it."
   }
 }
