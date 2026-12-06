@@ -439,7 +439,7 @@ void main() {
       expect(
         OfficeRecordCopy.keptByOffice,
         'The office keeps this record. If something here is wrong, visit the '
-        'MSWDO office with your ID.',
+        'MSWDO with your ID.',
       );
     });
 

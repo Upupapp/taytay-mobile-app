@@ -884,7 +884,7 @@ void main() {
           SoftNote(
             tone: NoteTone.warning,
             heading: VerificationSelfieCopy.erasedHeading,
-            message: VerificationSelfieCopy.erasedPending(' on 10 Nov 2026'),
+            message: VerificationSelfieCopy.erasedPending(' on Nov 10, 2026'),
           ),
         ],
       );

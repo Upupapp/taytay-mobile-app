@@ -8,6 +8,7 @@ import '../../../core/design/taytay_icons.dart';
 import '../../../core/design/typography.dart';
 import '../../../core/l10n/app_locales.dart';
 import '../../../core/router/app_routes.dart';
+import '../../../core/time/manila_time.dart';
 import '../../../l10n/app_localizations.dart';
 import '../../../shared/widgets/app_button.dart';
 import '../../../shared/widgets/form_page.dart';
@@ -316,6 +317,6 @@ class _KycClaimScreenState extends State<KycClaimScreen> {
   }
 }
 
+/// `Dec 6, 2026`: never numeric, since 06/12 reads as June 12 here (TV-02).
 String _formatDate(DateTime date) =>
-    '${date.day.toString().padLeft(2, '0')}/'
-    '${date.month.toString().padLeft(2, '0')}/${date.year}';
+    ManilaTime.formatDay(DateTime.utc(date.year, date.month, date.day));

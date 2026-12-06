@@ -462,8 +462,8 @@ void main() {
       }
       expect(AccountClosureCopy.effects, contains('at once'));
       expect(AccountClosureCopy.effects, contains('cannot sign in'));
-      expect(AccountClosureCopy.effects, contains('digital ID is cancelled'));
-      expect(AccountClosureCopy.effects, contains('MSWDO office'));
+      expect(AccountClosureCopy.effects, contains('Digital ID is cancelled'));
+      expect(AccountClosureCopy.effects, contains('record at the MSWDO and'));
       expect(AccountClosureCopy.closed, startsWith('Your account is closed.'));
     });
 
@@ -742,7 +742,7 @@ void main() {
     ) async {
       await open(tester);
       expect(find.byKey(privacyBiometricGivenKey), findsOneWidget);
-      expect(find.textContaining('You agreed on 02 Nov 2026'), findsOneWidget);
+      expect(find.textContaining('You agreed on Nov 2, 2026'), findsOneWidget);
       final Finder effects = find.byKey(privacyBiometricEffectsKey);
       final Finder button = find.byKey(privacyBiometricWithdrawKey);
       expect(effects, findsOneWidget);

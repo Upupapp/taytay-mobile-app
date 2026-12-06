@@ -31,6 +31,6 @@ abstract final class BarangayLock {
   static const String refusedTitle = 'Your barangay was not changed';
 
   static const String refused =
-      'Your account is verified, so your barangay is changed at the MSWDO '
-      'office. $heldNote';
+      'Your account is verified, so your barangay is changed at the '
+      'MSWDO. $heldNote';
 }

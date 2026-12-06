@@ -757,7 +757,7 @@ void main() {
       );
       expect(find.text('Sample burial aid'), findsOneWidget);
       expect(find.text('AR-SAMPLE-ar-1'), findsOneWidget);
-      expect(find.text('Filed 03 Nov 2026'), findsNWidgets(3));
+      expect(find.text('Filed Nov 3, 2026'), findsNWidgets(3));
       expect(
         find.text(
           'The office needs more from you — please visit or contact the MSWDO',
@@ -898,12 +898,12 @@ void main() {
       );
       expect(find.text('Payout scheduled'), findsOneWidget);
       expect(find.text('₱5,000.00'), findsOneWidget);
-      expect(find.text('20 Nov 2026'), findsOneWidget);
+      expect(find.text('Nov 20, 2026'), findsOneWidget);
       expect(find.text('Sample venue, Taytay'), findsOneWidget);
       expect(find.text('AR-SAMPLE-ar-1'), findsOneWidget);
-      expect(find.text('03 Nov 2026'), findsOneWidget);
+      expect(find.text('Nov 3, 2026'), findsOneWidget);
       expect(find.text('Status last changed'), findsOneWidget);
-      expect(find.text('12 Nov 2026'), findsOneWidget);
+      expect(find.text('Nov 12, 2026'), findsOneWidget);
       expect(find.text('Released on'), findsNothing);
       expect(find.text(_inPerson), findsOneWidget);
     });
@@ -926,7 +926,7 @@ void main() {
       expect(find.text('Released'), findsOneWidget);
       expect(find.text('₱1,250.50'), findsOneWidget);
       expect(find.text('Released on'), findsOneWidget);
-      expect(find.text('21 Nov 2026'), findsOneWidget);
+      expect(find.text('Nov 21, 2026'), findsOneWidget);
       expect(find.text('Payout date'), findsNothing);
       expect(find.text('Where to collect'), findsNothing);
     });

@@ -508,9 +508,9 @@ void main() {
       ]) {
         expect(find.text(title), findsOneWidget, reason: title);
       }
-      expect(find.text('01 Oct 2026'), findsOneWidget);
-      expect(find.text('02 Oct 2026 · PhilSys National ID'), findsOneWidget);
-      expect(find.text('03 Oct 2026'), findsOneWidget);
+      expect(find.text('Oct 1, 2026'), findsOneWidget);
+      expect(find.text('Oct 2, 2026 · PhilSys National ID'), findsOneWidget);
+      expect(find.text('Oct 3, 2026'), findsOneWidget);
       expect(find.text(CardPreparingCopy.message), findsOneWidget);
       expect(find.byKey(DigitalIdView.qrKey), findsNothing);
       expect(find.text('Juan Dela Cruz'), findsNothing);

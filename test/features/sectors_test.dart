@@ -685,14 +685,14 @@ void main() {
       expect(find.text('Person with disability'), findsOneWidget);
       expect(
         find.text(
-          'Since 02 Mar 2025 · ID ending 0000 · Valid until 02 Mar 2028',
+          'Since Mar 2, 2025 · ID ending 0000 · Valid until Mar 2, 2028',
         ),
         findsOneWidget,
       );
       expect(find.text(SectorsCopy.recorded), findsOneWidget);
       expect(find.byKey(const Key('sectors-none')), findsNothing);
       expect(find.text(SectorsCopy.beingChecked), findsOneWidget);
-      expect(find.text('You applied 02 Nov 2026'), findsOneWidget);
+      expect(find.text('You applied Nov 2, 2026'), findsOneWidget);
       // Solo parent is being checked and PWD is held: only senior is offered.
       expect(
         find.byKey(const Key('sectors-apply-seniorCitizen')),

@@ -485,7 +485,7 @@ void main() {
         return tester.widgetList<Text>(find.byType(Text)).last.data ?? '';
       }
 
-      // Tuesday 20 Oct 2026, 7:00 AM: later today.
+      // Tuesday Oct 20, 2026, 7:00 AM: later today.
       expect(await next(_manila(2026, 10, 20, 7)), 'Opens 8:00 AM today');
       // Tuesday at 5:00 PM sharp: closing time is closed.
       expect(await next(_manila(2026, 10, 20, 17)), 'Opens 8:00 AM tomorrow');

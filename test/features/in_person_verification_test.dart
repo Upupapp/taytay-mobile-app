@@ -193,7 +193,7 @@ void main() {
       await expectCleanLayouts(
         tester,
         () => VerifiedStatusPage(
-          verifiedOn: '12 Nov 2026',
+          verifiedOn: 'Nov 12, 2026',
           method: VerificationMethodCopy.inPerson,
           replaced: VerificationMethodCopy.replaced(erased: true),
         ),

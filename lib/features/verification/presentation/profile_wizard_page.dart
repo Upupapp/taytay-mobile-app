@@ -943,7 +943,7 @@ String _birth(String iso, AppStrings strings) {
   if (year == null || month == null || day == null || month < 1 || month > 12) {
     return iso;
   }
-  return strings.verifDate(DateTime.utc(year, month, day));
+  return ManilaTime.formatDay(DateTime.utc(year, month, day));
 }
 
 String _age(String iso) {

@@ -859,7 +859,7 @@ void main() {
       await _toTerms(tester);
 
       expect(find.byKey(wizardNoticePublishedKey), findsOneWidget);
-      expect(find.text('Version 2026.1 · Updated 20 Nov 2026'), findsOneWidget);
+      expect(find.text('Version 2026.1 · Updated Nov 20, 2026'), findsOneWidget);
       expect(find.text('Ano ang kinokolekta'), findsOneWidget);
       expect(find.textContaining('DRAFT'), findsNothing);
       expect(find.textContaining('to be inserted'), findsNothing);

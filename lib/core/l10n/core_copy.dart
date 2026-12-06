@@ -54,21 +54,29 @@ String assetSemanticLabel(AppStrings strings, String key) => switch (key) {
 String _language(BuildContext context) =>
     Localizations.localeOf(context).languageCode;
 
-/// [ManilaTime.formatDate] with the month named in the reader's language:
-/// `05 Aug 2026`, or `05 Ago 2026` in Filipino. The order of day, month and
-/// year is the same in both, so the two can never name different days.
+/// [ManilaTime.formatDate]: `Aug 5, 2026`, the same in English and Filipino
+/// (the standard keeps English month names in Filipino text).
 String manilaDate(BuildContext context, DateTime instant) =>
     ManilaTime.formatDate(instant, languageCode: _language(context));
 
-/// [ManilaTime.formatDateWithWeekday] in the reader's language.
-String manilaDateWithWeekday(BuildContext context, DateTime instant) =>
-    ManilaTime.formatDateWithWeekday(instant, languageCode: _language(context));
-
-/// [ManilaTime.formatDateTime] in the reader's language. `PHT`, `AM` and `PM`
-/// read the same in both.
+/// [ManilaTime.formatDateTime]: `Aug 5, 2026, 7:00 PM` in both languages.
 String manilaDateTime(BuildContext context, DateTime instant) =>
     ManilaTime.formatDateTime(instant, languageCode: _language(context));
 
 /// [ManilaTime.formatRange] in the reader's language.
 String manilaRange(BuildContext context, DateTime start, DateTime? end) =>
     ManilaTime.formatRange(start, end, languageCode: _language(context));
+
+/// How long ago [instant] was, in the reader's language: "Just now",
+/// "5 min ago", "3 hr ago", "Yesterday", then the date ("Ngayon lang",
+/// "5 minuto ang nakalipas", "3 oras ang nakalipas", "Kahapon").
+String timeAgoText(AppStrings strings, DateTime instant, {DateTime? now}) {
+  final TimeAgo ago = ManilaTime.timeAgo(instant, now: now);
+  return switch (ago.kind) {
+    TimeAgoKind.justNow => strings.timeAgoJustNow,
+    TimeAgoKind.minutes => strings.timeAgoMinutes(ago.count),
+    TimeAgoKind.hours => strings.timeAgoHours(ago.count),
+    TimeAgoKind.yesterday => strings.timeAgoYesterday,
+    TimeAgoKind.date => ago.date,
+  };
+}

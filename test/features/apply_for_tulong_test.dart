@@ -1228,7 +1228,7 @@ void main() {
       expect(find.text('Sample medical certificate'), findsOneWidget);
       expect(find.text('Photo, 8 bytes'), findsOneWidget);
       expect(find.text('Sent on'), findsOneWidget);
-      expect(find.textContaining('PHT'), findsOneWidget);
+      expect(find.textContaining(RegExp(r'\d{4}, \d{1,2}:\d{2} [AP]M')), findsOneWidget);
       expect(find.textContaining('Open the request any time'), findsOneWidget);
 
       await _tap(tester, find.text('Back to the request'));
@@ -1751,7 +1751,7 @@ void main() {
       expect(find.text('Photo, 1.2 MB'), findsOneWidget);
       expect(find.text('PDF, 300 KB'), findsOneWidget);
       // 07:40 UTC is 3:40 PM in Manila.
-      expect(find.text('Sun 22 Nov 2026, 3:40 PM PHT'), findsOneWidget);
+      expect(find.text('Nov 22, 2026, 3:40 PM'), findsOneWidget);
       expect(find.textContaining('still needs'), findsNothing);
       await tester.tap(find.text('Back to the request'));
       expect(back, 1);
@@ -1803,7 +1803,7 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.text('Sent on'), findsNothing);
-      expect(find.textContaining('PHT'), findsNothing);
+      expect(find.textContaining(RegExp(r'\d{4}, \d{1,2}:\d{2} [AP]M')), findsNothing);
     });
 
     testWidgets('it fits every phone, at 200% text', (tester) async {

@@ -588,7 +588,7 @@ void main() {
 
       // Neither post carries engagement, so the count row is absent entirely.
       // Asserted by icon rather than by scanning for "0", because a legitimate
-      // date — "10 Aug 2026" — contains one.
+      // date — "Aug 10, 2026" — contains one.
       expect(find.byIcon(Icons.favorite_border), findsNothing);
       expect(find.byIcon(Icons.mode_comment_outlined), findsNothing);
       expect(find.byIcon(Icons.share_outlined), findsNothing);
@@ -635,7 +635,7 @@ void main() {
         find.text('COMMUNITY · Taytay Public Information Office'),
         findsOneWidget,
       );
-      expect(find.text('10 Aug 2026'), findsOneWidget);
+      expect(find.text('Aug 10, 2026'), findsOneWidget);
     });
 
     testWidgets('the list does not invent an end-of-feed sentence', (

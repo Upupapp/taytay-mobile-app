@@ -5,7 +5,7 @@ import 'package:taytay_resident/features/notifications/domain/notification_repos
 // The inbox's filters (D-238), as rules: no widget, no clock but the one
 // passed in. Fixtures are obviously synthetic.
 
-/// 12:00 UTC on 16 Aug 2026 = 8 PM in Manila.
+/// 12:00 UTC on Aug 16, 2026 = 8 PM in Manila.
 final DateTime now = DateTime.utc(2026, 8, 16, 12);
 
 ResidentNotification notice({

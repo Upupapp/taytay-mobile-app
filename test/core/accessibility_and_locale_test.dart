@@ -385,17 +385,57 @@ void main() {
       // Formatting through the device locale would render 08/05/2026 on a US
       // phone and 05/08/2026 on a Philippine one — the same string meaning two
       // different days, on a screen that tells a resident when to turn up.
-      expect(ManilaTime.formatDate(instant), '05 Aug 2026');
-      expect(ManilaTime.formatDateWithWeekday(instant), 'Wed 05 Aug 2026');
+      expect(ManilaTime.formatDate(instant), 'Aug 5, 2026');
       expect(ManilaTime.formatTime(instant), '10:00 AM');
     });
 
-    test('every LGU time is labelled with its zone', () {
-      expect(ManilaTime.label, 'PHT');
+    test('dates and times read the standard shapes (6 Dec 2026)', () {
       expect(
         ManilaTime.formatDateTime(DateTime.utc(2026, 8, 5, 2)),
-        contains('PHT'),
+        'Aug 5, 2026, 10:00 AM',
       );
+      // English month names in Filipino too: one date never reads two ways.
+      expect(
+        ManilaTime.formatDate(DateTime.utc(2026, 8, 5, 2), languageCode: 'fil'),
+        'Aug 5, 2026',
+      );
+      expect(
+        ManilaTime.formatRange(
+          DateTime.utc(2026, 12, 6, 1),
+          DateTime.utc(2026, 12, 8, 9),
+        ),
+        'Dec 6, 2026, 9:00 AM – Dec 8, 2026, 5:00 PM',
+      );
+      expect(
+        ManilaTime.formatRange(
+          DateTime.utc(2026, 12, 6, 1),
+          DateTime.utc(2026, 12, 6, 3),
+        ),
+        'Dec 6, 2026, 9:00 AM – 11:00 AM',
+      );
+    });
+
+    test('Manila today, whatever the phone says', () {
+      // 23:30 UTC on Dec 5 is 7:30 AM on Dec 6 in Manila.
+      expect(
+        ManilaTime.todayIso(now: DateTime.utc(2026, 12, 5, 23, 30)),
+        '2026-12-06',
+      );
+      expect(ManilaTime.formatIsoDay('1990-03-03'), 'Mar 3, 1990');
+      expect(ManilaTime.formatIsoDay('03/03/1990'), isNull);
+    });
+
+    test('time-ago steps', () {
+      final DateTime now = DateTime.utc(2026, 12, 6, 4); // noon in Manila
+      TimeAgo at(Duration back) =>
+          ManilaTime.timeAgo(now.subtract(back), now: now);
+      expect(at(const Duration(seconds: 20)).kind, TimeAgoKind.justNow);
+      expect(at(const Duration(minutes: 5)).count, 5);
+      expect(at(const Duration(minutes: 5)).kind, TimeAgoKind.minutes);
+      expect(at(const Duration(hours: 3)).kind, TimeAgoKind.hours);
+      expect(at(const Duration(hours: 3)).count, 3);
+      expect(at(const Duration(hours: 30)).kind, TimeAgoKind.yesterday);
+      expect(at(const Duration(days: 3)).date, 'Dec 3, 2026');
     });
   });
 

@@ -51,91 +51,56 @@ abstract final class ManilaTime {
     'Dec',
   ];
 
-  static const List<String> _weekdays = <String>[
-    'Mon',
-    'Tue',
-    'Wed',
-    'Thu',
-    'Fri',
-    'Sat',
-    'Sun',
-  ];
-
-  /// Filipino month abbreviations, as CLDR's `fil` locale writes them
-  /// (abbreviated, format context) — the same names Android and iOS print in
-  /// their own date pickers on a phone set to Filipino.
-  ///
-  /// The **order** of day, month and year does not change with the language:
-  /// only the words do. `05 Ago 2026` and `05 Aug 2026` are the same day, which
-  /// is the property this class exists to keep (see [formatDate]).
-  static const List<String> _monthsFil = <String>[
-    'Ene',
-    'Peb',
-    'Mar',
-    'Abr',
-    'May',
-    'Hun',
-    'Hul',
-    'Ago',
-    'Set',
-    'Okt',
-    'Nob',
-    'Dis',
-  ];
-
-  /// Filipino weekday abbreviations, Monday first, as CLDR's `fil` locale
-  /// writes them.
-  static const List<String> _weekdaysFil = <String>[
-    'Lun',
-    'Mar',
-    'Miy',
-    'Huw',
-    'Biy',
-    'Sab',
-    'Lin',
-  ];
-
-  /// Language code for which the month and weekday names are Filipino.
-  /// Anything else reads English, the app's fallback (`AppLocales`).
+  /// Language code of the app's Filipino mode. Dates read the same in it:
+  /// the standard (6 Dec 2026) keeps English month names in Filipino text
+  /// too, so a date never reads two ways.
   static const String filipinoLanguageCode = 'fil';
 
-  static List<String> _monthsFor(String languageCode) =>
-      languageCode == filipinoLanguageCode ? _monthsFil : _months;
+  /// A month's short English name, `1` to `12`.
+  static String monthName(int month) => _months[month - 1];
 
-  static List<String> _weekdaysFor(String languageCode) =>
-      languageCode == filipinoLanguageCode ? _weekdaysFil : _weekdays;
-
-  /// `05 Aug 2026`.
+  /// `Aug 5, 2026`: the one date shape on every screen (standards round,
+  /// 6 Dec 2026).
   ///
   /// Written out rather than numeric: `05/08/2026` is the fifth of August to a
-  /// Filipino reader and the eighth of May to an American one, and a municipal
-  /// schedule cannot afford that ambiguity.
-  ///
-  /// [languageCode] chooses only the month's **name** (`fil` gives `05 Ago
-  /// 2026`); it defaults to English for callers with no `BuildContext`. A
-  /// screen passes the reader's language through `manilaDate` in
-  /// `core/l10n/core_copy.dart` rather than reading the device locale here.
-  static String formatDate(DateTime instant, {String languageCode = 'en'}) {
-    final manila = of(instant);
-    final day = manila.day.toString().padLeft(2, '0');
-    return '$day ${_monthsFor(languageCode)[manila.month - 1]} ${manila.year}';
+  /// Filipino reader and the eighth of May to an American one. [languageCode]
+  /// is accepted for callers that pass the reader's language; the month name
+  /// is English in both languages, as the standard says.
+  static String formatDate(DateTime instant, {String languageCode = 'en'}) =>
+      formatDay(of(instant));
+
+  /// A calendar day already in Manila (a birth date, a payout day) as
+  /// `Aug 5, 2026`, with no zone shift.
+  static String formatDay(DateTime day) =>
+      '${monthName(day.month)} ${day.day}, ${day.year}';
+
+  /// `2026-08-05` read as a calendar day: `Aug 5, 2026`. Null when the text is
+  /// not a day.
+  static String? formatIsoDay(String? isoDay) {
+    final DateTime? day = parseIsoDay(isoDay);
+    return day == null ? null : formatDay(day);
   }
 
-  /// `Wed 05 Aug 2026`.
-  static String formatDateWithWeekday(
-    DateTime instant, {
-    String languageCode = 'en',
-  }) {
-    final manila = of(instant);
-    return '${_weekdaysFor(languageCode)[manila.weekday - 1]} '
-        '${formatDate(instant, languageCode: languageCode)}';
+  /// `2026-08-05` (or a longer ISO stamp starting with one) as a calendar day,
+  /// or null.
+  static DateTime? parseIsoDay(String? isoDay) {
+    final Match? match = RegExp(
+      r'^(\d{4})-(\d{2})-(\d{2})',
+    ).firstMatch((isoDay ?? '').trim());
+    if (match == null) return null;
+    final int year = int.parse(match.group(1)!);
+    final int month = int.parse(match.group(2)!);
+    final int day = int.parse(match.group(3)!);
+    if (month < 1 || month > 12 || day < 1 || day > 31) return null;
+    final DateTime parsed = DateTime.utc(year, month, day);
+    if (parsed.month != month) return null;
+    return parsed;
   }
 
   /// `7:00 PM`.
   ///
-  /// 12-hour with AM/PM, which is how time is spoken and written in the
-  /// Philippines. It takes no language: CLDR's `fil` writes `AM` and `PM` too,
-  /// so a Filipino reader sees the same characters an English one does.
+  /// 12-hour with AM/PM, no leading zero, which is how time is spoken and
+  /// written in the Philippines, in both languages.
   static String formatTime(DateTime instant) {
     final manila = of(instant);
     final hour24 = manila.hour;
@@ -149,44 +114,69 @@ abstract final class ManilaTime {
     return '$hour:$minute $meridiem';
   }
 
-  /// `Wed 05 Aug 2026, 7:00 PM PHT`.
+  /// `Aug 5, 2026, 7:00 PM`.
   static String formatDateTime(
     DateTime instant, {
     String languageCode = 'en',
-  }) =>
-      '${formatDateWithWeekday(instant, languageCode: languageCode)}, '
-      '${formatTime(instant)} $label';
+  }) => '${formatDate(instant)}, ${formatTime(instant)}';
 
   /// A start and an end, collapsed when they fall on the same Manila day.
   ///
-  /// `Wed 05 Aug 2026, 7:00 PM – 9:00 PM PHT` for one day;
-  /// `Wed 05 Aug 2026, 7:00 PM – Thu 06 Aug 2026, 1:00 AM PHT` across midnight.
-  /// An event that runs past midnight is exactly the case a collapsed range
-  /// would misreport, so the day is repeated when it changes.
+  /// `Aug 5, 2026, 7:00 PM – 9:00 PM` for one day;
+  /// `Aug 5, 2026, 9:00 AM – Aug 7, 2026, 5:00 PM` over several days. An event
+  /// that runs past midnight is exactly the case a collapsed range would
+  /// misreport, so the day is repeated when it changes.
   static String formatRange(
     DateTime start,
     DateTime? end, {
     String languageCode = 'en',
   }) {
-    if (end == null) return formatDateTime(start, languageCode: languageCode);
-
-    final startManila = of(start);
-    final endManila = of(end);
-    final sameDay =
-        startManila.year == endManila.year &&
-        startManila.month == endManila.month &&
-        startManila.day == endManila.day;
-
-    final String startDay = formatDateWithWeekday(
-      start,
-      languageCode: languageCode,
-    );
-    if (sameDay) {
-      return '$startDay, ${formatTime(start)} – ${formatTime(end)} $label';
+    if (end == null) return formatDateTime(start);
+    if (isSameManilaDay(start, end)) {
+      return '${formatDateTime(start)} – ${formatTime(end)}';
     }
-    return '$startDay, ${formatTime(start)} – '
-        '${formatDateWithWeekday(end, languageCode: languageCode)}, '
-        '${formatTime(end)} $label';
+    return '${formatDateTime(start)} – ${formatDateTime(end)}';
+  }
+
+  /// Whether two instants fall on the same Manila calendar day.
+  static bool isSameManilaDay(DateTime a, DateTime b) {
+    final DateTime x = of(a);
+    final DateTime y = of(b);
+    return x.year == y.year && x.month == y.month && x.day == y.day;
+  }
+
+  /// Today's calendar day in Manila (a UTC midnight carrying that date),
+  /// whatever zone the phone is set to.
+  static DateTime today({DateTime? now}) {
+    final DateTime manila = of(now ?? DateTime.now());
+    return DateTime.utc(manila.year, manila.month, manila.day);
+  }
+
+  /// Today in Manila as `2026-08-05`.
+  static String todayIso({DateTime? now}) {
+    final DateTime day = today(now: now);
+    return '${day.year.toString().padLeft(4, '0')}-'
+        '${day.month.toString().padLeft(2, '0')}-'
+        '${day.day.toString().padLeft(2, '0')}';
+  }
+
+  /// How long ago [instant] was, in the standard's steps: just now, minutes,
+  /// hours, yesterday, then the date. The words are the reader's language's
+  /// (`timeAgo` in `core/l10n/core_copy.dart`).
+  static TimeAgo timeAgo(DateTime instant, {DateTime? now}) {
+    final DateTime clock = (now ?? DateTime.now()).toUtc();
+    final Duration gap = clock.difference(instant.toUtc());
+    if (gap < const Duration(minutes: 1)) return const TimeAgo.justNow();
+    if (gap < const Duration(hours: 1)) {
+      return TimeAgo.minutes(gap.inMinutes);
+    }
+    if (gap < const Duration(hours: 24)) return TimeAgo.hours(gap.inHours);
+    final DateTime yesterday = today(
+      now: clock,
+    ).subtract(const Duration(days: 1));
+    final DateTime day = today(now: instant);
+    if (day == yesterday) return const TimeAgo.yesterday();
+    return TimeAgo.date(formatDate(instant));
   }
 
   /// Whether [instant] is in the past relative to [now].
@@ -196,3 +186,24 @@ abstract final class ManilaTime {
   static bool isPast(DateTime instant, {DateTime? now}) =>
       instant.toUtc().isBefore((now ?? DateTime.now()).toUtc());
 }
+
+/// Which step of the time-ago scale an instant is on, and its count.
+final class TimeAgo {
+  const TimeAgo.justNow() : kind = TimeAgoKind.justNow, count = 0, date = '';
+  const TimeAgo.minutes(this.count) : kind = TimeAgoKind.minutes, date = '';
+  const TimeAgo.hours(this.count) : kind = TimeAgoKind.hours, date = '';
+  const TimeAgo.yesterday()
+    : kind = TimeAgoKind.yesterday,
+      count = 0,
+      date = '';
+  const TimeAgo.date(this.date) : kind = TimeAgoKind.date, count = 0;
+
+  final TimeAgoKind kind;
+  final int count;
+
+  /// `Aug 5, 2026` for [TimeAgoKind.date]; empty otherwise.
+  final String date;
+}
+
+/// The steps of the time-ago scale.
+enum TimeAgoKind { justNow, minutes, hours, yesterday, date }

@@ -458,10 +458,10 @@ void main() {
           tester,
           () => PendingStatusPage(
             onBack: () {},
-            accountCreated: '05 Nov 2026, 9:14 AM',
+            accountCreated: 'Nov 5, 2026, 9:14 AM',
             email: 'sample@example.test',
             idType: 'Passport',
-            submittedOn: '06 Nov 2026',
+            submittedOn: 'Nov 6, 2026',
             reviewTime: time,
           ),
           scrollable: false,

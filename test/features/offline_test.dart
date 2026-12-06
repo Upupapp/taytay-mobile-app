@@ -472,7 +472,7 @@ void main() {
         localised(StaleContentNotice(storedAt: DateTime.utc(2026, 8, 16, 2))),
       );
 
-      expect(find.textContaining('16 Aug 2026'), findsOneWidget);
+      expect(find.textContaining('Aug 16, 2026'), findsOneWidget);
       expect(find.textContaining('10:00 AM'), findsOneWidget);
       expect(find.textContaining('It may have changed'), findsOneWidget);
     });

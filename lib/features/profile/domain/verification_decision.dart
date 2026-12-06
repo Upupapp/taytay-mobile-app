@@ -17,41 +17,7 @@ String? manilaDecisionDate(DateTime? instant, {String languageCode = 'en'}) {
       '${manila.day}, ${manila.year}';
 }
 
-/// A month's short name, `1` to `12`, in English or Filipino.
-///
-/// The Filipino names are CLDR's `fil` abbreviations, the same ones
-/// `ManilaTime` prints, so a date reads alike on every screen.
+/// A month's short English name, `1` to `12`: the standard keeps English
+/// month names in Filipino text too, so a date reads alike on every screen.
 String monthAbbreviation(int month, {String languageCode = 'en'}) =>
-    (languageCode == ManilaTime.filipinoLanguageCode
-    ? _monthsFil
-    : _months)[month - 1];
-
-const List<String> _months = <String>[
-  'Jan',
-  'Feb',
-  'Mar',
-  'Apr',
-  'May',
-  'Jun',
-  'Jul',
-  'Aug',
-  'Sep',
-  'Oct',
-  'Nov',
-  'Dec',
-];
-
-const List<String> _monthsFil = <String>[
-  'Ene',
-  'Peb',
-  'Mar',
-  'Abr',
-  'May',
-  'Hun',
-  'Hul',
-  'Ago',
-  'Set',
-  'Okt',
-  'Nob',
-  'Dis',
-];
+    ManilaTime.monthName(month);

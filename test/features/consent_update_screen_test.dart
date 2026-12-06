@@ -23,7 +23,7 @@ import 'package:taytay_resident/shared/widgets/wave_header.dart';
 import '../core/consent_gate_test.dart' show FakeConfig, FakeConsents;
 import '../support/layout_matrix.dart';
 
-/// Terms published on 06 Nov 2026 (Manila) as `terms-3`; the Privacy Notice
+/// Terms published on Nov 6, 2026 (Manila) as `terms-3`; the Privacy Notice
 /// still the server's placeholder, under `privacy-3`.
 AppBootstrap _current({
   String terms = 'terms-3',
@@ -191,7 +191,7 @@ void main() {
       expect(_path(tester), AppRoute.consentUpdate.path);
       expect(find.text('The Terms of Use have changed'), findsOneWidget);
       expect(
-        find.text('The Terms of Use were updated on 06 Nov 2026.'),
+        find.text('The Terms of Use were updated on Nov 6, 2026.'),
         findsOneWidget,
       );
       expect(find.byKey(const Key('consent-read-terms')), findsOneWidget);

@@ -1859,5 +1859,9 @@
   "inboxNoUnreadBody": "Nabasa mo na lahat dito. Piliin ang Lahat para makita ulit.",
   "inboxShowAll": "Ipakita lahat",
   "inboxMarkReadOne": "I-mark as read: {title}",
-  "inboxUnreadTitle": "Hindi pa nababasa: {title}"
+  "inboxUnreadTitle": "Hindi pa nababasa: {title}",
+  "timeAgoJustNow": "Ngayon lang",
+  "timeAgoMinutes": "{count} minuto ang nakalipas",
+  "timeAgoHours": "{count} oras ang nakalipas",
+  "timeAgoYesterday": "Kahapon"
 }

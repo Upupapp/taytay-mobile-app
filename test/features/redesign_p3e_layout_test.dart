@@ -240,10 +240,10 @@ void main() {
     final Map<String, Widget Function()> pages = <String, Widget Function()>{
       'pending': () => const PendingStatusPage(
         onBack: _noop,
-        accountCreated: '05 Nov 2026, 9:14 AM',
+        accountCreated: 'Nov 5, 2026, 9:14 AM',
         email: 'sample@example.test',
         idType: 'Passport',
-        submittedOn: '06 Nov 2026',
+        submittedOn: 'Nov 6, 2026',
         residentMessage: 'A message the resident sent with a correction.',
         categories: <String>['Your details', 'ID photo'],
       ),
@@ -252,7 +252,7 @@ void main() {
         onHome: _noop,
         onProfile: _noop,
         onRequestDocuments: _noop,
-        verifiedOn: '07 Nov 2026',
+        verifiedOn: 'Nov 7, 2026',
         completeness: 60,
       ),
       'needs correction': () => const NeedsCorrectionPage(
@@ -260,8 +260,8 @@ void main() {
         onResubmit: _noop,
         onCheckName: _noop,
         reason: 'The photo of the ID is blurred. Send a clearer one.',
-        reviewedOn: '07 Nov 2026',
-        submittedOn: '06 Nov 2026',
+        reviewedOn: 'Nov 7, 2026',
+        submittedOn: 'Nov 6, 2026',
         notice: 'Could not send the new photo. Nothing was replaced.',
         categories: <String>['ID photo'],
       ),
@@ -378,7 +378,7 @@ void main() {
                     title:
                         'A long notification title that wraps over two or '
                         'three lines at 200% text',
-                    when: '11 Nov 2026, 9:05 AM PHT',
+                    when: 'Nov 11, 2026, 9:05 AM',
                     unread: i.isEven,
                     tone: BrandColors.blue,
                     tile: BrandColors.blue50,
@@ -415,7 +415,7 @@ void main() {
                   eyebrow: 'CHANGES TO YOUR RECORD AT THE OFFICE',
                   title: 'Your record at the office was updated',
                   body: 'The office corrected your barangay.',
-                  when: '11 Nov 2026, 9:05 AM PHT',
+                  when: 'Nov 11, 2026, 9:05 AM',
                   unread: true,
                   tone: BrandColors.blue,
                   tile: BrandColors.blue50,
@@ -439,7 +439,7 @@ void main() {
               onTap: () {},
             ),
             SoftChoiceChip(
-              label: '28 Nov 2026',
+              label: 'Nov 28, 2026',
               selected: true,
               chooser: true,
               onTap: () {},

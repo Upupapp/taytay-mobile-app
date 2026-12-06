@@ -61,7 +61,7 @@ LguEvent event({
   id: id,
   title: title,
   description: description,
-  // 05 Aug 2026, 10:00 PHT is 02:00 UTC.
+  // Aug 5, 2026, 10:00 PHT is 02:00 UTC.
   startsAt: startsAt ?? DateTime.utc(2026, 8, 5, 2),
   endsAt: endsAt,
   venue: venue,
@@ -341,11 +341,10 @@ void main() {
       final instant = DateTime.utc(2026, 8, 5, 2);
 
       expect(ManilaTime.formatTime(instant), '10:00 AM');
-      expect(ManilaTime.formatDate(instant), '05 Aug 2026');
-      expect(ManilaTime.formatDateWithWeekday(instant), 'Wed 05 Aug 2026');
+      expect(ManilaTime.formatDate(instant), 'Aug 5, 2026');
       expect(
         ManilaTime.formatDateTime(instant),
-        'Wed 05 Aug 2026, 10:00 AM PHT',
+        'Aug 5, 2026, 10:00 AM',
       );
     });
 
@@ -371,7 +370,7 @@ void main() {
 
       expect(
         ManilaTime.formatRange(start, end),
-        'Wed 05 Aug 2026, 10:00 AM – 2:00 PM PHT',
+        'Aug 5, 2026, 10:00 AM – 2:00 PM',
       );
     });
 
@@ -382,8 +381,8 @@ void main() {
       final end = DateTime.utc(2026, 8, 5, 18);
 
       final rendered = ManilaTime.formatRange(start, end);
-      expect(rendered, contains('Wed 05 Aug 2026, 10:00 PM'));
-      expect(rendered, contains('Thu 06 Aug 2026, 2:00 AM'));
+      expect(rendered, contains('Aug 5, 2026, 10:00 PM'));
+      expect(rendered, contains('Aug 6, 2026, 2:00 AM'));
     });
 
     test('the offset is Philippine Standard Time with no DST', () {
@@ -625,8 +624,8 @@ void main() {
         },
       );
 
-      expect(find.textContaining('Wed 05 Aug 2026'), findsOneWidget);
-      expect(find.textContaining('PHT'), findsOneWidget);
+      expect(find.textContaining('Aug 5, 2026'), findsOneWidget);
+      expect(find.textContaining(RegExp(r'\d{4}, \d{1,2}:\d{2} [AP]M')), findsOneWidget);
     });
 
     testWidgets('remaining places show only when the office stated them', (

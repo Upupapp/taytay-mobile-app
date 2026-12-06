@@ -1447,7 +1447,7 @@ void main() {
       expect(
         find.descendant(
           of: find.byKey(const Key('inbox-when')),
-          matching: find.text('12 Aug 2026'),
+          matching: find.text('Aug 12, 2026'),
         ),
         findsOneWidget,
       );

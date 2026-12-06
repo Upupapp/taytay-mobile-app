@@ -52,24 +52,8 @@ String? publishedResidentName(String? raw) {
 /// `MMM d, yyyy` in Manila (D-107): the card's dates are the office's, and a
 /// phone set to another zone once showed a card issued late in the evening
 /// as issued the day before (D-236).
-String formatDigitalIdDate(DateTime instant) {
-  final DateTime local = ManilaTime.of(instant);
-  const List<String> months = <String>[
-    'Jan',
-    'Feb',
-    'Mar',
-    'Apr',
-    'May',
-    'Jun',
-    'Jul',
-    'Aug',
-    'Sep',
-    'Oct',
-    'Nov',
-    'Dec',
-  ];
-  return '${months[local.month - 1]} ${local.day}, ${local.year}';
-}
+String formatDigitalIdDate(DateTime instant) =>
+    ManilaTime.formatDate(instant);
 
 /// `h:mm a` in Manila, the QR line's "valid until"; the caller says PHT
 /// beside it (D-107, D-236).
