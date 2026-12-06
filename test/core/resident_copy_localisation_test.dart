@@ -72,6 +72,7 @@ void main() {
     // Localised 2026-08-29. The last of the reachable copy debt.
     'HouseholdCorrectionKind', // householdCorrectionCopy
     'HouseholdRole', // householdRoleLabel
+    'HouseholdRelationship', // householdRelationLabel (TD-16)
     'ReportReason', // reportReasonCopy
     'NotificationCategory', // notificationCategoryLabel
     'InboxGroup', // labelIn(AppStrings) — see below for why this shape

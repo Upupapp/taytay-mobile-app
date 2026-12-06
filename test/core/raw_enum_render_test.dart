@@ -67,6 +67,7 @@ void main() {
     'ServiceCategory',
     'HouseholdCorrectionKind',
     'HouseholdRole',
+    'HouseholdRelationship',
     'ReportReason',
     'NotificationCategory',
     'InboxGroup',

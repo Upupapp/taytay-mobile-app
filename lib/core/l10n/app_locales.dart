@@ -617,6 +617,25 @@ String householdRoleLabel(BuildContext context, HouseholdRole role) {
   };
 }
 
+/// How a member stands to the household's head, from the one relation list
+/// (owner decision TD-16). A stored `other` reads "Not said".
+String householdRelationLabel(
+  BuildContext context,
+  HouseholdRelationship relation,
+) {
+  final strings = AppStrings.of(context);
+  return switch (relation) {
+    HouseholdRelationship.head => strings.householdRelationHead,
+    HouseholdRelationship.spouse => strings.householdRelationSpouse,
+    HouseholdRelationship.child => strings.householdRelationChild,
+    HouseholdRelationship.parent => strings.householdRelationParent,
+    HouseholdRelationship.sibling => strings.householdRelationSibling,
+    HouseholdRelationship.relative => strings.householdRelationRelative,
+    HouseholdRelationship.nonRelative => strings.householdRelationNonRelative,
+    HouseholdRelationship.notSaid => strings.householdRelationNotSaid,
+  };
+}
+
 /// Why a resident is reporting a comment.
 ///
 /// The wire value is deliberately untouched: the server's vocabulary and the

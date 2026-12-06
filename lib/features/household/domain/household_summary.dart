@@ -29,25 +29,35 @@ enum HouseholdRole {
   };
 }
 
-/// How one person is recorded in the household.
+/// How one person stands to the household's head: the one relation list
+/// (owner decision TD-16, the vocabulary's `relation`): head, spouse, child,
+/// parent, sibling, relative, non-relative.
 ///
-/// An unrecognised value is [other]. It is never promoted to [head].
+/// A stored `other` (the old list's, which the server no longer accepts and
+/// raises for an officer) and any unrecognised value are [notSaid], shown as
+/// "Not said". Neither is ever promoted to [head].
 enum HouseholdRelationship {
-  head,
-  spouse,
-  child,
-  parent,
-  sibling,
-  other;
+  head('head'),
+  spouse('spouse'),
+  child('child'),
+  parent('parent'),
+  sibling('sibling'),
+  relative('relative'),
+  nonRelative('non-relative'),
+  notSaid('');
 
-  static HouseholdRelationship fromRaw(String? raw) => switch (raw?.trim()) {
-    'head' => head,
-    'spouse' => spouse,
-    'child' => child,
-    'parent' => parent,
-    'sibling' => sibling,
-    _ => other,
-  };
+  const HouseholdRelationship(this.key);
+
+  /// The vocabulary key; empty for [notSaid], which is never sent.
+  final String key;
+
+  static HouseholdRelationship fromRaw(String? raw) {
+    final String value = raw?.trim() ?? '';
+    for (final HouseholdRelationship relation in values) {
+      if (relation != notSaid && relation.key == value) return relation;
+    }
+    return notSaid;
+  }
 }
 
 /// Sex as the household record publishes it. Null when the server omitted it.
