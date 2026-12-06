@@ -143,7 +143,7 @@ void main() {
       await _bootToSignIn(tester, selfRegistration: false);
 
       expect(find.text('Create an account'), findsOneWidget);
-      expect(find.text('Accounts are made at the MSWDO office'), findsNothing);
+      expect(find.text('Accounts are made at the MSWDO'), findsNothing);
     });
 
     testWidgets('and no contact is invented while bootstrap is absent', (
@@ -161,7 +161,7 @@ void main() {
       await _bootToSignIn(tester, selfRegistration: true);
 
       expect(find.text('Create an account'), findsOneWidget);
-      expect(find.text('Accounts are made at the MSWDO office'), findsNothing);
+      expect(find.text('Accounts are made at the MSWDO'), findsNothing);
     });
 
     // The greeting is the design's Filipino in both languages; the rest of

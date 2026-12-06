@@ -48,16 +48,19 @@ void main() {
       expect(xcconfig, isNot(contains('lguids')));
     });
 
-    test('the home-screen name is Taytay', () {
+    test('the home-screen name is Taytay Social Welfare', () {
       final source = gradle();
-      expect(source, contains('resValue("string", "app_name", "Taytay")'));
       expect(
         source,
-        contains('resValue("string", "app_name", "Taytay (dev)")'),
+        contains('resValue("string", "app_name", "Taytay Social Welfare")'),
       );
       expect(
         source,
-        contains('resValue("string", "app_name", "Taytay (staging)")'),
+        contains('resValue("string", "app_name", "Taytay Social Welfare (dev)")'),
+      );
+      expect(
+        source,
+        contains('resValue("string", "app_name", "Taytay Social Welfare (staging)")'),
       );
 
       final plist = File('ios/Runner/Info.plist').readAsStringSync();
@@ -65,13 +68,13 @@ void main() {
         RegExp(
           r'<key>CFBundleDisplayName</key>\s*<string>([^<]*)</string>',
         ).firstMatch(plist)!.group(1),
-        'Taytay',
+        'Taytay Social Welfare',
       );
       expect(
         RegExp(
           r'<key>CFBundleName</key>\s*<string>([^<]*)</string>',
         ).firstMatch(plist)!.group(1),
-        'Taytay',
+        'Taytay Social Welfare',
       );
     });
   });

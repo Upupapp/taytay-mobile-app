@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appTitle": "Taytay LGU IDS",
+  "appTitle": "Taytay Social Welfare",
   "@appTitle": {
     "description": "The app's name. Not translated — it is the municipality's own identity."
   },
@@ -20,7 +20,7 @@
   "@navTulong": {
     "description": "Shell destination: social welfare programmes."
   },
-  "navProfile": "My Account",
+  "navProfile": "My account",
   "@navProfile": {
     "description": "Shell destination: the resident's own account."
   },
@@ -122,7 +122,7 @@
     }
   },
   "updateRequiredTitle": "Update the app to continue",
-  "updateRequiredBody": "This version of the Taytay LGU app is no longer supported. Please update it from your app store, then open it again.",
+  "updateRequiredBody": "This version of the Taytay Social Welfare app is no longer supported. Please update it from your app store, then open it again.",
   "maintenanceTitle": "The LGU system is down for maintenance",
   "maintenanceBody": "Your account and requests are safe. You can still browse services and programmes while this is going on. Please try again shortly.",
   "blockingNoticeSupport": "If you need help now",
@@ -159,7 +159,7 @@
   "@uploadRefusedUnreadable": {
     "description": "Shown when a file’s contents do not match the type it claims."
   },
-  "onboardingOfficeTitle": "Accounts are made at the MSWDO office",
+  "onboardingOfficeTitle": "Accounts are made at the MSWDO",
   "@onboardingOfficeTitle": {
     "description": "Heading of the panel shown when onboarding is staff-mediated."
   },
@@ -185,7 +185,7 @@
   "@correctionWhichDetail": {
     "description": "Correction flow copy."
   },
-  "correctionNotByMessage": "This one cannot be corrected by message — bring the document to the MSWDO office, or upload it again when the office asks.",
+  "correctionNotByMessage": "This one cannot be corrected by message — bring the document to the MSWDO, or upload it again when the office asks.",
   "@correctionNotByMessage": {
     "description": "Correction flow copy."
   },
@@ -241,7 +241,7 @@
   "@sessionEndedTitle": {
     "description": "Session-ending copy (TAB 06 / F22)."
   },
-  "sessionEndedBody": "For your security, Taytay LGU IDS signed you out on this device. This happens after a period of time, or when the LGU ends a session.",
+  "sessionEndedBody": "For your security, Taytay Social Welfare signed you out on this device. This happens after a period of time, or when the LGU ends a session.",
   "@sessionEndedBody": {
     "description": "Session-ending copy (TAB 06 / F22)."
   },
@@ -1197,7 +1197,7 @@
   },
   "myRequestsSubtitle": "Assistance requests filed with the MSWDO",
   "@myRequestsSubtitle": {
-    "description": "Subtitle of My requests, and the My Account row's line (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Subtitle of My requests, and the My account row's line (D-223). The Filipino text was written by Claude for D-223 and reviewed for consistency with D-217's terms, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "myRequestsInPerson": "Some requests are discussed only in person at the MSWDO.",
   "@myRequestsInPerson": {
@@ -1946,7 +1946,7 @@
   },
   "accountSectorsSubtitle": "Who it can help: senior citizens, PWDs and solo parents",
   "@accountSectorsSubtitle": {
-    "description": "My Account: the line under Sectors and benefits. A general list of the sectors the page takes applications for, worded so it is never read as the resident's own sectors (D-231). The Filipino text was written by Claude for D-231 in D-217's terms (\"hiling\", \"tanggapan\", \"MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "My account: the line under Sectors and benefits. A general list of the sectors the page takes applications for, worded so it is never read as the resident's own sectors (D-231). The Filipino text was written by Claude for D-231 in D-217's terms (\"hiling\", \"tanggapan\", \"MSWDO\"), not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "authHelpTitle": "Forgot your password?",
   "@authHelpTitle": {
@@ -2012,7 +2012,7 @@
   "@authBackToSignIn": {
     "description": "Link or button back to the sign-in screen (help page, forgot password)."
   },
-  "authLockTitle": "Taytay LGU IDS is locked",
+  "authLockTitle": "Taytay Social Welfare is locked",
   "@authLockTitle": {
     "description": "App lock screen: heading."
   },
@@ -2024,7 +2024,7 @@
   "@authLockSignOutInstead": {
     "description": "App lock screen: the always-available way out."
   },
-  "authLockExplainIdle": "You turned on the app lock, so Taytay LGU IDS asks for your fingerprint, face or screen lock before showing your details again.",
+  "authLockExplainIdle": "You turned on the app lock, so Taytay Social Welfare asks for your fingerprint, face or screen lock before showing your details again.",
   "@authLockExplainIdle": {
     "description": "App lock screen: why the app is locked."
   },
@@ -2571,9 +2571,9 @@
   "@authWizardPersonalTitle": {
     "description": "Create account, step 1: wave header title, written in Filipino by the design."
   },
-  "authWizardPersonalSubtitle": "Basic details only. You can complete your Resident Profile once your account is verified.",
+  "authWizardPersonalSubtitle": "Basic details only. You can complete your Resident profile once your account is verified.",
   "@authWizardPersonalSubtitle": {
-    "description": "Create account, step 1: subtitle. 'Resident Profile' names a page."
+    "description": "Create account, step 1: subtitle. 'Resident profile' names a page."
   },
   "authWizardAccountCreatedTitle": "Account created",
   "@authWizardAccountCreatedTitle": {
@@ -2804,7 +2804,7 @@
   "@authWizardRowAddress": {
     "description": "Create account, review row label."
   },
-  "authWizardRowTerms": "Terms & Privacy Notice",
+  "authWizardRowTerms": "Terms & privacy notice",
   "@authWizardRowTerms": {
     "description": "Create account, review row label."
   },
@@ -2992,7 +2992,7 @@
       }
     }
   },
-  "acctRevokeOneBody": "That device will be signed out of your Taytay LGU IDS account. Whoever is using it will need a new one-time code sent to your mobile number to sign in again. This device stays signed in.",
+  "acctRevokeOneBody": "That device will be signed out of your Taytay Social Welfare account. Whoever is using it will need a new one-time code sent to your mobile number to sign in again. This device stays signed in.",
   "@acctRevokeOneBody": {
     "description": "Confirmation body before signing out one other device."
   },
@@ -3004,7 +3004,7 @@
   "@acctRevokeOthersTitle": {
     "description": "Confirmation title before signing out every other device."
   },
-  "acctRevokeOthersBody": "Every other phone, tablet or computer signed in to your Taytay LGU IDS account will be signed out. This device stays signed in. Anyone using the others will need a new one-time code sent to your mobile number.",
+  "acctRevokeOthersBody": "Every other phone, tablet or computer signed in to your Taytay Social Welfare account will be signed out. This device stays signed in. Anyone using the others will need a new one-time code sent to your mobile number.",
   "@acctRevokeOthersBody": {
     "description": "Confirmation body before signing out every other device."
   },
@@ -3084,11 +3084,11 @@
   },
   "acctLoadingAccount": "Loading your account",
   "@acctLoadingAccount": {
-    "description": "Screen-reader label of the skeleton while My Account loads."
+    "description": "Screen-reader label of the skeleton while My account loads."
   },
   "acctMyTaytayId": "My Taytay ID",
   "@acctMyTaytayId": {
-    "description": "Gold button on My Account that opens the digital ID."
+    "description": "Gold button on My account that opens the digital ID."
   },
   "acctMore": "More",
   "@acctMore": {
@@ -3159,7 +3159,7 @@
   "@acctCannotChangeHere": {
     "description": "Screen-reader label of the lock icon on a read-only field."
   },
-  "acctLegalNameNote": "Legal name changes go through Resident Profile and re-verification.",
+  "acctLegalNameNote": "Legal name changes go through Resident profile and re-verification.",
   "@acctLegalNameNote": {
     "description": "Design line under the display name on Edit profile."
   },
@@ -3393,17 +3393,17 @@
   "@acctVerifiedResident": {
     "description": "Name stand-in when the record has none; Account screen status line."
   },
-  "acctMenuProfile": "Resident Profile",
+  "acctMenuProfile": "Resident profile",
   "@acctMenuProfile": {
     "description": "Menu row."
   },
   "acctMenuProfileDetail": "Name, contact, barangay",
   "@acctMenuProfileDetail": {
-    "description": "Detail under Resident Profile before the record loads."
+    "description": "Detail under Resident profile before the record loads."
   },
   "acctMenuProfileComplete": "{percent}% complete",
   "@acctMenuProfileComplete": {
-    "description": "Detail under Resident Profile: how much of the profile is filled.",
+    "description": "Detail under Resident profile: how much of the profile is filled.",
     "placeholders": {
       "percent": {
         "type": "int"
@@ -3567,11 +3567,11 @@
   "@acctSignInsErrorTitle": {
     "description": "Error title when the device list could not be read."
   },
-  "acctSignInsErrorBody": "We could not reach Taytay LGU IDS to list where your account is signed in. Try again in a moment. Signing out here always ends this device's session.",
+  "acctSignInsErrorBody": "We could not reach Taytay Social Welfare to list where your account is signed in. Try again in a moment. Signing out here always ends this device's session.",
   "@acctSignInsErrorBody": {
     "description": "Error message when the device list could not be read."
   },
-  "acctCheckDevicesLede": "Check the devices your Taytay LGU IDS account is currently signed in on.",
+  "acctCheckDevicesLede": "Check the devices your Taytay Social Welfare account is currently signed in on.",
   "@acctCheckDevicesLede": {
     "description": "Explains the Check my devices button."
   },
@@ -3801,7 +3801,7 @@
   "@settingsTelemetryDetail": {
     "description": "Settings: detail under the usage-data switch."
   },
-  "settingsAboutBody": "Taytay LGU IDS is the resident app for the Municipality of Taytay, Rizal. It is published by the municipal government.",
+  "settingsAboutBody": "Taytay Social Welfare is the resident app for the Municipality of Taytay, Rizal. It is published by the municipal government.",
   "@settingsAboutBody": {
     "description": "Settings: about card, first paragraph."
   },
@@ -4062,7 +4062,7 @@
   "@settingsCloseAction": {
     "description": "Consents page: the account-closing button and its confirm label."
   },
-  "settingsCloseEffects": "Closing your account takes effect at once, and you cannot sign in to it again. Your name, birth date, contact details, address and profile photo are removed from it, your digital ID is cancelled, and the ID photos and selfies you sent are deleted. Your phones stop getting notices from this app. If you head a household in the app, that household is removed. Records that Taytay LGU offices keep about you, such as your record at the MSWDO office and the requests you filed, stay with those offices. This cannot be undone in the app.",
+  "settingsCloseEffects": "Closing your account takes effect at once, and you cannot sign in to it again. Your name, birth date, contact details, address and profile photo are removed from it, your digital ID is cancelled, and the ID photos and selfies you sent are deleted. Your phones stop getting notices from this app. If you head a household in the app, that household is removed. Records that Taytay LGU offices keep about you, such as your record at the MSWDO and the requests you filed, stay with those offices. This cannot be undone in the app.",
   "@settingsCloseEffects": {
     "description": "Consents page: what closing the account does, shown before the button (D-235)."
   },
@@ -4515,7 +4515,7 @@
   "@verifCanUseIdDetail": {
     "description": "Item detail."
   },
-  "verifCompleteProfile": "Complete your Resident Profile",
+  "verifCompleteProfile": "Complete your Resident profile",
   "@verifCompleteProfile": {
     "description": "Row that opens the resident profile."
   },
@@ -4681,7 +4681,7 @@
   "@verifProfileLoading": {
     "description": "Screen-reader label while the profile loads."
   },
-  "verifProfileTitle": "Resident Profile",
+  "verifProfileTitle": "Resident profile",
   "@verifProfileTitle": {
     "description": "Title of the resident profile and subtitle of its steps."
   },
@@ -5760,23 +5760,23 @@
   },
   "profTitle": "Profile",
   "@profTitle": {
-    "description": "Header title of the resident record when it is opened from Edit profile (not the My Account root). The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Header title of the resident record when it is opened from Edit profile (not the My account root). The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "profGuestTitle": "You are browsing as a guest",
   "@profGuestTitle": {
-    "description": "Identity card heading on My Account for a guest. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Identity card heading on My account for a guest. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "profGuestBody": "Sign in with your mobile number to hold your digital ID. Browsing stays open either way. Programme pages are information only.",
   "@profGuestBody": {
-    "description": "Identity card body on My Account for a guest. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Identity card body on My account for a guest. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "profYourAccount": "Your account",
   "@profYourAccount": {
-    "description": "My Account: section heading above the shortcuts, and the identity card heading for an unverified resident whose name is not known. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "My account: section heading above the shortcuts, and the identity card heading for an unverified resident whose name is not known. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "profUnverifiedBody": "Taytay LGU has not confirmed your identity yet. Verifying unlocks your digital ID and applying for Tulong in the app.",
   "@profUnverifiedBody": {
-    "description": "Identity card body on My Account for a signed-in resident who is not verified. 'Tulong' is the name of the app's assistance section. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Identity card body on My account for a signed-in resident who is not verified. 'Tulong' is the name of the app's assistance section. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "profVerifiedResident": "Verified resident",
   "@profVerifiedResident": {
@@ -5784,27 +5784,27 @@
   },
   "profSectionPrivacyHelp": "Privacy and help",
   "@profSectionPrivacyHelp": {
-    "description": "My Account: section heading above Privacy and Help rows. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "My account: section heading above Privacy and Help rows. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "profPrivacyRow": "Privacy and your data",
   "@profPrivacyRow": {
-    "description": "My Account row, and the title of the privacy screen it opens. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "My account row, and the title of the privacy screen it opens. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "profPrivacyRowDetail": "What Taytay LGU holds, why, and your rights over it.",
   "@profPrivacyRowDetail": {
     "description": "Detail line under Privacy and your data. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "profHelpRow": "Help and support",
+  "profHelpRow": "Help & Support",
   "@profHelpRow": {
-    "description": "My Account row opening sign-in help. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "My account row opening sign-in help. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "profHelpRowDetail": "Trouble signing in, and where to get help.",
   "@profHelpRowDetail": {
-    "description": "Detail line under Help and support. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Detail line under Help & Support. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "profRequestDocuments": "Request documents",
   "@profRequestDocuments": {
-    "description": "My Account row opening the document request catalogue. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "My account row opening the document request catalogue. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "profRequestDocumentsNeedsVerified": "Sending a request needs a verified account",
   "@profRequestDocumentsNeedsVerified": {
@@ -5812,7 +5812,7 @@
   },
   "profMessageOffice": "Message an office",
   "@profMessageOffice": {
-    "description": "My Account row opening the office inbox. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "My account row opening the office inbox. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "profLoadingRecord": "Loading your record",
   "@profLoadingRecord": {
@@ -5852,15 +5852,15 @@
   },
   "profBadgeNotSignedIn": "Not signed in",
   "@profBadgeNotSignedIn": {
-    "description": "Verification badge on My Account for a guest. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Verification badge on My account for a guest. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "profBadgeNotVerified": "Not yet verified",
   "@profBadgeNotVerified": {
-    "description": "Verification badge on My Account for a signed-in, unverified resident. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Verification badge on My account for a signed-in, unverified resident. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "profBadgeVerified": "Verified by Taytay LGU",
   "@profBadgeVerified": {
-    "description": "Verification badge on My Account for a verified resident. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Verification badge on My account for a verified resident. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
   "profSaveChanges": "Save changes",
   "@profSaveChanges": {
@@ -6038,7 +6038,7 @@
       }
     }
   },
-  "profBarangayHeldNote": "To change your barangay, visit the MSWDO office with proof of your new address.",
+  "profBarangayHeldNote": "To change your barangay, visit the MSWDO with proof of your new address.",
   "@profBarangayHeldNote": {
     "description": "Under a barangay the office holds (verified account) on Edit profile. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -6046,15 +6046,15 @@
   "@profBarangayRefusedTitle": {
     "description": "Heading when the API refused a barangay change with BARANGAY_HELD_BY_OFFICE. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "profBarangayRefused": "Your account is verified, so your barangay is changed at the MSWDO office. To change your barangay, visit the MSWDO office with proof of your new address.",
+  "profBarangayRefused": "Your account is verified, so your barangay is changed at the MSWDO. To change your barangay, visit the MSWDO with proof of your new address.",
   "@profBarangayRefused": {
     "description": "Body when the API refused a barangay change. Its second sentence is profBarangayHeldNote. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "profOfficeRecordTitle": "Your record at the MSWDO office",
+  "profOfficeRecordTitle": "Your record at the MSWDO",
   "@profOfficeRecordTitle": {
-    "description": "Heading of the office's own registry record on My Account. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
+    "description": "Heading of the office's own registry record on My account. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "profOfficeRecordKeptByOffice": "The office keeps this record. If something here is wrong, visit the MSWDO office with your ID.",
+  "profOfficeRecordKeptByOffice": "The office keeps this record. If something here is wrong, visit the MSWDO with your ID.",
   "@profOfficeRecordKeptByOffice": {
     "description": "Under the office's record. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -6066,7 +6066,7 @@
   "@profOfficeRecordBirthDate": {
     "description": "Row label in the office's record. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
-  "profOfficeRecordNotShown": "Ask the MSWDO office",
+  "profOfficeRecordNotShown": "Ask the MSWDO",
   "@profOfficeRecordNotShown": {
     "description": "Value of a row this build cannot name (an unknown sex, a barangay not in the list). Never the raw id. The Filipino text was written by Claude for D-237, following the terms of app_fil.arb, not by a native speaker; a native Filipino speaker from the MSWDO should still read it during UAT."
   },
@@ -7319,9 +7319,9 @@
   "@dirMessageSentTitle": {
     "description": "Message sent: page title."
   },
-  "dirMessageSentBody": "We'll notify you, and the conversation is saved in My Account › Messages.",
+  "dirMessageSentBody": "We'll notify you, and the conversation is saved in My account › Messages.",
   "@dirMessageSentBody": {
-    "description": "Message sent: what happens next. Names the My Account > Messages screen."
+    "description": "Message sent: what happens next. Names the My account > Messages screen."
   },
   "dirGoToMessages": "Go to Messages",
   "@dirGoToMessages": {
@@ -7706,7 +7706,7 @@
   "@coreFailureInvalidStateTransition": {
     "description": "Failure message: INVALID_STATE_TRANSITION, the request is no longer in the state the action needs."
   },
-  "coreFailureBarangayHeldByOffice": "Your account is verified, so your barangay is changed at the MSWDO office. To change your barangay, visit the MSWDO office with proof of your new address.",
+  "coreFailureBarangayHeldByOffice": "Your account is verified, so your barangay is changed at the MSWDO. To change your barangay, visit the MSWDO with proof of your new address.",
   "@coreFailureBarangayHeldByOffice": {
     "description": "Failure message: BARANGAY_HELD_BY_OFFICE (D-235). Same sentence as BarangayLock.refused in the account feature."
   },
@@ -7763,7 +7763,7 @@
   "@coreDeepLinkUnavailable": {
     "description": "A deep link or notification tap named nothing this build can open (unknown target, bad id, wrong arity). One sentence on purpose: the app does not say what exists."
   },
-  "coreDeepLinkActionRefused": "That link tried to do something on your behalf. Taytay LGU IDS never acts from a link — open the item and choose for yourself.",
+  "coreDeepLinkActionRefused": "That link tried to do something on your behalf. Taytay Social Welfare never acts from a link — open the item and choose for yourself.",
   "@coreDeepLinkActionRefused": {
     "description": "A deep link asked the app to perform an action (submit, cancel, approve...). Refused."
   },
@@ -7783,9 +7783,9 @@
   "@coreAppLockEnableReason": {
     "description": "Line the OS prints on its fingerprint/face/screen-lock prompt when the resident switches the app lock on. No full stop, as the OS shows it as a subtitle."
   },
-  "coreAppLockUnlockReason": "Unlock Taytay LGU IDS",
+  "coreAppLockUnlockReason": "Unlock Taytay Social Welfare",
   "@coreAppLockUnlockReason": {
-    "description": "Line the OS prints on its fingerprint/face/screen-lock prompt to unlock the app. 'Taytay LGU IDS' is the app's name."
+    "description": "Line the OS prints on its fingerprint/face/screen-lock prompt to unlock the app. 'Taytay Social Welfare' is the app's name."
   },
   "coreSealSemanticLabel": "Seal of the Municipality of Taytay, Rizal",
   "@coreSealSemanticLabel": {

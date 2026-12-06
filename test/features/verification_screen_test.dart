@@ -233,7 +233,7 @@ Future<AppDependencies> bootVerification(
     await tester.pumpAndSettle();
     return dependencies;
   }
-  await tester.tap(find.text('My Account').last);
+  await tester.tap(find.text('My account').last);
   await tester.pumpAndSettle();
   final shortcut = find.text('Verify my identity');
   final scrollable = find

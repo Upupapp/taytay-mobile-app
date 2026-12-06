@@ -160,7 +160,7 @@ class _TaytayResidentAppState extends State<TaytayResidentApp> {
     return AppDependenciesScope(
       dependencies: widget.dependencies,
       child: MaterialApp.router(
-        title: 'Taytay LGU IDS',
+        title: 'Taytay Social Welfare',
         debugShowCheckedModeBanner: false,
 
         // Both app copy and Material's own widget strings. Without the second,

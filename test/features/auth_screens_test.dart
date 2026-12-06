@@ -670,14 +670,14 @@ void main() {
       dependencies.appLock.markBackgrounded();
       await tester.pumpAndSettle();
 
-      expect(find.text('Taytay LGU IDS is locked'), findsOneWidget);
+      expect(find.text('Taytay Social Welfare is locked'), findsOneWidget);
       // The content underneath is not merely covered — it is not built.
       expect(find.textContaining(', Bisita!'), findsNothing);
 
       await tester.tap(find.text('Unlock'));
       await tester.pumpAndSettle();
 
-      expect(find.text('Taytay LGU IDS is locked'), findsNothing);
+      expect(find.text('Taytay Social Welfare is locked'), findsNothing);
     });
 
     testWidgets('always offers a way out that does not need the sensor', (
@@ -704,13 +704,13 @@ void main() {
       authenticator.outcome = LocalUnlockOutcome.failed;
       await tester.tap(find.text('Unlock'));
       await tester.pumpAndSettle();
-      expect(find.text('Taytay LGU IDS is locked'), findsOneWidget);
+      expect(find.text('Taytay Social Welfare is locked'), findsOneWidget);
 
       await tester.tap(find.text('Sign out instead'));
       await tester.pumpAndSettle();
 
       expect(dependencies.session.accessLevel, AccessLevel.guest);
-      expect(find.text('Taytay LGU IDS is locked'), findsNothing);
+      expect(find.text('Taytay Social Welfare is locked'), findsNothing);
     });
 
     testWidgets('a guest is never shown the lock screen', (tester) async {
@@ -719,7 +719,7 @@ void main() {
       dependencies.appLock.markBackgrounded();
       await tester.pumpAndSettle();
 
-      expect(find.text('Taytay LGU IDS is locked'), findsNothing);
+      expect(find.text('Taytay Social Welfare is locked'), findsNothing);
       expect(find.textContaining(', Bisita!'), findsOneWidget);
     });
   });

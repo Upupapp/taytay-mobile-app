@@ -10,11 +10,11 @@ in GitHub Actions. Icon and splash generation stay in
 | --- | --- |
 | Android `applicationId` and namespace | `ph.gov.taytay.app` |
 | iOS `PRODUCT_BUNDLE_IDENTIFIER` | `ph.gov.taytay.app` |
-| Store / home-screen name | `Taytay` |
+| Store / home-screen name | `Taytay Social Welfare` |
 
-The Android label is the prod flavor's `app_name` (`Taytay`). iOS reads
-`CFBundleDisplayName` and `CFBundleName`, both `Taytay`. Dev and staging
-installs are `Taytay (dev)` and `Taytay (staging)`, with application-id
+The Android label is the prod flavor's `app_name` (`Taytay Social Welfare`). iOS reads
+`CFBundleDisplayName` and `CFBundleName`, both `Taytay Social Welfare`. Dev and staging
+installs are `Taytay Social Welfare (dev)` and `Taytay Social Welfare (staging)`, with application-id
 suffixes `.dev` and `.staging`, so they can sit beside the store app. The
 flavor does not set `TAYTAY_ENV`. Pass the matching `--dart-define`.
 

@@ -165,16 +165,16 @@ android {
         create("dev") {
             dimension = "environment"
             applicationIdSuffix = ".dev"
-            resValue("string", "app_name", "Taytay (dev)")
+            resValue("string", "app_name", "Taytay Social Welfare (dev)")
         }
         create("staging") {
             dimension = "environment"
             applicationIdSuffix = ".staging"
-            resValue("string", "app_name", "Taytay (staging)")
+            resValue("string", "app_name", "Taytay Social Welfare (staging)")
         }
         create("prod") {
             dimension = "environment"
-            resValue("string", "app_name", "Taytay")
+            resValue("string", "app_name", "Taytay Social Welfare")
         }
     }
 

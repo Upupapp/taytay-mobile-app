@@ -67,11 +67,11 @@ real public base URL. `example.invalid` is not a host this app knows.
 | Android `applicationId` | `ph.gov.taytay.app` | `android/app/build.gradle.kts` |
 | Android namespace | `ph.gov.taytay.app` | same file; `MainActivity` uses this package |
 | iOS bundle id | `ph.gov.taytay.app` | Runner target in `ios/Runner.xcodeproj` |
-| Display name | `Taytay` | prod `app_name`, and `CFBundleDisplayName` / `CFBundleName` |
+| Display name | `Taytay Social Welfare` | prod `app_name`, and `CFBundleDisplayName` / `CFBundleName` |
 
 Android flavors append `.dev` or `.staging` to the application id. The `prod`
-flavor does not. Non-production labels are `Taytay (dev)` and
-`Taytay (staging)` so a staging install is not mistaken for the store app.
+flavor does not. Non-production labels are `Taytay Social Welfare (dev)` and
+`Taytay Social Welfare (staging)` so a staging install is not mistaken for the store app.
 The flavor does **not** set `TAYTAY_ENV`. Pass the matching `--dart-define`,
 or the icon can say one environment while the app calls another.
 

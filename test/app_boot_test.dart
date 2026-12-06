@@ -77,7 +77,7 @@ Future<void> openAccountEntry(WidgetTester tester) async {
 /// `ListView` only builds what fits, so an un-scrolled tap misses a widget that
 /// is genuinely absent from the tree.
 Future<void> openProfileShortcut(WidgetTester tester, String label) async {
-  await tester.tap(find.text('My Account').last);
+  await tester.tap(find.text('My account').last);
   await tester.pumpAndSettle();
   // The verified home is 08-01. The older capability rows live on the record.
   if (find.byKey(const Key('profile-screen')).evaluate().isEmpty &&

@@ -1045,9 +1045,9 @@ void main() {
         location: '/profile/record',
       );
 
-      await reveal(tester, find.text('Help and support'));
+      await reveal(tester, find.text('Help & Support'));
       expect(find.text('Privacy and your data'), findsOneWidget);
-      expect(find.text('Help and support'), findsOneWidget);
+      expect(find.text('Help & Support'), findsOneWidget);
     });
   });
 

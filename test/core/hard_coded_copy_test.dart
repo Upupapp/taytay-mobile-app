@@ -45,6 +45,7 @@ void main() {
     'Taytay',
     'Taytay LGU',
     'Taytay LGU IDS',
+    'Taytay Social Welfare',
     'Taytay, Rizal',
     'Bayan ng Taytay',
     'Bayan ng Taytay · Rizal',

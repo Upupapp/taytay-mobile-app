@@ -181,7 +181,7 @@ void main() {
       await tapDestination(tester, 'Tulong');
       expect(find.textContaining('Social services'), findsWidgets);
 
-      await tapDestination(tester, 'My Account');
+      await tapDestination(tester, 'My account');
       expect(find.byKey(const Key('profile-screen')), findsOneWidget);
 
       await tapDestination(tester, 'Home');
@@ -257,7 +257,7 @@ void main() {
       tester,
     ) async {
       await boot(tester);
-      await tapDestination(tester, 'My Account');
+      await tapDestination(tester, 'My account');
 
       expect(find.text('You are browsing as a guest'), findsOneWidget);
       expect(find.text('Sign in'), findsWidgets);
@@ -269,7 +269,7 @@ void main() {
       tester,
     ) async {
       await boot(tester, level: AccessLevel.unverified);
-      await tapDestination(tester, 'My Account');
+      await tapDestination(tester, 'My account');
 
       // TAB 12 put the field sections above the shortcuts, so the requirement
       // labels start below the fold on a phone.
@@ -284,7 +284,7 @@ void main() {
       tester,
     ) async {
       await boot(tester, level: AccessLevel.verified);
-      await tapDestination(tester, 'My Account');
+      await tapDestination(tester, 'My account');
 
       // The tier is the session's. A failed record read still says verified,
       // and it does not ask this resident to verify again.
