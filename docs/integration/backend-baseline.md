@@ -156,6 +156,16 @@ between, backend `aec29d1`, `100b611`, `af79298`, `9096130`, `fa1d216` and `7768
 dashboard, report, registry and request schemas, which this app does not read. No response this app
 reads lost or renamed a field.
 
+It was re-vendored from backend `23da743` on 6 December 2026, for the standards round (backend
+`docs/api/standards-2026-12-06.md`, migrations 0082 to 0084). Added for this app: `GET /vocabularies`
+(public: the stored keys and labels, the suffix list, one maximum per kind of amount) and
+`GET /directory-categories`; the office's record-checks and category routes are not called. For this
+app: `UserProfile` gained `first_name`, `middle_name`, `last_name`, `suffix`, `name_parts_unsure`,
+`name_sort`, `full_name` and `official_name` (`name` is now the display form); `PATCH /me` takes the
+four parts and the mobile in any form; offices, services and hotlines gained `category_label`;
+`Notification` gained `key` and `params`; a household member's relation lost `other`. No response
+this app reads lost or renamed a field.
+
 `backend_routes.dart` names the citizen routes this app calls. Admin paths are not
 called. Decision D-184 is closed.
 
@@ -169,9 +179,9 @@ The vendored file is held to the commit it was copied from. The record lives in
 | --- | --- |
 | **Vendored file** | `docs/integration/taytay-node-openapi.json` |
 | **Copied from** | backend `openapi/openapi.json` |
-| **Backend commit** | `fd1293ec7cbba8afef809504ab4c068e80db661f` (`fd1293e`) |
-| **sha256** | `6b0cd9a42931c719e259bb0e3ff18722559a455a5fa3f6e5a6a86699db29e4a5` |
-| **Vendored on** | 26 November 2026 (D-235) |
+| **Backend commit** | `23da74379f71a8bb9492bce420ebb4e4cb8d5abe` (`23da743`) |
+| **sha256** | `bfdc1d55fefc1170ec01440d9fb44ce727714f066bca590c4bc3f44c95283ed9` |
+| **Vendored on** | 6 December 2026 (standards round) |
 
 To re-vendor: copy the backend's `openapi/openapi.json` at a commit, byte for byte, then change
 the commit and the sha256 here and in `backend_baseline.dart` in the same commit, and run the two

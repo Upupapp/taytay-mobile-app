@@ -227,6 +227,7 @@ const List<BackendRoute> backendRoutes = <BackendRoute>[
     'threads/{}/read',
     'office_messaging_gap_repository.dart',
   ),
+  BackendRoute('GET', 'vocabularies', 'vocabulary_api.dart'),
 ];
 
 /// Routes this app calls that the vendored Node contract does **not** publish.

@@ -1,7 +1,7 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "title": "Taytay LGU IDS API",
+    "title": "Taytay Social Welfare API",
     "version": "1.0.0",
     "summary": "Backend for the official app of the LGU of Taytay, Rizal."
   },
@@ -73,6 +73,102 @@
               }
             }
           }
+        }
+      }
+    },
+    "/api/v1/vocabularies": {
+      "get": {
+        "operationId": "getVocabularies",
+        "summary": "The one vocabulary: stored keys with their labels, amount maxima and input rules",
+        "description": "Standards round, 6 December 2026. Every stored key a client sends (sex, civil status, ID type, sector, the relation lists, event category), with the words it is shown as; the name suffixes; one maximum per kind of amount, in centavos; the mobile, birth-date and email rules. The keys stay exactly as stored, whatever their style (drivers_license, feeding-programme). A client sends the key, never the label, and reads this instead of keeping its own copy (finding TD-17, TD-21). No personal data, so no sign-in.",
+        "security": [],
+        "responses": {
+          "200": { "description": "The vocabulary.", "content": { "application/json": { "schema": { "type": "object", "required": ["data", "meta"], "properties": { "data": { "$ref": "#/components/schemas/Vocabulary" }, "meta": { "type": "object" } } } } } }
+        }
+      }
+    },
+    "/api/v1/directory-categories": {
+      "get": {
+        "operationId": "listDirectoryCategories",
+        "summary": "The categories offices, services and hotlines are filed under",
+        "description": "Owner decision TD-15 (6 December 2026). The live list, in sort_order then label order; an archived category is left out. A save of an office, a service or a hotline sends one of these keys as category.",
+        "security": [],
+        "responses": {
+          "200": { "description": "The live categories.", "content": { "application/json": { "schema": { "type": "object", "required": ["data", "meta"], "properties": { "data": { "type": "array", "items": { "$ref": "#/components/schemas/DirectoryCategory" } }, "meta": { "type": "object" } } } } } }
+        }
+      }
+    },
+    "/api/v1/admin/directory-categories": {
+      "get": {
+        "operationId": "adminListDirectoryCategories",
+        "summary": "List directory categories, live or archived",
+        "security": [{ "firebaseIdToken": [] }],
+        "parameters": [
+          { "name": "archived", "in": "query", "schema": { "type": "string", "enum": ["true", "false"], "default": "false" }, "description": "true: the archived ones only." }
+        ],
+        "responses": {
+          "200": { "description": "The categories.", "content": { "application/json": { "schema": { "type": "object", "required": ["data", "meta"], "properties": { "data": { "type": "array", "items": { "$ref": "#/components/schemas/AdminDirectoryCategory" } }, "meta": { "type": "object" } } } } } },
+          "403": { "description": "Admin role required.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } }
+        }
+      },
+      "post": {
+        "operationId": "adminCreateDirectoryCategory",
+        "summary": "Add a directory category",
+        "description": "The key is made from the label when it is left out. A label differing from another only in case or spacing is refused (409). A key never changes.",
+        "security": [{ "firebaseIdToken": [] }],
+        "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/DirectoryCategoryCreate" } } } },
+        "responses": {
+          "201": { "description": "Added.", "content": { "application/json": { "schema": { "type": "object", "required": ["data", "meta"], "properties": { "data": { "$ref": "#/components/schemas/AdminDirectoryCategory" }, "meta": { "type": "object" } } } } } },
+          "403": { "description": "Admin role required.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } },
+          "409": { "description": "A category with that key or label exists already.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } },
+          "422": { "description": "Validation failed.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } }
+        }
+      }
+    },
+    "/api/v1/admin/directory-categories/{key}": {
+      "patch": {
+        "operationId": "adminUpdateDirectoryCategory",
+        "summary": "Rename or reorder a directory category",
+        "description": "The key stays; every office, service and hotline holding it shows the new label.",
+        "security": [{ "firebaseIdToken": [] }],
+        "parameters": [{ "name": "key", "in": "path", "required": true, "schema": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "maxLength": 40 } }],
+        "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/DirectoryCategoryUpdate" } } } },
+        "responses": {
+          "200": { "description": "Saved.", "content": { "application/json": { "schema": { "type": "object", "required": ["data", "meta"], "properties": { "data": { "$ref": "#/components/schemas/AdminDirectoryCategory" }, "meta": { "type": "object" } } } } } },
+          "403": { "description": "Admin role required.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } },
+          "404": { "description": "That category was not found.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } },
+          "409": { "description": "Another category has that label.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } }
+        }
+      }
+    },
+    "/api/v1/admin/directory-categories/{key}/archive": {
+      "post": {
+        "operationId": "adminArchiveDirectoryCategory",
+        "summary": "Archive a directory category",
+        "description": "Archive only, never delete: the records holding it keep it and still show its label, a new save cannot choose it, and an edit that keeps it is not refused.",
+        "security": [{ "firebaseIdToken": [] }],
+        "parameters": [{ "name": "key", "in": "path", "required": true, "schema": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "maxLength": 40 } }],
+        "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ArchiveReason" } } } },
+        "responses": {
+          "200": { "description": "Archived.", "content": { "application/json": { "schema": { "type": "object", "required": ["data", "meta"], "properties": { "data": { "$ref": "#/components/schemas/AdminDirectoryCategory" }, "meta": { "type": "object" } } } } } },
+          "403": { "description": "Admin role required.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } },
+          "404": { "description": "That category was not found.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } },
+          "409": { "description": "Archived already (ALREADY_ARCHIVED).", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } }
+        }
+      }
+    },
+    "/api/v1/admin/directory-categories/{key}/restore": {
+      "post": {
+        "operationId": "adminRestoreDirectoryCategory",
+        "summary": "Restore an archived directory category",
+        "security": [{ "firebaseIdToken": [] }],
+        "parameters": [{ "name": "key", "in": "path", "required": true, "schema": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "maxLength": 40 } }],
+        "requestBody": { "required": true, "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ArchiveReason" } } } },
+        "responses": {
+          "200": { "description": "Restored.", "content": { "application/json": { "schema": { "type": "object", "required": ["data", "meta"], "properties": { "data": { "$ref": "#/components/schemas/AdminDirectoryCategory" }, "meta": { "type": "object" } } } } } },
+          "403": { "description": "Admin role required.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } },
+          "404": { "description": "That category was not found.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } },
+          "409": { "description": "That category is not archived.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } }
         }
       }
     },
@@ -1106,6 +1202,49 @@
           "409": { "description": "The account is closed or not a verified resident’s.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } },
           "413": { "description": "Larger than 5 MB.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } },
           "422": { "description": "consent_confirmed is not true, no file, or not an image.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } } }
+        }
+      }
+    },
+    "/api/v1/office/record-checks": {
+      "get": {
+        "operationId": "listRecordChecks",
+        "summary": "Values the standards could not read for certain, for an officer to check",
+        "description": "Needs resident.update. Standards round, 6 December 2026. A check names a record (an app account, a registry record or an app household) and what to look at: name-parts (a name typed in one box that could not be split for certain, or a registry surname that is a suffix), mobile (does not read as a Philippine mobile number) or address (the street names another purok or barangay, or only places). The value was kept exactly as it was, never guessed; the officer opens the record to see it. Raised by the backfill (migration 0083), by a save, or by an import; a later save of the value resolves it (changed). Newest first. meta.open counts every open check.",
+        "security": [{ "firebaseIdToken": [] }],
+        "parameters": [
+          { "name": "status", "in": "query", "required": false, "schema": { "type": "string", "enum": ["open", "resolved", "all"], "default": "open" } },
+          { "name": "kind", "in": "query", "required": false, "schema": { "type": "string", "enum": ["name-parts", "mobile", "address", "relation"] } },
+          { "name": "subject_type", "in": "query", "required": false, "schema": { "type": "string", "enum": ["user", "office_resident", "household", "household_member"] } },
+          { "name": "limit", "in": "query", "required": false, "schema": { "type": "integer", "minimum": 1, "maximum": 200, "default": 50 } }
+        ],
+        "responses": {
+          "200": { "description": "The checks.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/RecordCheckListEnvelope" } } } },
+          "401": { "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } }, "description": "No token." },
+          "403": { "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } }, "description": "Lacks resident.update." },
+          "422": { "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } }, "description": "A query value could not be validated." }
+        }
+      }
+    },
+    "/api/v1/office/record-checks/{id}/resolve": {
+      "post": {
+        "operationId": "resolveRecordCheck",
+        "summary": "Mark a check done: the officer corrected the value, or confirmed it is right as it stands",
+        "description": "Needs resident.update. Standards round, 6 December 2026. Resolved checks are kept, never deleted.",
+        "security": [{ "firebaseIdToken": [] }],
+        "parameters": [
+          { "name": "id", "in": "path", "required": true, "schema": { "type": "string", "format": "uuid" } }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": { "application/json": { "schema": { "$ref": "#/components/schemas/RecordCheckResolve" } } }
+        },
+        "responses": {
+          "200": { "description": "Resolved.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/RecordCheckEnvelope" } } } },
+          "401": { "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } }, "description": "No token." },
+          "403": { "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } }, "description": "Lacks resident.update." },
+          "404": { "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } }, "description": "No such check." },
+          "409": { "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } }, "description": "The check is already resolved." },
+          "422": { "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ErrorEnvelope" } } }, "description": "The body could not be validated." }
         }
       }
     },
@@ -4976,6 +5115,16 @@
             "in": "query",
             "schema": {
               "$ref": "#/components/schemas/OfficeRequestStatus"
+            }
+          },
+          {
+            "name": "statuses",
+            "in": "query",
+            "description": "Any of several filed statuses, comma-separated (e.g. submitted,intake-review,assessment,endorsed), so a stage on the console's dashboard opens the requests it counted. Never draft; not with status (422).",
+            "schema": {
+              "type": "string",
+              "maxLength": 200,
+              "pattern": "^[a-z-]+(,[a-z-]+)*$"
             }
           },
           {
@@ -12162,7 +12311,7 @@
             "name": "status",
             "in": "query",
             "schema": {
-              "$ref": "#/components/schemas/IssuanceStatus"
+              "$ref": "#/components/schemas/IssuanceStatusInput"
             }
           }
         ],
@@ -12549,7 +12698,7 @@
             "name": "status",
             "in": "query",
             "schema": {
-              "$ref": "#/components/schemas/IssuanceStatus"
+              "$ref": "#/components/schemas/IssuanceStatusInput"
             }
           },
           {
@@ -14105,7 +14254,7 @@
           { "name": "barangay_id", "in": "query", "schema": { "type": "string", "format": "uuid" } },
           { "name": "program_id", "in": "query", "schema": { "type": "string", "format": "uuid" } },
           { "name": "sex", "in": "query", "schema": { "type": "string", "enum": ["female", "male"] } },
-          { "name": "age", "in": "query", "schema": { "type": "string", "enum": ["0-17", "18-59", "60-plus"] }, "description": "On the day filed or served." },
+          { "name": "age", "in": "query", "schema": { "type": "string", "enum": ["child", "youth", "adult", "senior", "0-17", "18-59", "60-plus"] }, "description": "child, youth, adult, senior: the one set of age bands (TD-18); 0-17, 18-59 and 60-plus are still read as the ranges they name, for saved links. On the day filed or served." },
           { "name": "sector", "in": "query", "schema": { "$ref": "#/components/schemas/VulnerabilitySector" }, "description": "A protected sector only for a reader holding request.view-sensitive." }
         ],
         "responses": {
@@ -14128,7 +14277,7 @@
           { "name": "barangay_id", "in": "query", "schema": { "type": "string", "format": "uuid" } },
           { "name": "program_id", "in": "query", "schema": { "type": "string", "format": "uuid" } },
           { "name": "sex", "in": "query", "schema": { "type": "string", "enum": ["female", "male"] } },
-          { "name": "age", "in": "query", "schema": { "type": "string", "enum": ["0-17", "18-59", "60-plus"] }, "description": "On the day filed or served." },
+          { "name": "age", "in": "query", "schema": { "type": "string", "enum": ["child", "youth", "adult", "senior", "0-17", "18-59", "60-plus"] }, "description": "child, youth, adult, senior: the one set of age bands (TD-18); 0-17, 18-59 and 60-plus are still read as the ranges they name, for saved links. On the day filed or served." },
           { "name": "sector", "in": "query", "schema": { "$ref": "#/components/schemas/VulnerabilitySector" }, "description": "A protected sector only for a reader holding request.view-sensitive." },
           { "name": "format", "in": "query", "schema": { "type": "string", "enum": ["csv"], "default": "csv" } }
         ],
@@ -17672,6 +17821,7 @@
           "source_line": { "type": "integer", "minimum": 1, "description": "The line in the file, for the clerk to find it." },
           "group": { "type": "string", "enum": ["ready", "needs-review", "skipped", "duplicate", "error"] },
           "values": { "type": ["object", "null"], "additionalProperties": { "type": "string" }, "description": "Each field's text as read under the mapping." },
+          "name_parts": { "type": ["object", "null"], "additionalProperties": false, "required": ["first_name", "middle_name", "last_name", "suffix", "unsure"], "description": "The name as the server split it (the one splitter, standards round 6 December 2026); null for a row with problems. unsure: the splitter could not tell the parts, so a new record for this row needs the officer's parts.", "properties": { "first_name": { "type": ["string", "null"] }, "middle_name": { "type": ["string", "null"] }, "last_name": { "type": ["string", "null"] }, "suffix": { "type": ["string", "null"] }, "unsure": { "type": "boolean" } } },
           "problems": { "type": "array", "items": { "type": "object", "additionalProperties": false, "required": ["field", "message"], "properties": { "field": { "type": "string" }, "message": { "type": "string" } } } },
           "match": { "oneOf": [{ "type": "null" }, { "type": "object", "additionalProperties": false, "required": ["resident_id", "label", "how"], "properties": { "resident_id": { "type": "string", "format": "uuid" }, "label": { "type": "string", "description": "Surname and given initial." }, "how": { "type": "string", "enum": ["proposed", "linked"] } } }] },
           "will_create": { "type": "boolean", "description": "A record will be made from the row at commit. False on a row filed on the record an earlier row makes (creates_with_row)." },
@@ -18246,6 +18396,117 @@
           "name": { "type": "string" }
         }
       },
+      "DirectoryCategory": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["key", "label", "sort_order"],
+        "properties": {
+          "key": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "maxLength": 40, "description": "What a save sends as category, and what an office, a service or a hotline holds." },
+          "label": { "type": "string", "maxLength": 80, "description": "What a person reads." },
+          "sort_order": { "type": "integer" }
+        }
+      },
+      "AdminDirectoryCategory": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["key", "label", "sort_order", "created_at", "updated_at", "archived_at", "archive_reason"],
+        "properties": {
+          "key": { "type": "string" },
+          "label": { "type": "string" },
+          "sort_order": { "type": "integer" },
+          "created_at": { "type": "string", "format": "date-time" },
+          "updated_at": { "type": "string", "format": "date-time" },
+          "archived_at": { "type": ["string", "null"], "format": "date-time" },
+          "archive_reason": { "type": ["string", "null"] }
+        }
+      },
+      "DirectoryCategoryCreate": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["label"],
+        "properties": {
+          "label": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "key": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$", "maxLength": 40, "description": "Optional; made from the label when left out." },
+          "sort_order": { "type": "integer", "minimum": 0, "maximum": 10000 }
+        }
+      },
+      "DirectoryCategoryUpdate": {
+        "type": "object",
+        "additionalProperties": false,
+        "minProperties": 1,
+        "properties": {
+          "label": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "sort_order": { "type": "integer", "minimum": 0, "maximum": 10000 }
+        }
+      },
+      "VocabularyEntry": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["key", "label"],
+        "properties": {
+          "key": { "type": "string", "description": "What is stored and sent." },
+          "label": { "type": "string", "description": "What a person reads." }
+        }
+      },
+      "Vocabulary": {
+        "type": "object",
+        "required": ["version", "sex", "civil_status", "id_type", "sector", "relation", "family_role", "relationship_link", "age_band", "document_request_status", "directory_category", "event_category", "name_suffix", "amount_max_centavos", "mobile", "birth_date", "email"],
+        "properties": {
+          "version": { "type": "string", "description": "The date the vocabulary last changed." },
+          "sex": { "type": "object", "properties": { "registry": { "type": "array", "items": { "$ref": "#/components/schemas/VocabularyEntry" } }, "account": { "type": "array", "items": { "$ref": "#/components/schemas/VocabularyEntry" } } } },
+          "civil_status": { "type": "array", "items": { "$ref": "#/components/schemas/VocabularyEntry" } },
+          "id_type": { "type": "array", "items": { "$ref": "#/components/schemas/VocabularyEntry" } },
+          "sector": { "type": "array", "items": { "$ref": "#/components/schemas/VocabularyEntry" } },
+          "relation": { "type": "array", "items": { "$ref": "#/components/schemas/VocabularyEntry" }, "description": "The one relation list (TD-16): head, spouse, child, parent, sibling, relative, non-relative, for the registry household and the app household alike (an app member is never the head)." },
+          "family_role": { "type": "array", "items": { "$ref": "#/components/schemas/VocabularyEntry" }, "description": "A registry family's roles: their own list." },
+          "relationship_link": { "type": "array", "items": { "$ref": "#/components/schemas/VocabularyEntry" }, "description": "A link between two people in a registry family: its own list." },
+          "age_band": { "type": "array", "items": { "type": "object", "required": ["key", "label", "from", "to"], "properties": { "key": { "type": "string", "enum": ["child", "youth", "adult", "senior"] }, "label": { "type": "string" }, "from": { "type": "integer" }, "to": { "type": ["integer", "null"] } } }, "description": "The one set of age bands for every report, dashboard and filter (TD-18): Child (0–17), Youth (18–30), Adult (31–59), Senior (60+)." },
+          "document_request_status": { "type": "array", "items": { "$ref": "#/components/schemas/VocabularyEntry" }, "description": "needs-info is shown as Returned (TD-24)." },
+          "directory_category": { "type": "object", "properties": { "source": { "type": "string" } }, "description": "Office, service and hotline categories are kept by the admin: read them from GET /api/v1/directory-categories (TD-15)." },
+          "event_category": { "type": "array", "items": { "$ref": "#/components/schemas/VocabularyEntry" } },
+          "name_suffix": { "type": "array", "items": { "type": "string" }, "description": "Jr., Sr., II, III, IV, V: a suffix typed another way is written as one of these." },
+          "amount_max_centavos": { "type": "object", "additionalProperties": { "type": "integer" }, "description": "One maximum per kind of amount: assistance (requests, releases, programs, applications, past imports), income, document_fee." },
+          "mobile": { "type": "object", "properties": { "stored": { "type": "string" }, "shown": { "type": "string" }, "message": { "type": "string" } } },
+          "birth_date": { "type": "object", "properties": { "earliest": { "type": "string", "format": "date" }, "latest": { "type": "string" } } },
+          "email": { "type": "object", "properties": { "stored": { "type": "string" } } }
+        }
+      },
+      "RecordCheck": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "subject_type", "subject_id", "kind", "raised_by", "description", "created_at", "resolved_at", "resolved_by", "resolution"],
+        "properties": {
+          "id": { "type": "string", "format": "uuid" },
+          "subject_type": { "type": "string", "enum": ["user", "office_resident", "household", "household_member"], "description": "user: an app account (open it under Accounts); office_resident: a registry record; household: an app household." },
+          "subject_id": { "type": "string", "format": "uuid" },
+          "kind": { "type": "string", "enum": ["name-parts", "mobile", "address", "relation"] },
+          "raised_by": { "type": "string", "enum": ["standards-backfill", "save", "import"] },
+          "description": { "type": "string", "description": "What to look at, in words that repeat no value." },
+          "created_at": { "type": "string", "format": "date-time" },
+          "resolved_at": { "type": ["string", "null"], "format": "date-time" },
+          "resolved_by": { "type": ["string", "null"], "format": "uuid", "description": "Null when a save resolved it (changed) without an officer." },
+          "resolution": { "type": ["string", "null"], "enum": ["corrected", "confirmed", "changed", null] }
+        }
+      },
+      "RecordCheckEnvelope": {
+        "type": "object",
+        "required": ["data", "meta"],
+        "properties": { "data": { "$ref": "#/components/schemas/RecordCheck" }, "meta": { "type": "object" } }
+      },
+      "RecordCheckListEnvelope": {
+        "type": "object",
+        "required": ["data", "meta"],
+        "properties": {
+          "data": { "type": "array", "items": { "$ref": "#/components/schemas/RecordCheck" } },
+          "meta": { "type": "object", "required": ["open"], "properties": { "open": { "type": "integer", "minimum": 0 } } }
+        }
+      },
+      "RecordCheckResolve": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["resolution"],
+        "properties": { "resolution": { "type": "string", "enum": ["corrected", "confirmed"] } }
+      },
       "UserProfile": {
         "type": "object",
         "example": {
@@ -18280,10 +18541,21 @@
         "properties": {
           "id": { "type": "string", "format": "uuid" },
           "firebase_uid": { "type": "string" },
-          "name": { "type": ["string", "null"] },
+          "name": { "type": ["string", "null"], "description": "The name to show: \"Juan S. Dela Cruz Jr.\" from the parts (display form); the whole name as stored while the parts are empty. Standards round, 6 December 2026." },
+          "name_sort": { "type": ["string", "null"], "description": "For sorted lists: \"Dela Cruz, Juan S. Jr.\"; the whole name while the parts are empty." },
+          "full_name": { "type": ["string", "null"], "description": "Every word of the name, as stored: \"Juan Santos Dela Cruz Jr.\". What a confirmed_name or previous_name may also be sent as." },
+          "first_name": { "type": ["string", "null"] },
+          "middle_name": { "type": ["string", "null"], "description": "The whole middle name; display shows its initial." },
+          "last_name": { "type": ["string", "null"] },
+          "suffix": { "type": ["string", "null"], "enum": ["Jr.", "Sr.", "II", "III", "IV", "V", null], "description": "One of the vocabulary's suffixes; another typed suffix is kept as typed." },
+          "name_parts_unsure": { "type": "boolean", "description": "True when the name was typed in one box and could not be split for certain: the parts are null and the account asks for them (the app's profile, or an officer against an ID)." },
+          "official_name": { "type": ["string", "null"], "description": "For official papers: \"JUAN SANTOS DELA CRUZ JR.\"." },
+          "birth_date": { "type": ["string", "null"], "format": "date", "description": "The same as birthdate, under the registry's name." },
+          "street_address": { "type": ["string", "null"], "description": "The same as street, under the registry's name: the street and house only." },
+          "purok_or_sitio": { "type": ["string", "null"], "description": "The same as purok, under the registry's name." },
           "birthdate": { "type": ["string", "null"], "format": "date" },
           "sex": { "type": ["string", "null"], "enum": ["male", "female", "unspecified", null] },
-          "mobile": { "type": ["string", "null"] },
+          "mobile": { "type": ["string", "null"], "description": "Stored 09XXXXXXXXX; show it as \"0917 123 4567\". A number saved before the standards that does not read as a mobile number is kept as typed and raised as a record check." },
           "email": { "type": ["string", "null"] },
           "email_verified": { "type": "boolean", "description": "True when the current email was confirmed with a code." },
           "barangay_id": { "type": ["string", "null"], "format": "uuid" },
@@ -18539,14 +18811,21 @@
       "ProfilePatch": {
         "type": "object",
         "properties": {
-          "name": { "type": ["string", "null"] },
+          "name": { "type": ["string", "null"], "description": "The whole name in one box: the server splits it (a client never does). A certain split saves the parts; an unsure one (four or more words with no initial before the surname, a particle first, one word) keeps every word and sets name_parts_unsure. The name sent back in a form the API gave it (name, name_sort, full_name) is no change. Parts sent with it win." },
+          "first_name": { "type": "string", "minLength": 1, "maxLength": 100, "description": "The four parts win over name; a part left out keeps the account's. Written the standard way (spacing, capitals of an all-caps or all-lower part, suffix, a one-letter middle name as \"B.\")." },
+          "middle_name": { "type": ["string", "null"], "maxLength": 100, "description": "Null or empty clears it." },
+          "last_name": { "type": "string", "minLength": 1, "maxLength": 100 },
+          "suffix": { "type": ["string", "null"], "maxLength": 20, "description": "Null or empty clears it." },
+          "birth_date": { "type": ["string", "null"], "description": "Alias of birthdate; when both are sent they must agree. On or after 1900-01-01 and no later than today in Manila." },
+          "street_address": { "type": ["string", "null"], "description": "Alias of street; when both are sent they must agree." },
+          "purok_or_sitio": { "type": ["string", "null"], "description": "Alias of purok; when both are sent they must agree. \"Purok Purok 3\" is saved as \"Purok 3\"." },
           "birthdate": { "type": ["string", "null"] },
           "sex": { "type": ["string", "null"], "enum": ["male", "female", "unspecified", null] },
-          "mobile": { "type": ["string", "null"] },
-          "email": { "type": ["string", "null"] },
+          "mobile": { "type": ["string", "null"], "description": "Any way a Philippine mobile number is typed (+63, spaces, dashes); saved as 09XXXXXXXXX. 422 when it does not read as one, unless it is the stored value sent back unchanged." },
+          "email": { "type": ["string", "null"], "description": "Saved trimmed and in lower case." },
           "barangay_id": { "type": ["string", "null"], "format": "uuid" },
           "address": { "type": ["string", "null"] },
-          "street": { "type": ["string", "null"] },
+          "street": { "type": ["string", "null"], "description": "The street and house only: a purok, barangay, Taytay, Rizal or ZIP code typed at its end is taken off. A street naming another purok or barangay is kept as typed and raised as a record check." },
           "purok": { "type": ["string", "null"] }
         }
       },
@@ -18620,7 +18899,14 @@
         "required": ["id", "verification_status", "role", "created_at"],
         "properties": {
           "id": { "type": "string", "format": "uuid" },
-          "name": { "type": ["string", "null"] },
+          "name": { "type": ["string", "null"], "description": "The name to show: \"Juan S. Dela Cruz Jr.\" from the parts (display form); the whole name as stored while the parts are empty. Standards round, 6 December 2026." },
+          "name_sort": { "type": ["string", "null"], "description": "For sorted lists: \"Dela Cruz, Juan S. Jr.\"; the whole name while the parts are empty." },
+          "full_name": { "type": ["string", "null"], "description": "Every word of the name, as stored: \"Juan Santos Dela Cruz Jr.\". What a confirmed_name or previous_name may also be sent as." },
+          "first_name": { "type": ["string", "null"] },
+          "middle_name": { "type": ["string", "null"], "description": "The whole middle name; display shows its initial." },
+          "last_name": { "type": ["string", "null"] },
+          "suffix": { "type": ["string", "null"], "enum": ["Jr.", "Sr.", "II", "III", "IV", "V", null], "description": "One of the vocabulary's suffixes; another typed suffix is kept as typed." },
+          "name_parts_unsure": { "type": "boolean", "description": "True when the name was typed in one box and could not be split for certain: the parts are null and the account asks for them (the app's profile, or an officer against an ID)." },
           "email": {
             "type": ["string", "null"],
             "description": "The profile address the holder gave. For an open staff or admin account that gave none, the address it signs in with, read from the identity provider and not stored; null when neither is held."
@@ -19100,6 +19386,7 @@
           "hero_url": { "type": ["string", "null"], "description": "Absolute GET /api/v1/offices/{slug}/hero when a banner is stored." },
           "service_lines": { "type": "array", "items": { "type": "string" }, "description": "Short directory lines for this office. Tulong programs stay on GET /services." },
           "category": { "type": ["string", "null"] },
+          "category_label": { "type": ["string", "null"], "description": "The category's label from GET /api/v1/directory-categories (TD-15); null when there is no category." },
           "created_at": { "type": "string", "format": "date-time" },
           "updated_at": { "type": "string", "format": "date-time" }
         }
@@ -19211,7 +19498,7 @@
           "latitude": { "type": "number" },
           "longitude": { "type": "number" },
           "address": { "type": "string" },
-          "category": { "type": "string" },
+          "category": { "type": "string", "description": "A key from GET /api/v1/directory-categories (TD-15). A label, or the key typed in another case or spacing, is read as that key; an unknown or archived one is refused (422, details.category), except the archived one the record already holds." },
           "service_lines": { "type": "array", "maxItems": 20, "items": { "type": "string", "maxLength": 120 }, "description": "Up to 20 lines. In multipart bodies, send a JSON array string." },
           "banner": { "type": "string", "format": "binary" }
         }
@@ -19231,7 +19518,7 @@
           "latitude": { "type": "number" },
           "longitude": { "type": "number" },
           "address": { "type": "string" },
-          "category": { "type": "string" },
+          "category": { "type": "string", "description": "A key from GET /api/v1/directory-categories (TD-15). A label, or the key typed in another case or spacing, is read as that key; an unknown or archived one is refused (422, details.category), except the archived one the record already holds." },
           "service_lines": { "type": "array", "maxItems": 20, "items": { "type": "string", "maxLength": 120 }, "description": "Up to 20 lines. In multipart bodies, send a JSON array string." },
           "banner": { "type": "string", "format": "binary" }
         }
@@ -19243,10 +19530,15 @@
       },
       "NameCorrection": {
         "type": "object",
-        "required": ["name", "previous_name", "id_checked"],
+        "required": ["previous_name", "id_checked"],
+        "description": "The new name as the ID shows it: its four parts (first_name and last_name at least), or name in one box, which the server splits; an unsure split is 422 asking for the parts.",
         "properties": {
-          "name": { "type": "string", "minLength": 1, "maxLength": 120, "description": "The name as the ID shows it." },
-          "previous_name": { "type": "string", "minLength": 1, "maxLength": 120, "description": "The account's name as the screen showed it." },
+          "name": { "type": "string", "minLength": 1, "maxLength": 120, "description": "The name as the ID shows it, in one box." },
+          "first_name": { "type": "string", "minLength": 1, "maxLength": 100 },
+          "middle_name": { "type": ["string", "null"], "maxLength": 100 },
+          "last_name": { "type": "string", "minLength": 1, "maxLength": 100 },
+          "suffix": { "type": ["string", "null"], "maxLength": 20 },
+          "previous_name": { "type": "string", "minLength": 1, "maxLength": 120, "description": "The account's name as the screen showed it: name, name_sort or full_name, in any capitals." },
           "id_checked": { "type": "boolean", "const": true, "description": "The person correcting it has seen a government ID that shows the new name." }
         }
       },
@@ -19257,10 +19549,11 @@
         "properties": {
           "idempotency_key": { "type": "string", "format": "uuid", "description": "Minted when the reviewer presses the button; the same on every retry." },
           "id_type": { "type": "string", "enum": ["philid", "drivers_license", "passport", "umid", "postal", "voters", "sss", "other"] },
-          "id_last_four": { "type": "string", "pattern": "^[A-Za-z0-9]{1,4}$", "description": "The last four characters of the ID's number, nothing more. Stored upper-cased." },
-          "confirmed_name": { "type": "string", "minLength": 1, "maxLength": 120, "description": "The account's name as the screen showed it." },
+          "id_last_four": { "type": "string", "maxLength": 12, "description": "The last four letters and digits of the ID's number, nothing more: separators are dropped and letters upper-cased before the check (\"ab-12\" is AB12); more than four is 422." },
+          "confirmed_name": { "type": "string", "minLength": 1, "maxLength": 120, "description": "The account's name as the screen showed it: name, name_sort or full_name, in any capitals." },
           "id_shows_name": { "type": "boolean", "const": true, "description": "The reviewer has seen that the ID shows the name (corrected_name when given)." },
-          "corrected_name": { "type": "string", "minLength": 1, "maxLength": 120, "description": "The name as the ID shows it, when it differs from the account's." },
+          "corrected_name": { "type": "string", "minLength": 1, "maxLength": 120, "description": "The name as the ID shows it, when it differs from the account's, in one box. An unsure split is 422 asking for corrected_name_parts." },
+          "corrected_name_parts": { "type": "object", "additionalProperties": false, "required": ["first_name", "last_name"], "description": "The corrected name in its four parts; wins over corrected_name.", "properties": { "first_name": { "type": "string", "minLength": 1, "maxLength": 100 }, "middle_name": { "type": ["string", "null"], "maxLength": 100 }, "last_name": { "type": "string", "minLength": 1, "maxLength": 100 }, "suffix": { "type": ["string", "null"], "maxLength": 20 } } },
           "account_link": { "$ref": "#/components/schemas/AccountLinkInput" }
         }
       },
@@ -19549,7 +19842,7 @@
       "OfficeHouseholdRole": {
         "type": "string",
         "description": "A member's place in an office household. Exactly one current member is head.",
-        "enum": ["head", "spouse", "child", "parent", "relative", "non-relative"]
+        "enum": ["head", "spouse", "child", "parent", "sibling", "relative", "non-relative"]
       },
       "OfficeHouseholdEventKind": {
         "type": "string",
@@ -20148,6 +20441,14 @@
             ],
             "description": "What a verification_decided notice decided: approved (an ID review approved), rejected (an ID review rejected) or verified-in-person (an ID checked at the office). Null on every other type, and on an older verification notice whose words matched none of the three. Read this, never the body's words."
           },
+          "key": {
+            "type": ["string", "null"],
+            "description": "The notice's stable key (TV-20), one per thing a notice can say, so the app words it itself in English or Filipino: message.received, message.office-received, verification.approved, verification.rejected, verification.verified-in-person, document-request.<status>, event.changed, event.updated, event.cancelled, event.registration.<registered|waitlisted|cancelled>, sector.recorded, sector.returned, tulong.received, tulong.returned-contact, tulong.returned-documents, tulong.approved, tulong.payout-postponed, tulong.payout-scheduled, tulong.released, tulong.rejected, tulong.cancelled, tulong.expired, record.corrected, record.linked, record.unlinked. Null on a notice written before 6 December 2026: show its title and body."
+          },
+          "params": {
+            "type": "object",
+            "description": "The values the words are built from (TV-20): reference, status, program, payout_date and released_on (ISO days), venue, documents_needed and documents_to_replace (labels), sector, event_title, changed, starts_at, ends_at, venue, previous_* and eligibility, details and corrected (name, sex, birth-date, barangay). Never an amount, a reason an officer wrote, a staff name or a note. {} when the key says it all."
+          },
           "read_at": {
             "type": [
               "string",
@@ -20480,6 +20781,7 @@
           "name": { "type": "string" },
           "slug": { "type": "string" },
           "category": { "type": ["string", "null"] },
+          "category_label": { "type": ["string", "null"], "description": "The category's label from GET /api/v1/directory-categories (TD-15); null when there is no category." },
           "summary": { "type": "string" },
           "details": { "type": "string" },
           "eligibility": { "type": ["string", "null"] },
@@ -20567,7 +20869,7 @@
         "properties": {
           "name": { "type": "string" },
           "slug": { "type": "string" },
-          "category": { "type": "string" },
+          "category": { "type": "string", "description": "A key from GET /api/v1/directory-categories (TD-15). A label, or the key typed in another case or spacing, is read as that key; an unknown or archived one is refused (422, details.category), except the archived one the record already holds." },
           "summary": { "type": "string" },
           "details": { "type": "string" },
           "eligibility": { "type": "string" },
@@ -20592,7 +20894,7 @@
         "properties": {
           "name": { "type": "string" },
           "slug": { "type": "string" },
-          "category": { "type": ["string", "null"] },
+          "category": { "type": ["string", "null"], "description": "A key from GET /api/v1/directory-categories (TD-15). A label, or the key typed in another case or spacing, is read as that key; an unknown or archived one is refused (422, details.category), except the archived one the record already holds." },
           "eligibility": { "type": ["string", "null"] },
           "locations": { "type": "array", "items": { "$ref": "#/components/schemas/ServiceLocation" } },
           "office_id": { "type": ["string", "null"], "format": "uuid" },
@@ -20663,6 +20965,7 @@
           "name": { "type": "string" },
           "number": { "type": "string" },
           "category": { "type": "string" },
+          "category_label": { "type": ["string", "null"], "description": "The category's label from GET /api/v1/directory-categories (TD-15); null when there is no category." },
           "kind": { "$ref": "#/components/schemas/HotlineKind" },
           "sort_order": { "type": "integer" },
           "active": { "type": "boolean" },
@@ -20676,7 +20979,7 @@
         "properties": {
           "name": { "type": "string" },
           "number": { "type": "string" },
-          "category": { "type": "string" },
+          "category": { "type": "string", "description": "A key from GET /api/v1/directory-categories (TD-15). A label, or the key typed in another case or spacing, is read as that key; an unknown or archived one is refused (422, details.category), except the archived one the record already holds." },
           "kind": { "allOf": [{ "$ref": "#/components/schemas/HotlineKind" }], "description": "Optional; other when left out." },
           "sort_order": { "type": "integer" },
           "active": { "type": "boolean" }
@@ -20687,7 +20990,7 @@
         "properties": {
           "name": { "type": "string" },
           "number": { "type": "string" },
-          "category": { "type": "string" },
+          "category": { "type": "string", "description": "A key from GET /api/v1/directory-categories (TD-15). A label, or the key typed in another case or spacing, is read as that key; an unknown or archived one is refused (422, details.category), except the archived one the record already holds." },
           "kind": { "$ref": "#/components/schemas/HotlineKind" },
           "sort_order": { "type": "integer" },
           "active": { "type": "boolean" }
@@ -21227,8 +21530,11 @@
               "child",
               "parent",
               "sibling",
+              "relative",
+              "non-relative",
               "other"
-            ]
+            ],
+            "description": "The one relation list (TD-16). other: an older entry, kept as stored and raised as a record check; it is never sent."
           },
           "birthdate": {
             "type": [
@@ -21363,8 +21669,10 @@
               "child",
               "parent",
               "sibling",
-              "other"
-            ]
+              "relative",
+              "non-relative"
+            ],
+            "description": "The one relation list (TD-16), less head. other is no longer accepted."
           },
           "birthdate": {
             "type": [
@@ -21404,8 +21712,10 @@
               "child",
               "parent",
               "sibling",
-              "other"
-            ]
+              "relative",
+              "non-relative"
+            ],
+            "description": "The one relation list (TD-16), less head. other is no longer accepted."
           },
           "birthdate": {
             "type": [
@@ -25283,6 +25593,7 @@
         "additionalProperties": false,
         "required": [
           "open",
+          "filed_in_period",
           "awaiting_approval",
           "by_status",
           "by_barangay",
@@ -25323,6 +25634,11 @@
             "type": "integer",
             "minimum": 0,
             "description": "Filed requests not in a terminal status."
+          },
+          "filed_in_period": {
+            "type": "integer",
+            "minimum": 0,
+            "description": "Requests filed (submitted_at) within the period, whatever their status now: the applications the office received. Honours period, barangay_id, category and the reader's scope. Requests, not people: not suppressed."
           },
           "awaiting_approval": {
             "type": "integer",
@@ -25409,6 +25725,7 @@
           "released_amount_centavos",
           "goods_released",
           "residents_served",
+          "residents_served_by_age",
           "by_category",
           "handed_over_by_day",
           "handed_over_by_week",
@@ -25452,6 +25769,21 @@
             "type": "integer",
             "minimum": 0,
             "description": "Distinct people a release was handed to in the period."
+          },
+          "residents_served_by_age": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 3,
+            "description": "The residents_served people by their age on the Asia/Manila day of their latest handover in the period: 0-17, 18-59 and 60+ (a senior citizen, RA 9994), in that order, every band present (a zero is a zero). Honours period, barangay_id and category. Sums to residents_served.",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["band", "count"],
+              "properties": {
+                "band": { "type": "string", "enum": ["child", "youth", "adult", "senior"], "description": "The one set of age bands (TD-18): Child (0–17), Youth (18–30), Adult (31–59), Senior (60+)." },
+                "count": { "type": "integer", "minimum": 0 }
+              }
+            }
           },
           "by_category": {
             "type": "array",
@@ -28327,7 +28659,7 @@
       },
       "IssuanceStatus": {
         "type": "string",
-        "description": "submitted, under-review, needs-info, approved, ready-for-pickup; released, rejected and cancelled are terminal.",
+        "description": "submitted, under-review, needs-info, approved, ready-for-pickup; released, rejected and cancelled are terminal. needs-info is shown as \"Returned\" (TD-24): the one name for a request sent back to the resident for more.",
         "enum": [
           "submitted",
           "under-review",
@@ -28338,6 +28670,11 @@
           "rejected",
           "cancelled"
         ]
+      },
+      "IssuanceStatusInput": {
+        "type": "string",
+        "description": "A status as a filter or a move names it: a key, or returned, read as needs-info (TD-24).",
+        "enum": ["submitted", "under-review", "needs-info", "returned", "approved", "ready-for-pickup", "released", "rejected", "cancelled"]
       },
       "IssuanceRequirement": {
         "type": "object",
@@ -29663,7 +30000,7 @@
         ],
         "properties": {
           "to": {
-            "$ref": "#/components/schemas/IssuanceStatus"
+            "$ref": "#/components/schemas/IssuanceStatusInput"
           },
           "reason": {
             "type": "string",

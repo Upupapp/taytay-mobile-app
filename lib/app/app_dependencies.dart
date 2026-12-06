@@ -33,6 +33,8 @@ import '../core/storage/keystore_session_store.dart';
 import '../core/storage/public_cache.dart';
 import '../core/storage/secure_secret_store.dart';
 import '../core/telemetry/telemetry.dart';
+import '../core/vocabulary/vocabulary.dart';
+import '../core/vocabulary/vocabulary_api.dart';
 import '../features/account/data/firebase_account_password_client.dart';
 import '../features/account/data/mock_account_password_client.dart';
 import '../features/account/domain/account_password_client.dart';
@@ -134,9 +136,11 @@ class AppDependencies {
     AccountPasswordClient? passwordClient,
     ConsentGateController? consentGate,
     LiveUpdates? live,
+    VocabularySource? vocabulary,
     this.clock = DateTime.now,
     this.onDispose,
   }) : live = live ?? LiveUpdates.disabled(),
+       vocabulary = vocabulary ?? const BundledVocabulary(),
        consentGate =
            consentGate ??
            ConsentGateController(
@@ -355,6 +359,7 @@ class AppDependencies {
           : MockDeviceSessionRepository(mock),
       platformRepository: platformRepository,
       platform: platform,
+      vocabulary: mock == null ? ApiVocabulary(apiClient: apiClient) : null,
       serviceCatalogRepository: mock == null
           ? ServiceCatalogApiRepository(apiClient: apiClient)
           : MockServiceCatalogRepository(mock),
@@ -625,6 +630,11 @@ class AppDependencies {
   /// The resident's own filed assistance requests (`me/assistance-requests`,
   /// D-223): read only. A dev mock build supplies synthetic ones.
   final OwnAssistanceRepository ownAssistanceRepository;
+
+  /// The server's one vocabulary (`GET /vocabularies`): keys, suffixes and
+  /// limits the forms send and check. Bundled in a dev mock build and in
+  /// tests that do not pass one.
+  final VocabularySource vocabulary;
 
   /// In-session password change. Firebase on a live build, a mock in dev.
   final AccountPasswordClient accountPasswordClient;
