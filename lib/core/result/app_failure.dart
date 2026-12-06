@@ -264,9 +264,9 @@ final class ConflictFailure extends AppFailure {
   // which `core/` cannot import from a feature's presentation.
   @override
   String get residentMessage => isBarangayHeldByOffice
-      ? 'Your account is verified, so your barangay is changed at the MSWDO '
-            'office. To change your barangay, visit the MSWDO office with proof '
-            'of your new address.'
+      ? 'Your account is verified, so your barangay is changed at the MSWDO. '
+            'To change your barangay, visit the MSWDO with proof of your new '
+            'address.'
       : isInvalidStateTransition
       ? 'This request has already moved forward. Refresh to see its current status.'
       : 'This was already submitted. Refresh to see the latest status.';

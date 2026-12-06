@@ -22,7 +22,7 @@ abstract final class BarangayLock {
 
   /// The one sentence under a locked barangay on Edit profile.
   static const String heldNote =
-      'To change your barangay, visit the MSWDO office with proof of your new '
+      'To change your barangay, visit the MSWDO with proof of your new '
       'address.';
 
   /// Said when the server refused a change with `BARANGAY_HELD_BY_OFFICE`:

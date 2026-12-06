@@ -165,7 +165,7 @@ class AccountToggle {
 /// My Account in the redesign.
 ///
 /// The home is the glass main tab of `Account.dc.html`: the tall blue header
-/// with the resident's initials, barangay and the gold "My Taytay ID" button,
+/// with the resident's initials, barangay and the gold "Taytay Digital ID" button,
 /// and the menu as one glass list. Lists (inbox, settings, credits) are soft
 /// cards under a blue header with a back control; Edit profile is the
 /// RegDetails form and the privacy notice the RegTerms notice, both under the
@@ -267,7 +267,7 @@ class AccountCanvas extends StatelessWidget {
   final List<AccountMenuRow> menu;
   final VoidCallback? onSignOut;
 
-  /// The gold "My Taytay ID" button on the home header. Null hides it.
+  /// The gold "Taytay Digital ID" button on the home header. Null hides it.
   final VoidCallback? onDigitalId;
   final List<AccountInboxRow> inbox;
 
@@ -385,7 +385,7 @@ class AccountCanvas extends StatelessWidget {
 abstract final class AccountSpecimen {
   static const List<AccountMenuRow> homeMenu = <AccountMenuRow>[
     AccountMenuRow(
-      title: 'Resident Profile',
+      title: 'Resident profile',
       subtitle: '60% complete',
       icon: TaytayIcons.idCard,
       tile: BrandColors.blue50,

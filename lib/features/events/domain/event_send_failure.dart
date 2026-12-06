@@ -15,7 +15,7 @@ import 'event_registration.dart';
 
 /// `registered`.
 const String registrationHeldCopy =
-    'Taytay LGU has your place. Quote your reference at the door.';
+    'Taytay LGU has your place. Quote your reference no. at the door.';
 
 /// `waitlisted`.
 const String registrationWaitlistedCopy =

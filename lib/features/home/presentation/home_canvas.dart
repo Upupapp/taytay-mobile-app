@@ -464,7 +464,7 @@ class _SignInPill extends StatelessWidget {
   Widget build(BuildContext context) {
     // At large text the worded pill would push the brand off a 360 dp
     // header, so the same action becomes the round header button. So does a
-    // phone narrower than that header: "Mag-sign in" ran 4 px past a 320 dp
+    // phone narrower than that header: "Sign in" ran 4 px past a 320 dp
     // one (D-237).
     final AppStrings strings = AppStrings.of(context);
     if (MediaQuery.textScalerOf(context).scale(1) > 1.3 ||

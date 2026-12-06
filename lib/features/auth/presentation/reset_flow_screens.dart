@@ -538,16 +538,16 @@ String localisedResetSaveFailure(AppStrings strings, AppFailure failure) =>
 /// and what to do, never a code. The no-context default; the screen reads
 /// [localisedResetSaveFailure].
 String resetSaveFailureWords(AppFailure failure) => switch (failure) {
-  NetworkFailure() || TimeoutFailure() =>
-    'Walang koneksyon. Ikonekta ang telepono at subukang muli.',
+  NetworkFailure() ||
+  TimeoutFailure() => 'No connection. Connect the phone and try again.',
   RateLimitedFailure() =>
-    'Masyadong maraming subok. Maghintay nang ilang minuto bago subukang muli.',
+    'Too many tries. Wait a few minutes before trying again.',
   ValidationFailure(:final fieldErrors)
       when fieldErrors.containsKey('reset_token') =>
-    'Hindi na magagamit ang reset link na ito. Humingi ng bagong code.',
+    'This reset link can no longer be used. Ask for a new code.',
   ValidationFailure() =>
-    'Kailangan ng password na may 8 o higit pang titik, may letra at numero.',
-  _ => 'Hindi ito natapos ngayon. Subukang muli mamaya.',
+    'The password needs 8 or more characters, with a letter and a number.',
+  _ => 'This could not be finished now. Try again later.',
 };
 
 /// `02-13`. The password was updated. Sign-in is the only next step.

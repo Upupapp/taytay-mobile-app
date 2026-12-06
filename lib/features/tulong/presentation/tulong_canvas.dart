@@ -142,14 +142,14 @@ class TulongCanvas extends StatelessWidget {
 
   /// The note under a list where no page takes applications in the app.
   static const String noteInformationOnly =
-      'Information on municipal programmes. These are information pages, not '
-      'applications.';
+      'Information on municipal programmes. These are information pages; '
+      'they do not take Tulong requests.';
 
   /// The note under a list where at least one page takes applications in the
   /// app (`can_apply`, D-226).
   static const String noteSomeApply =
-      'Information on municipal programmes. Some pages also take '
-      'applications in the app: open a page to see whether it does.';
+      'Information on municipal programmes. Some pages also take Tulong '
+      'requests in the app: open a page to see whether it does.';
 
   /// The note over a list a refresh could not replace (D-205).
   static const String staleHeading = "Couldn't refresh the list";

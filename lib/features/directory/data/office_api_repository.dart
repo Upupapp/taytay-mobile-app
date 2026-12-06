@@ -136,7 +136,7 @@ class OfficeApiRepository {
           ),
         if (phone.isNotEmpty)
           OfficeFact(
-            label: 'Phone',
+            label: 'Contact number',
             value: phone,
             icon: OfficeFactIcon.phone,
             kind: OfficeFactKind.phone,

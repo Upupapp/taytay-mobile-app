@@ -68,7 +68,7 @@ class UnverifiedGateSheet extends StatelessWidget {
   /// The dialog's title for [action].
   static String titleFor(VerifiedOnlyAction action) => switch (action) {
     VerifiedOnlyAction.digitalId =>
-      'Verify your account to open your digital ID',
+      'Verify your account to open your Taytay Digital ID',
     VerifiedOnlyAction.message => 'Verify your account to message offices',
     VerifiedOnlyAction.other => 'Verify your account to continue',
   };
@@ -88,7 +88,7 @@ class UnverifiedGateSheet extends StatelessWidget {
     VerifiedOnlyAction.message =>
       'Messaging municipal offices is for verified Taytay residents.',
     VerifiedOnlyAction.digitalId =>
-      'Your Taytay digital ID is for verified Taytay residents.',
+      'Your Taytay Digital ID is for verified Taytay residents.',
     VerifiedOnlyAction.other => 'This action is for verified Taytay residents.',
   };
 

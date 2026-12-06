@@ -13,7 +13,7 @@ import '../domain/resident_sector.dart';
 /// pushed.
 abstract final class SectorsCopy {
   static const String title = 'Sectors and benefits';
-  static const String subtitle = 'My Account';
+  static const String subtitle = 'My account';
 
   static const String intro =
       'Your sectors are part of your record at Taytay LGU. Offices use them '

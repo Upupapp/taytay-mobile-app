@@ -264,7 +264,7 @@ class PasswordRule extends StatelessWidget {
 /// Show / Hide inside a password field (CSS `.pw button`): blue 13.5 / 700
 /// on no fill, a 48 dp target.
 ///
-/// With no labels it says the reset flow's words ("Ipakita" / "Itago").
+/// With no labels it says the reset flow's words ("Show" / "Hide").
 class ShowPasswordToggle extends StatelessWidget {
   const ShowPasswordToggle({
     required this.shown,

@@ -23,16 +23,16 @@ abstract final class AccountCopy {
   // whether somebody meant to tap tests intent, not understanding.
   static String revokeOneTitle(String device) => 'Sign out $device?';
   static const String revokeOne =
-      'That device will be signed out of your Taytay LGU IDS account. '
-      'Whoever is using it will need a new one-time code sent to your '
-      'mobile number to sign in again. This device stays signed in.';
+      'That device will be signed out of your Taytay Social Welfare '
+      'account. Whoever is using it will need a new one-time code sent to '
+      'your mobile number to sign in again. This device stays signed in.';
   static const String revokeOneAction = 'Sign out that device';
   static const String revokeOthersTitle = 'Sign out all other devices?';
   static const String revokeOthers =
-      'Every other phone, tablet or computer signed in to your Taytay LGU '
-      'IDS account will be signed out. This device stays signed in. Anyone '
-      'using the others will need a new one-time code sent to your mobile '
-      'number.';
+      'Every other phone, tablet or computer signed in to your Taytay '
+      'Social Welfare account will be signed out. This device stays signed '
+      'in. Anyone using the others will need a new one-time code sent to '
+      'your mobile number.';
   static const String revokeOthersAction = 'Sign out the others';
 
   // A conversation with an office.

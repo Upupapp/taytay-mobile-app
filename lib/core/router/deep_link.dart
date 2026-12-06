@@ -30,8 +30,9 @@ enum DeepLinkRejection {
       'That link could not be opened. It may be for a newer version of the '
           'app, or the item may no longer be available.',
     actionNotPermitted =>
-      'That link tried to do something on your behalf. Taytay LGU IDS never '
-          'acts from a link — open the item and choose for yourself.',
+      'That link tried to do something on your behalf. Taytay Social '
+          'Welfare never acts from a link — open the item and choose for '
+          'yourself.',
   };
 }
 

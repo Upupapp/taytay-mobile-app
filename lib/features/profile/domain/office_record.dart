@@ -106,18 +106,18 @@ enum OfficeRecordSex {
 /// English, kept as the no-context fallback; a screen reads it in the
 /// resident's language through `core/l10n/profile_copy.dart` (D-237).
 abstract final class OfficeRecordCopy {
-  static const String title = 'Your record at the MSWDO office';
+  static const String title = 'Your record at the MSWDO';
 
   static const String keptByOffice =
       'The office keeps this record. If something here is wrong, visit the '
-      'MSWDO office with your ID.';
+      'MSWDO with your ID.';
 
   static const String name = 'Name';
   static const String sex = 'Sex';
-  static const String birthDate = 'Birth date';
+  static const String birthDate = 'Date of birth';
   static const String barangay = 'Barangay';
 
   /// A value the record has and this build cannot name: an unknown sex, or a
   /// barangay the list does not hold. Never the raw id.
-  static const String notShown = 'Ask the MSWDO office';
+  static const String notShown = 'Ask the MSWDO';
 }

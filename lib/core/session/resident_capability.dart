@@ -115,7 +115,7 @@ enum ResidentCapability {
   /// and those pages stay unwired.
   trackAssistanceRequests(
     AccessRequirement.authenticated,
-    'Track your assistance requests',
+    'Track your Tulong requests',
     BackendAvailability.available,
     route: AppRoute.myRequests,
   ),
@@ -123,7 +123,7 @@ enum ResidentCapability {
   // --- Verified: acts on the resident's civil record. -----------------------
   holdDigitalId(
     AccessRequirement.verified,
-    'Hold your Taytay digital ID',
+    'Hold your Taytay Digital ID',
     BackendAvailability.planned,
     route: AppRoute.digitalId,
   ),

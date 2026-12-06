@@ -66,7 +66,7 @@ class AppLockController extends ChangeNotifier {
   /// them in its own biometric or screen-lock dialog.
   static const String defaultEnableReason =
       'Confirm it is you before turning on the app lock';
-  static const String defaultUnlockReason = 'Unlock Taytay LGU IDS';
+  static const String defaultUnlockReason = 'Unlock Taytay Social Welfare';
 
   bool _enabled = false;
   bool _satisfied = true;

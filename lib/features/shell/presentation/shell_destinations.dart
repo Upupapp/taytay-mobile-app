@@ -6,14 +6,14 @@ import '../../../l10n/app_localizations.dart';
 
 /// The five primary destinations, fixed for every resident.
 ///
-/// Home, Directory, Balita, Tulong, My Account. Events is not a tab. The same
+/// Home, Directory, Balita, Tulong, My account. Events is not a tab. The same
 /// five show for a guest, an unverified resident and a verified resident.
 enum ShellDestination {
   home(AppRoute.home, 'Home', TaytayIcons.house),
   directory(AppRoute.services, 'Directory', TaytayIcons.building2),
   balita(AppRoute.news, 'Balita', TaytayIcons.newspaper),
   tulong(AppRoute.programs, 'Tulong', TaytayIcons.handHeart),
-  account(AppRoute.profile, 'My Account', TaytayIcons.user);
+  account(AppRoute.profile, 'My account', TaytayIcons.user);
 
   const ShellDestination(this.route, this.label, this.icon);
 

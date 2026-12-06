@@ -335,14 +335,15 @@ abstract final class AccountClosureCopy {
 
   /// Said on the page, before the button.
   static const String effects =
-      'Closing your account takes effect at once, and you cannot sign in to '
-      'it again. Your name, birth date, contact details, address and profile '
-      'photo are removed from it, your digital ID is cancelled, and the ID '
-      'photos and selfies you sent are deleted. Your phones stop getting '
-      'notices from this app. If you head a household in the app, that '
-      'household is removed. Records that Taytay LGU offices keep about you, '
-      'such as your record at the MSWDO office and the requests you filed, '
-      'stay with those offices. This cannot be undone in the app.';
+      'Closing your account takes effect at once, and you cannot sign in '
+      'to it again. Your name, date of birth, contact details, address and '
+      'profile photo are removed from it, your Taytay Digital ID is '
+      'cancelled, and the ID photos and selfies you sent are deleted. Your '
+      'phones stop getting notices from this app. If you head a household '
+      'in the app, that household is removed. Records that Taytay LGU '
+      'offices keep about you, such as your record at the MSWDO and the '
+      'requests you filed, stay with those offices. This cannot be undone '
+      'in the app.';
 
   static const String confirmTitle = 'Close your account?';
 
@@ -356,8 +357,8 @@ abstract final class AccountClosureCopy {
   /// After the API answered that it closed.
   static const String closed =
       'Your account is closed. You cannot sign in to it again, and your '
-      'digital ID is cancelled. Records that Taytay LGU offices keep about you '
-      'stay with them.';
+      'Taytay Digital ID is cancelled. Records that Taytay LGU offices '
+      'keep about you stay with them.';
 
   /// A `409`: it was closed already, by an earlier try.
   static const String alreadyClosed =

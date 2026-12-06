@@ -74,7 +74,7 @@ class _SplashScreenState extends State<SplashScreen> {
                   const HeaderSeal(diameter: _sealDiameter),
                   const SizedBox(height: Spacing.lg),
                   Text(
-                    'Taytay LGU IDS',
+                    'Taytay Social Welfare',
                     textAlign: TextAlign.center,
                     style: AppTypography.hero.copyWith(
                       color: BrandColors.white,

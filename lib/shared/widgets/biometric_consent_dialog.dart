@@ -28,11 +28,11 @@ abstract final class BiometricConsentCopy {
   /// What is collected and why, before the text (RA 10173 s.3(b): specific
   /// and informed; NPC Circular 2023-04: one purpose, said plainly).
   static const String what =
-      'A selfie: a photo of your face. Taytay LGU staff compare it with the '
-      'photo on your ID to confirm that this account is yours, and it is the '
-      'photo on your Taytay digital ID once you are verified. A photo of a '
-      'face used to confirm who someone is counts as biometric data, so the '
-      'app asks for your consent before the camera opens.';
+      'A selfie: a photo of your face. Taytay LGU staff compare it with '
+      'the photo on your ID to confirm that this account is yours, and it '
+      'is the photo on your Taytay Digital ID once you are verified. A '
+      'photo of a face used to confirm who someone is counts as biometric '
+      'data, so the app asks for your consent before the camera opens.';
 
   static const String textHeading = 'The consent Taytay LGU published';
 
@@ -85,9 +85,10 @@ abstract final class BiometricConsentCopy {
   /// the consequences of withdrawal are explained).
   static const String withdrawEffects =
       'Withdrawing erases every selfie you sent, in the same moment. A '
-      'verification request still waiting for review then needs a new selfie '
-      'before staff can approve it, and a Taytay digital ID loses its photo. '
-      'What was already done stays as it is: a withdrawal is not backdated.';
+      'verification request still waiting for review then needs a new '
+      'selfie before staff can approve it, and a Taytay Digital ID loses '
+      'its photo. What was already done stays as it is: a withdrawal is '
+      'not backdated.';
 
   static const String withdrawButton = 'Withdraw the selfie consent';
   static const String withdrawTitle = 'Withdraw the selfie consent?';

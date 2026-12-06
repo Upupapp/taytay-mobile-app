@@ -401,7 +401,7 @@ abstract final class ComponentSizes {
   /// The verified tick on that avatar (CSS `.vb`).
   static const double profileBadge = 22;
 
-  /// The gold "My Taytay ID" button on the My Account header (CSS `.idbtn`).
+  /// The gold "Taytay Digital ID" button on the My Account header (CSS `.idbtn`).
   static const double headerButton = 50;
 
   /// Chat bubbles stop at this share of the row (CSS `.them` max-width 82%).

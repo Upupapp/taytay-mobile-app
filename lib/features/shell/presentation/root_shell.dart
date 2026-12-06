@@ -213,7 +213,7 @@ class _RailScaffold extends StatelessWidget {
                       horizontal: Spacing.md,
                     ),
                     child: Text(
-                      'Taytay LGU IDS',
+                      'Taytay Social Welfare',
                       style: theme.textTheme.titleMedium,
                     ),
                   )
