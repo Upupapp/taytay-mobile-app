@@ -59,6 +59,9 @@ class _Scripted implements ApiTransport {
 
 Map<String, dynamic> _profile({String status = 'pending'}) => <String, dynamic>{
   'name': 'Juana Santos Dela Cruz',
+  'first_name': 'Juana',
+  'middle_name': 'Santos',
+  'last_name': 'Dela Cruz',
   'birthdate': '1992-03-14',
   'sex': 'female',
   'mobile': '09171234567',
@@ -111,7 +114,7 @@ void main() {
     expect(record.street, '12 Sampaguita St.');
     expect(record.purok, '3');
     expect(record.givenName, 'Juana');
-    expect(record.familyName, 'Cruz');
+    expect(record.familyName, 'Dela Cruz');
     expect(record.toString(), 'ResidentRecord(completeness: 100)');
     expect(record.toString(), isNot(contains('Pedro')));
     expect(record.toString(), isNot(contains('Sampaguita')));

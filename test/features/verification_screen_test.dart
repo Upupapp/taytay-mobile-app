@@ -285,11 +285,11 @@ void main() {
     test('a Manila stamp keeps the design clock', () {
       expect(
         formatManilaStamp(DateTime.utc(2026, 10, 20, 12, 12)),
-        'Oct 20, 2026 · 8:12 PM',
+        'Oct 20, 2026, 8:12 PM',
       );
       expect(
         formatManilaStamp(DateTime.utc(2026, 10, 20, 12, 40)),
-        'Oct 20, 2026 · 8:40 PM',
+        'Oct 20, 2026, 8:40 PM',
       );
       expect(formatManilaDate(DateTime.utc(2026, 10, 22)), 'Oct 22, 2026');
       expect(idTypeLabel('philid'), 'PhilSys National ID');

@@ -571,7 +571,13 @@ void main() {
       expect(find.byKey(TulongCanvas.staleNoteKey), findsOneWidget);
       expect(find.text(TulongCanvas.staleHeading), findsOneWidget);
       expect(find.textContaining('Showing the list from '), findsOneWidget);
-      expect(find.textContaining(ManilaTime.label), findsOneWidget);
+      // The round's shape (TV-01): "Dec 6, 2026, 9:30 AM", no zone label.
+      expect(
+        find.textContaining(
+          RegExp(r'from [A-Z][a-z]{2} \d{1,2}, \d{4}, \d{1,2}:\d{2} [AP]M\.'),
+        ),
+        findsOneWidget,
+      );
       // The old list is still there, and still searchable.
       expect(find.byKey(const Key('tulong-open-burial')), findsOneWidget);
       expect(find.text('operator text'), findsNothing);
