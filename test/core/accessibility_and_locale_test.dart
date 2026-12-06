@@ -118,8 +118,9 @@ void main() {
       // claim that English and Filipino are *supposed* to be identical, and
       // every one of those claims should be read with suspicion — that is
       // exactly the shape of assumption this suite has been wrong about before.
-      const String designedInFilipino =
-          'Designed in Filipino and shown in both locales (D-237).';
+      const String standardsRound =
+          'Everyday Taglish uses the English word as is (6 Dec 2026 standards '
+          'round: TV-12, TV-15, TV-16, TV-18, TV-22).';
       const String sameWordInFilipino =
           'The word a Filipino screen uses as it is: a name, a document title '
           'or Taglish (D-237). A native reviewer may still gloss it.';
@@ -155,67 +156,12 @@ void main() {
             'The design headline is Filipino and is shown in both locales.',
         'welcomePrivacyTitle':
             'The design headline is Filipino and is shown in both locales.',
-        // D-237. Screens designed in Filipino (the sign-in greeting, the
-        // reset, new-password and too-many-attempts flow of D-217 and D-236,
-        // four account-wizard headings): the same Filipino on an English phone.
-        'authSignInTitle': designedInFilipino,
-        'authSignInNewHere': designedInFilipino,
-        'authResetCodeTitle': designedInFilipino,
-        'authResetCodeSubtitle': designedInFilipino,
-        'authResetSendNewCode': designedInFilipino,
-        'authResetVerifyCode': designedInFilipino,
-        'authResetCodeRules': designedInFilipino,
-        'authResetBackToSignIn': designedInFilipino,
-        'authResetWrongTitle': designedInFilipino,
-        'authResetAttemptsLeft': designedInFilipino,
-        'authResetAttemptsPerCode': designedInFilipino,
-        'authResetExpiredTitle': designedInFilipino,
-        'authResetExpiredBody': designedInFilipino,
-        'authResetUnavailableTitle': designedInFilipino,
-        'authCodeServiceUnavailable': designedInFilipino,
-        'authResetExpiresIn': designedInFilipino,
-        'authResetResend': designedInFilipino,
-        'authResetResendIn': designedInFilipino,
-        'authResetMismatch': designedInFilipino,
-        'authResetNewPasswordTitle': designedInFilipino,
-        'authResetNewPasswordSubtitle': designedInFilipino,
-        'authRequestNewCode': designedInFilipino,
-        'authResetSavePassword': designedInFilipino,
-        'authResetNotChangedTitle': designedInFilipino,
-        'authResetLinkExpiredTitle': designedInFilipino,
-        'authResetLinkExpiredBody': designedInFilipino,
-        'authResetNewPasswordLabel': designedInFilipino,
-        'authResetConfirmLabel': designedInFilipino,
-        'authResetMatched': designedInFilipino,
-        'authResetShowPassword': designedInFilipino,
-        'authResetHidePassword': designedInFilipino,
-        'authResetRuleLength': designedInFilipino,
-        'authResetRuleDigit': designedInFilipino,
-        'authResetRuleLetter': designedInFilipino,
-        'authResetFailOffline': designedInFilipino,
-        'authResetFailRateLimited': designedInFilipino,
-        'authResetFailLinkUsed': designedInFilipino,
-        'authResetFailWeak': designedInFilipino,
-        'authResetFailOther': designedInFilipino,
-        'authResetDoneTitle': designedInFilipino,
-        'authResetDoneBody': designedInFilipino,
-        'authResetDoneSecurityTitle': designedInFilipino,
-        'authResetDoneSecurityBody': designedInFilipino,
-        'authResetDoneSignIn': designedInFilipino,
-        'authHoldLeadReady': designedInFilipino,
-        'authHoldLeadLocked': designedInFilipino,
-        'authHoldTitleReady': designedInFilipino,
-        'authHoldTitleLocked': designedInFilipino,
-        'authHoldSubtitleReady': designedInFilipino,
-        'authHoldSubtitleLocked': designedInFilipino,
-        'authHoldWhyHeading': designedInFilipino,
-        'authHoldWhyBody': designedInFilipino,
-        'authHoldSpokenReady': designedInFilipino,
-        'authHoldSpokenWaiting': designedInFilipino,
-        'authHoldClockReady': designedInFilipino,
-        'authHoldClockWaiting': designedInFilipino,
-        'authWizardPersonalTitle': designedInFilipino,
-        'authWizardCodeExpiredTitle': designedInFilipino,
+        // D-237 showed the reset, new-password and too-many-attempts flow and
+        // two account-wizard headings in Filipino on an English phone; since
+        // the 6 Dec 2026 standards round (TV-19) English mode reads English.
+        // The sign-in greeting reads the Taglish "Welcome back!" in both
+        // (TV-18).
+        'authSignInTitle': sameWordInFilipino,
         // D-237. Words Filipino screens print in English: proper and document
         // names, and Taglish a counter sign uses as is. In the review sheet.
         'authPasswordLabel': sameWordInFilipino,
@@ -255,6 +201,37 @@ void main() {
         'homeEmergency': sameWordInFilipino,
         'sharedNoteToneEmergency': sameWordInFilipino,
         'sharedConfigStopIconLabel': sameWordInFilipino,
+        // The 6 Dec 2026 standards round: the Taglish a resident texts, and
+        // the names the owner fixed (Taytay Digital ID, Tulong request,
+        // Reference no.).
+        'fieldBirthDate': standardsRound,
+        'profileFieldBirthDate': standardsRound,
+        'profileFieldOptionalSuffix': standardsRound,
+        'welcomeServicesCredit': standardsRound,
+        'welcomeIdChipDigital': standardsRound,
+        'welcomeIdCredit': standardsRound,
+        'welcomePrivacyCredit': standardsRound,
+        'myRequestsUnnamedProgramme': standardsRound,
+        'myRequestDetailTitle': standardsRound,
+        'myRequestReference': standardsRound,
+        'applyFilePhoto': standardsRound,
+        'applyFailureReference': standardsRound,
+        'applyDoneControlNumber': standardsRound,
+        'myRequestSystemReference': standardsRound,
+        'acctMyTaytayId': standardsRound,
+        'verifBirthdate': standardsRound,
+        'issuanceHistoryByOffice': standardsRound,
+        'issuanceDetailTitle': standardsRound,
+        'issuanceKindPhoto': standardsRound,
+        'issuanceOffice': standardsRound,
+        'digitalIdTitle': standardsRound,
+        'profOfficeRecordBirthDate': standardsRound,
+        'eventsEventTitle': standardsRound,
+        'eventsReference': standardsRound,
+        'eventsConsentOptional': standardsRound,
+        'dirFactPhone': standardsRound,
+        'tulongFactOffice': standardsRound,
+        'sharedBiometricInPersonPhone': standardsRound,
       };
 
       final List<String> untranslated = <String>[

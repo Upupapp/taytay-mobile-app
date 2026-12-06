@@ -1242,7 +1242,7 @@ void _profileLocalisation() {
       // English while the rest of the app translated.
       expect(find.text('Kumpirmado ng Taytay LGU'), findsOneWidget);
       expect(find.text('Buong pangalan'), findsOneWidget);
-      expect(find.text('Petsa ng kapanganakan'), findsOneWidget);
+      expect(find.text('Date of birth'), findsOneWidget);
 
       expect(find.text('Confirmed by Taytay LGU'), findsNothing);
       expect(find.text('Full name'), findsNothing);

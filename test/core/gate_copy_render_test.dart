@@ -150,12 +150,12 @@ void main() {
       expect(find.text('Magkaroon ng iyong Taytay Digital ID'), findsOneWidget);
       expect(
         find.text(
-          'Kailangang kumpirmahin ng Taytay LGU ang iyong pagkakakilanlan '
+          'Kailangang kumpirmahin ng Taytay LGU ang iyong ID '
           'bago mo ito magamit.',
         ),
         findsOneWidget,
       );
-      expect(find.text('I-verify ang aking pagkakakilanlan'), findsOneWidget);
+      expect(find.text('I-verify ang aking ID'), findsOneWidget);
       expect(find.text('Bumalik sa Home'), findsOneWidget);
 
       // And none of the English fallbacks leaked through.
@@ -411,7 +411,7 @@ void main() {
               'not against whether the result looks Filipino.',
         );
       }
-      expect(labels[ServiceCategory.ids], 'Pagkakakilanlan');
+      expect(labels[ServiceCategory.ids], 'Mga ID');
       expect(labels[ServiceCategory.national], 'Mga serbisyong pambansa');
     });
   });
@@ -433,8 +433,8 @@ void main() {
       );
 
       expect(labels, <String>[
-        'Kumuha ng larawan',
-        'Pumili ng larawan',
+        'Kumuha ng photo',
+        'Pumili ng photo',
         'Pumili ng file',
       ]);
       for (final source in DocumentSource.values) {
