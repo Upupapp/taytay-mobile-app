@@ -210,7 +210,7 @@ void main() {
       await _capture(tester, '${out.path}/05-done.png');
 
       await _show(tester, dependencies, const MyIssuanceRequestsScreen());
-      expect(find.text('Ready to claim'), findsWidgets);
+      expect(find.text('Ready for pickup'), findsWidgets);
       await _capture(tester, '${out.path}/06-my-requests.png');
 
       await _show(

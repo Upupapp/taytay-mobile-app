@@ -9,6 +9,7 @@ import '../../../l10n/app_localizations.dart';
 import '../../../shared/widgets/detail_page.dart';
 import '../../../shared/widgets/failure_view.dart';
 import '../../../shared/widgets/loading_skeleton.dart';
+import '../../../shared/widgets/pills.dart';
 import '../../../shared/widgets/settings_list.dart';
 import '../../../shared/widgets/soft_note.dart';
 import '../../../shared/widgets/soft_page.dart';
@@ -171,7 +172,10 @@ class AssistanceRequestRow extends StatelessWidget {
     final String filedLine = filed == null ? '' : s.myRequestsFiled(filed);
     final String? channel = AssistanceCopy.channel(s, request.channel);
     final String? control = AssistanceCopy.controlNumber(s, request);
-    final String status = AssistanceCopy.stage(s, request.stage);
+    final String status = AssistanceCopy.join(<String?>[
+      AssistanceCopy.statusName(s, request.status.known),
+      AssistanceCopy.phrase(s, request.stage),
+    ]);
     final Widget row = ConstrainedBox(
       constraints: const BoxConstraints(minHeight: ComponentSizes.listRow),
       child: Padding(
@@ -236,7 +240,7 @@ class AssistanceRequestRow extends StatelessWidget {
                     ),
                   ],
                   const SizedBox(height: Spacing.sm),
-                  StageLine(stage: request.stage),
+                  StageLine(stage: request.stage, status: request.status.known),
                 ],
               ),
             ),
@@ -282,37 +286,65 @@ class AssistanceRequestRow extends StatelessWidget {
 /// carry the meaning; they wrap rather than truncate, because two of them are
 /// sentences.
 class StageLine extends StatelessWidget {
-  const StageLine({required this.stage, this.large = false, super.key});
+  const StageLine({
+    required this.stage,
+    this.status,
+    this.large = false,
+    super.key,
+  });
 
   final AssistanceStage stage;
+
+  /// The status the pill names, as the console does (TV-08).
+  final AssistanceRequestStatus? status;
 
   /// Body size, for the head of one request.
   final bool large;
 
   @override
   Widget build(BuildContext context) {
+    final AppStrings s = AppStrings.of(context);
     final Color ink = AssistanceCopy.ink(stage);
     final TextStyle base = large
         ? AppTypography.bodyStyle
         : AppTypography.small;
-    return Row(
+    final String? phrase = AssistanceCopy.phrase(s, stage);
+    return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisSize: MainAxisSize.min,
       children: <Widget>[
-        TaytayIcon(
-          icon: AssistanceCopy.icon(stage),
-          semanticLabel: '',
-          excludeSemantics: true,
-          size: IconSizes.sm,
-          color: ink,
+        // The status's English name and the console's colour (TV-08/09/10).
+        StatusPill(
+          key: const Key('my-request-status'),
+          label: AssistanceCopy.statusName(s, status),
+          tone: AssistanceCopy.tone(status),
         ),
-        const SizedBox(width: Spacing.xs),
-        Expanded(
-          child: Text(
-            AssistanceCopy.stage(AppStrings.of(context), stage),
-            key: const Key('my-request-stage'),
-            style: base.copyWith(fontWeight: AppTypography.medium, color: ink),
+        if (phrase != null) ...<Widget>[
+          const SizedBox(height: Spacing.xs),
+          Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: <Widget>[
+              TaytayIcon(
+                icon: AssistanceCopy.icon(stage),
+                semanticLabel: '',
+                excludeSemantics: true,
+                size: IconSizes.sm,
+                color: ink,
+              ),
+              const SizedBox(width: Spacing.xs),
+              Expanded(
+                child: Text(
+                  phrase,
+                  key: const Key('my-request-stage'),
+                  style: base.copyWith(
+                    fontWeight: AppTypography.medium,
+                    color: ink,
+                  ),
+                ),
+              ),
+            ],
           ),
-        ),
+        ],
       ],
     );
   }
@@ -421,7 +453,11 @@ class _Head extends StatelessWidget {
             ),
           ],
           const SizedBox(height: Spacing.md),
-          StageLine(stage: request.stage, large: true),
+          StageLine(
+            stage: request.stage,
+            status: request.status.known,
+            large: true,
+          ),
         ],
       ),
     );

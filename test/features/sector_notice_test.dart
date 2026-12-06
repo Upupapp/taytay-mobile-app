@@ -231,7 +231,7 @@ void main() {
 
       expect(_location(tester), '/my-requests/$_assistanceId');
       // Read from the list, never from the notice.
-      expect(find.text('Payout scheduled'), findsOneWidget);
+      expect(find.text('Scheduled'), findsOneWidget);
       expect(
         find.text('Some requests are discussed only in person at the MSWDO.'),
         findsOneWidget,

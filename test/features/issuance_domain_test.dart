@@ -64,16 +64,16 @@ void main() {
       }
     });
 
-    test('the labels a resident reads', () {
-      expect(
-        issuanceStatusLabel(IssuanceStatus.needsInfo),
-        'Needs more from you',
-      );
+    test('the labels a resident reads: the console's English names', () {
+      // TV-08/TV-10: status names stay English; needs-info is Returned
+      // (TD-24); "Claimed" never names a status.
+      expect(issuanceStatusLabel(IssuanceStatus.needsInfo), 'Returned');
       expect(
         issuanceStatusLabel(IssuanceStatus.readyForPickup),
-        'Ready to claim',
+        'Ready for pickup',
       );
-      expect(issuanceStatusLabel(IssuanceStatus.rejected), 'Not issued');
+      expect(issuanceStatusLabel(IssuanceStatus.released), 'Released');
+      expect(issuanceStatusLabel(IssuanceStatus.rejected), 'Rejected');
     });
 
     test(

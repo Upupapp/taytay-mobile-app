@@ -4,6 +4,7 @@ import '../../../core/design/design_tokens.dart';
 import '../../../core/design/taytay_icons.dart';
 import '../../../core/time/manila_time.dart';
 import '../../../l10n/app_localizations.dart';
+import '../../../shared/widgets/pills.dart';
 import '../../issuance/domain/issuance_terms.dart';
 import '../domain/own_assistance_request.dart';
 
@@ -27,6 +28,52 @@ abstract final class AssistanceCopy {
     AssistanceStage.updated => s.assistanceStageUpdated,
   };
 
+  /// The status's English name, as the console shows it (TV-08, TV-10:
+  /// status names stay English in both languages).
+  static String statusName(AppStrings s, AssistanceRequestStatus? status) =>
+      switch (status) {
+        AssistanceRequestStatus.submitted => s.statusSubmitted,
+        AssistanceRequestStatus.intakeReview => s.statusIntakeReview,
+        AssistanceRequestStatus.returned => s.statusReturned,
+        AssistanceRequestStatus.assessment => s.statusAssessment,
+        AssistanceRequestStatus.endorsed => s.statusEndorsed,
+        AssistanceRequestStatus.approved => s.statusApproved,
+        AssistanceRequestStatus.rejected => s.statusRejected,
+        AssistanceRequestStatus.scheduled => s.statusScheduled,
+        AssistanceRequestStatus.released => s.statusReleased,
+        AssistanceRequestStatus.completed => s.statusCompleted,
+        AssistanceRequestStatus.cancelled => s.statusCancelled,
+        AssistanceRequestStatus.expired => s.statusExpired,
+        null => s.statusUpdated,
+      };
+
+  /// The console's tone for the status (TV-09).
+  static PillTone tone(AssistanceRequestStatus? status) => switch (status) {
+    AssistanceRequestStatus.submitted ||
+    AssistanceRequestStatus.scheduled => PillTone.blue,
+    AssistanceRequestStatus.intakeReview ||
+    AssistanceRequestStatus.assessment ||
+    AssistanceRequestStatus.endorsed => PillTone.purple,
+    AssistanceRequestStatus.returned => PillTone.gold,
+    AssistanceRequestStatus.approved ||
+    AssistanceRequestStatus.released ||
+    AssistanceRequestStatus.completed => PillTone.green,
+    AssistanceRequestStatus.rejected => PillTone.red,
+    AssistanceRequestStatus.cancelled ||
+    AssistanceRequestStatus.expired ||
+    null => PillTone.neutral,
+  };
+
+  /// What the resident is to do or know beside the status name: only for a
+  /// stage whose words say more than the name does.
+  static String? phrase(AppStrings s, AssistanceStage stage) =>
+      switch (stage) {
+        AssistanceStage.needsMore ||
+        AssistanceStage.documentsSent ||
+        AssistanceStage.notApproved => AssistanceCopy.stage(s, stage),
+        _ => null,
+      };
+
   static IconData icon(AssistanceStage stage) => switch (stage) {
     AssistanceStage.received => TaytayIcons.inbox,
     AssistanceStage.beingAssessed => TaytayIcons.hourglass,
@@ -43,13 +90,12 @@ abstract final class AssistanceCopy {
 
   static Color ink(AssistanceStage stage) => switch (stage) {
     AssistanceStage.received ||
-    AssistanceStage.beingAssessed ||
-    AssistanceStage.documentsSent ||
-    AssistanceStage.updated => BrandColors.blue,
-    AssistanceStage.approved ||
     AssistanceStage.payoutScheduled ||
-    AssistanceStage.released => BrandColors.green,
-    AssistanceStage.needsMore => BrandColors.goldInk,
+    AssistanceStage.updated => BrandColors.blue,
+    AssistanceStage.beingAssessed => BrandColors.purple,
+    AssistanceStage.approved || AssistanceStage.released => BrandColors.green,
+    AssistanceStage.needsMore ||
+    AssistanceStage.documentsSent => BrandColors.goldInk,
     AssistanceStage.notApproved => BrandColors.redInk,
     AssistanceStage.cancelled || AssistanceStage.expired => BrandColors.muted,
   };

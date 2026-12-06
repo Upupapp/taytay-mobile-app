@@ -764,8 +764,11 @@ void main() {
         ),
         findsOneWidget,
       );
-      expect(find.text('Being assessed'), findsOneWidget);
-      expect(find.text('Status: updated'), findsOneWidget);
+      // The console's status names on the pills (TV-08), the phrase under
+      // a returned one.
+      expect(find.text('Returned'), findsOneWidget);
+      expect(find.text('Endorsed'), findsOneWidget);
+      expect(find.text('Updated'), findsOneWidget);
       expect(find.text(_inPerson), findsOneWidget);
       // No amount, venue or reason on a row.
       expect(find.textContaining('₱'), findsNothing);
@@ -896,7 +899,7 @@ void main() {
           ]),
         ),
       );
-      expect(find.text('Payout scheduled'), findsOneWidget);
+      expect(find.text('Scheduled'), findsOneWidget);
       expect(find.text('₱5,000.00'), findsOneWidget);
       expect(find.text('Nov 20, 2026'), findsOneWidget);
       expect(find.text('Sample venue, Taytay'), findsOneWidget);
@@ -923,7 +926,7 @@ void main() {
           ]),
         ),
       );
-      expect(find.text('Released'), findsOneWidget);
+      expect(find.text('Completed'), findsOneWidget);
       expect(find.text('₱1,250.50'), findsOneWidget);
       expect(find.text('Released on'), findsOneWidget);
       expect(find.text('Nov 21, 2026'), findsOneWidget);
@@ -976,7 +979,7 @@ void main() {
           _page(<Object?>[_row('ar-1', status: 'assessment')]),
         ),
       );
-      expect(find.text('Being assessed'), findsOneWidget);
+      expect(find.text('Assessment'), findsOneWidget);
       expect(find.text('Approved amount'), findsNothing);
       expect(find.text('Payout date'), findsNothing);
       expect(find.textContaining('₱'), findsNothing);

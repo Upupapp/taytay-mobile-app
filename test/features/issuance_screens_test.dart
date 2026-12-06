@@ -462,8 +462,8 @@ void main() {
         find.text('DR-2026-000118 · Municipal Civil Registrar'),
         findsOneWidget,
       );
-      expect(find.text('Ready to claim'), findsOneWidget);
-      expect(find.text('Needs more from you'), findsOneWidget);
+      expect(find.text('Ready for pickup'), findsOneWidget);
+      expect(find.text('Returned'), findsOneWidget);
       expect(find.textContaining('school enrolment'), findsNothing);
     });
 
@@ -477,7 +477,7 @@ void main() {
         expect(find.text('The office started reviewing it'), findsOneWidget);
         expect(find.text('The office asked for more'), findsOneWidget);
         expect(find.text('FROM THE OFFICE'), findsOneWidget);
-        expect(find.text('Ready to claim'), findsOneWidget);
+        expect(find.text('Ready for pickup'), findsOneWidget);
         expect(find.byKey(const Key('issuance-cancel')), findsOneWidget);
 
         // Nothing to send yet: the server needs a note or a file.
@@ -490,7 +490,7 @@ void main() {
         );
         await _tap(tester, find.byKey(const Key('issuance-resubmit-send')));
 
-        expect(find.text('Being reviewed'), findsOneWidget);
+        expect(find.text('Under review'), findsOneWidget);
         expect(find.text('You sent what the office asked for'), findsOneWidget);
         expect(find.byKey(const Key('issuance-resubmit-send')), findsNothing);
       },
@@ -501,7 +501,7 @@ void main() {
 
       expect(find.byKey(const Key('issuance-claim-details')), findsOneWidget);
       expect(find.textContaining('Civil Registry window'), findsWidgets);
-      expect(find.text('Claimed at the office'), findsOneWidget);
+      expect(find.text('Released at the office'), findsOneWidget);
       expect(find.byKey(const Key('issuance-cancel')), findsNothing);
     });
 

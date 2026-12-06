@@ -84,13 +84,15 @@ EdgeInsets issuanceListPadding(BuildContext context) => EdgeInsets.fromLTRB(
   Spacing.xl + MediaQuery.paddingOf(context).bottom,
 );
 
-/// The colour a status pill carries. The words on it are always the label, so
-/// colour is never the only signal.
+/// The colour a status pill carries: the console's tone for the status
+/// (TV-09). The words on it are always the label, so colour is never the only
+/// signal.
 PillTone issuanceStatusTone(IssuanceStatus? status) => switch (status) {
-  IssuanceStatus.submitted || IssuanceStatus.underReview => PillTone.blue,
+  IssuanceStatus.submitted => PillTone.blue,
+  IssuanceStatus.underReview => PillTone.purple,
   IssuanceStatus.needsInfo => PillTone.gold,
   IssuanceStatus.approved => PillTone.green,
-  IssuanceStatus.readyForPickup => PillTone.gold,
+  IssuanceStatus.readyForPickup => PillTone.green,
   IssuanceStatus.released => PillTone.green,
   IssuanceStatus.rejected => PillTone.red,
   IssuanceStatus.cancelled || null => PillTone.neutral,

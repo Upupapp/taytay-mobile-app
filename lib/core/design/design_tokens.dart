@@ -72,6 +72,13 @@ abstract final class BrandColors {
   /// Green tint behind green pills and notes.
   static const Color green50 = Color(0xFFE4F4EA);
 
+  /// Purple: the console's "in progress" status tone (intake review,
+  /// assessment, under review), so a status has one colour on both (TV-09).
+  static const Color purple = Color(0xFF6B3FA0);
+
+  /// Purple tint behind purple pills.
+  static const Color purple50 = Color(0xFFEFE7FB);
+
   /// Soft blue: the soft secondary button and quiet chips.
   static const Color blue50 = Color(0xFFECF1FC);
 

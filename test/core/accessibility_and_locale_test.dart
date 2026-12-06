@@ -121,6 +121,9 @@ void main() {
       const String standardsRound =
           'Everyday Taglish uses the English word as is (6 Dec 2026 standards '
           'round: TV-12, TV-15, TV-16, TV-18, TV-22).';
+      const String statusName =
+          'A status name stays English in both languages, as the console '
+          'shows it (owner rule; TV-08, TV-10, TD-24).';
       const String sameWordInFilipino =
           'The word a Filipino screen uses as it is: a name, a document title '
           'or Taglish (D-237). A native reviewer may still gloss it.';
@@ -222,6 +225,38 @@ void main() {
         'verifBirthdate': standardsRound,
         'issuanceHistoryByOffice': standardsRound,
         'issuanceDetailTitle': standardsRound,
+        'assistanceStageCancelled': statusName,
+        'issuanceStatusSubmitted': statusName,
+        'issuanceStatusUnderReview': statusName,
+        'issuanceStatusNeedsInfo': statusName,
+        'issuanceStatusApproved': statusName,
+        'issuanceStatusReadyForPickup': statusName,
+        'issuanceStatusReleased': statusName,
+        'issuanceStatusRejected': statusName,
+        'issuanceStatusUpdated': statusName,
+        'sectorsRecorded': statusName,
+        'sectorsBeingChecked': statusName,
+        'sectorsReturned': statusName,
+        'statusSubmitted': statusName,
+        'statusIntakeReview': statusName,
+        'statusReturned': statusName,
+        'statusAssessment': statusName,
+        'statusEndorsed': statusName,
+        'statusApproved': statusName,
+        'statusRejected': statusName,
+        'statusScheduled': statusName,
+        'statusReleased': statusName,
+        'statusCompleted': statusName,
+        'statusCancelled': statusName,
+        'statusExpired': statusName,
+        'statusUpdated': statusName,
+        'nameMiddleOptional': standardsRound,
+        'nameSuffixLabel': standardsRound,
+        'nameSuffixPickTitle': standardsRound,
+        'householdRelationHead': standardsRound,
+        'noticeRecordSex': standardsRound,
+        'noticeRecordBirthDate': standardsRound,
+        'noticeRecordBarangay': standardsRound,
         'issuanceKindPhoto': standardsRound,
         'issuanceOffice': standardsRound,
         'digitalIdTitle': standardsRound,

@@ -37,13 +37,13 @@ enum IssuanceActor { resident, office, unknown }
 /// `issuanceStatusText`. `null` is a status this build does not know: a
 /// newer server, which must never crash a released app (Article 8).
 String issuanceStatusLabel(IssuanceStatus? status) => switch (status) {
-  IssuanceStatus.submitted => 'Sent to the office',
-  IssuanceStatus.underReview => 'Being reviewed',
-  IssuanceStatus.needsInfo => 'Needs more from you',
-  IssuanceStatus.approved => 'Approved, being prepared',
-  IssuanceStatus.readyForPickup => 'Ready to claim',
-  IssuanceStatus.released => 'Claimed',
-  IssuanceStatus.rejected => 'Not issued',
+  IssuanceStatus.submitted => 'Submitted',
+  IssuanceStatus.underReview => 'Under review',
+  IssuanceStatus.needsInfo => 'Returned',
+  IssuanceStatus.approved => 'Approved',
+  IssuanceStatus.readyForPickup => 'Ready for pickup',
+  IssuanceStatus.released => 'Released',
+  IssuanceStatus.rejected => 'Rejected',
   IssuanceStatus.cancelled => 'Cancelled',
   null => 'Updated',
 };
@@ -132,7 +132,7 @@ String issuanceHistoryLine({
   IssuanceHistoryMove.askedForMore => 'The office asked for more',
   IssuanceHistoryMove.approved => 'The office approved it',
   IssuanceHistoryMove.refused => 'The office could not issue it',
-  IssuanceHistoryMove.ready => 'Ready to claim',
+  IssuanceHistoryMove.ready => 'Ready for pickup',
   IssuanceHistoryMove.released => 'The office released the document',
   IssuanceHistoryMove.submitted => 'Sent to the office',
   IssuanceHistoryMove.updated => 'The request was updated',

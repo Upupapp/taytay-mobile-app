@@ -41,7 +41,7 @@ abstract final class SectorsCopy {
   static const String failedTitle = 'Your sectors did not load';
 
   static const String recorded = 'Recorded';
-  static const String beingChecked = 'Being checked';
+  static const String beingChecked = 'Waiting';
   static const String returned = 'Returned';
   static const String lapsed = 'ID expired';
 

@@ -172,9 +172,10 @@ class _Yours extends StatelessWidget {
               sector: application.sector,
               detail: words.returnedDetail(application.reason),
               status: words.returned,
-              tone: PillTone.red,
-              tile: BrandColors.red50,
-              ink: BrandColors.redInk,
+              // The console's tone for Returned (TV-09).
+              tone: PillTone.gold,
+              tile: BrandColors.gold50,
+              ink: BrandColors.goldInk,
               onTap: onApply == null ? null : () => onApply(application.sector),
             )
           else

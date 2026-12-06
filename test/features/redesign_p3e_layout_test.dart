@@ -160,7 +160,7 @@ void main() {
         dependencies,
         () => const MyIssuanceRequestsScreen(),
       );
-      expect(find.text('Ready to claim'), findsOneWidget);
+      expect(find.text('Ready for pickup'), findsOneWidget);
       for (final String id in <String>[
         'dr-sample-needs-info',
         'dr-sample-ready',

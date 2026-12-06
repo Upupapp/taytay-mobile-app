@@ -92,10 +92,16 @@ class SoftChoiceChip extends StatelessWidget {
   }
 }
 
-/// The colour family of a [StatusPill].
+/// The colour family of a [StatusPill]: the console's status tones, so one
+/// status has one colour in the console and in the app (TV-09). blue = info,
+/// purple = progress, green = success, gold = warning, red = danger,
+/// neutral = neutral.
 enum PillTone {
-  /// In progress, or information.
+  /// Information: submitted, scheduled.
   blue,
+
+  /// Being worked on by the office: intake review, assessment, under review.
+  purple,
 
   /// Done, held, approved.
   green,
@@ -122,6 +128,7 @@ class StatusPill extends StatelessWidget {
   Widget build(BuildContext context) {
     final (Color fill, Color ink) = switch (tone) {
       PillTone.blue => (BrandColors.blue50, BrandColors.blue),
+      PillTone.purple => (BrandColors.purple50, BrandColors.purple),
       PillTone.green => (BrandColors.green50, BrandColors.green),
       PillTone.gold => (BrandColors.gold50, BrandColors.goldInk),
       PillTone.red => (BrandColors.red50, BrandColors.redInk),
