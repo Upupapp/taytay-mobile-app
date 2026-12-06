@@ -228,11 +228,11 @@ void main() {
       tester,
       out,
       frame,
-      find.text('Maligayang pagbabalik!'),
+      find.text('Welcome back!'),
     );
     frame = await _hold(tester, out, frame, 24);
     await tester.tap(find.text('Create an account'));
-    frame = await _until(tester, out, frame, find.text('Tungkol sa iyo'));
+    frame = await _until(tester, out, frame, find.text('About you'));
     frame = await _hold(tester, out, frame, 24);
     expect(frame, greaterThan(40));
   });

@@ -175,7 +175,7 @@ void main() {
         locale: AppLocales.filipino,
       );
 
-      expect(find.text('Maligayang pagbabalik!'), findsOneWidget);
+      expect(find.text('Welcome back!'), findsOneWidget);
       expect(
         find.text(lookupAppStrings(AppLocales.filipino).gateSheetCreateAccount),
         findsOneWidget,

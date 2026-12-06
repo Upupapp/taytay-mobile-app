@@ -666,7 +666,7 @@ void main() {
       final booted = await bootHousehold(tester, level: AccessLevel.guest);
 
       expect(booted.household.loadCalls, 0);
-      expect(find.text('Maligayang pagbabalik!'), findsOneWidget);
+      expect(find.text('Welcome back!'), findsOneWidget);
     });
 
     testWidgets('an unverified resident reads nothing and is sent to verify', (

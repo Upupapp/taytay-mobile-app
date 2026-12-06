@@ -297,7 +297,7 @@ void main() {
     ) async {
       await boot(tester, initialLocation: '/my-requests/r-1');
 
-      expect(find.text('Maligayang pagbabalik!'), findsOneWidget);
+      expect(find.text('Welcome back!'), findsOneWidget);
       expect(find.text('Request status'), findsNothing);
     });
 

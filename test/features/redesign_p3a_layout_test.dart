@@ -215,7 +215,7 @@ void main() {
       );
       expect(find.byType(SuccessScreen), findsOneWidget);
       expect(find.byType(TaytayBackButton), findsOneWidget);
-      expect(find.text('Mag-sign in'), findsOneWidget);
+      expect(find.text('Sign in'), findsOneWidget);
     });
   });
 

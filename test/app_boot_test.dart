@@ -196,7 +196,7 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      expect(find.text('Maligayang pagbabalik!'), findsOneWidget);
+      expect(find.text('Welcome back!'), findsOneWidget);
       expect(find.text('Email or mobile number'), findsOneWidget);
     });
 
@@ -294,7 +294,7 @@ void main() {
       // requires authentication, so signing out cannot leave the resident on it.
       expect(dependencies.session.accessLevel, AccessLevel.guest);
       expect(find.text('Sign out'), findsNothing);
-      expect(find.text('Maligayang pagbabalik!'), findsOneWidget);
+      expect(find.text('Welcome back!'), findsOneWidget);
     });
 
     testWidgets('an expired session moves the resident off and explains why', (

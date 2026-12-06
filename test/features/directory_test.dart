@@ -875,7 +875,7 @@ void main() {
         '/programs/pwd-assistance',
       );
       expect(find.text('PWD Assistance'), findsWidgets);
-      expect(find.text('Maligayang pagbabalik!'), findsNothing);
+      expect(find.text('Welcome back!'), findsNothing);
       expect(find.text('Apply for this service'), findsNothing);
     });
 
@@ -913,7 +913,7 @@ void main() {
     testWidgets('a guest sees the social services list', (tester) async {
       await bootDirectory(tester, location: '/programs');
 
-      expect(find.text('Maligayang pagbabalik!'), findsNothing);
+      expect(find.text('Welcome back!'), findsNothing);
       expect(find.text('PWD Assistance'), findsOneWidget);
       expect(find.textContaining('How to apply'), findsNothing);
       expect(find.text('Apply'), findsNothing);
@@ -922,7 +922,7 @@ void main() {
     testWidgets('a guest deep-linking to a service reaches it', (tester) async {
       await bootDirectory(tester, location: '/programs/aics');
 
-      expect(find.text('Maligayang pagbabalik!'), findsNothing);
+      expect(find.text('Welcome back!'), findsNothing);
       expect(find.text('Who can avail'), findsOneWidget);
       expect(find.textContaining('How to apply'), findsNothing);
     });

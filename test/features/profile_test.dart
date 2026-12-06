@@ -920,7 +920,7 @@ void main() {
       final booted = await bootProfile(tester, location: '/profile/contact');
 
       // The route is authenticated, so the guard moves them to sign-in.
-      expect(find.text('Maligayang pagbabalik!'), findsOneWidget);
+      expect(find.text('Welcome back!'), findsOneWidget);
       expect(booted.profile.updates, isEmpty);
     });
 

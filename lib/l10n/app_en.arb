@@ -2044,15 +2044,15 @@
   "@authLockExplainUnavailable": {
     "description": "App lock screen: the device could not show its unlock prompt."
   },
-  "authSignInTitle": "Maligayang pagbabalik!",
+  "authSignInTitle": "Welcome back!",
   "@authSignInTitle": {
-    "description": "Sign-in: the wave header's greeting. The design writes it in Filipino in both languages, like the welcome titles."
+    "description": "Sign-in: the wave header's greeting. The design wrote it in Filipino for both languages; since the 6 Dec 2026 standards round English mode shows English (the welcome titles stay Filipino in both)."
   },
   "authSignInSubtitle": "Sign in to your Taytay resident account.",
   "@authSignInSubtitle": {
     "description": "Sign-in: line under the greeting."
   },
-  "authSignInNewHere": "Bago rito?",
+  "authSignInNewHere": "New here?",
   "@authSignInNewHere": {
     "description": "Sign-in: words before the Create an account link."
   },
@@ -2129,11 +2129,11 @@
   "@authYourEmail": {
     "description": "Stands in for the address when the screen does not have it, inside a sentence ('We sent a code to your email')."
   },
-  "authResetCodeTitle": "Ilagay ang 6-digit na code",
+  "authResetCodeTitle": "Enter the 6-digit code",
   "@authResetCodeTitle": {
     "description": "Reset code (02-02b): page title."
   },
-  "authResetCodeSubtitle": "Nagpadala kami ng code sa {email}.",
+  "authResetCodeSubtitle": "We sent a code to {email}.",
   "@authResetCodeSubtitle": {
     "description": "Reset code: where the code went.",
     "placeholders": {
@@ -2142,27 +2142,27 @@
       }
     }
   },
-  "authResetSendNewCode": "Magpadala ng bagong code",
+  "authResetSendNewCode": "Send a new code",
   "@authResetSendNewCode": {
     "description": "Reset code: button once the code expired."
   },
-  "authResetVerifyCode": "I-verify ang code",
+  "authResetVerifyCode": "Verify code",
   "@authResetVerifyCode": {
     "description": "Reset code: main button."
   },
-  "authResetCodeRules": "Valid ang code nang 10 minuto. May 5 subok ka bawat code.",
+  "authResetCodeRules": "The code is valid for 10 minutes. You have 5 tries per code.",
   "@authResetCodeRules": {
     "description": "Reset code: how long a code lasts and how many tries it allows."
   },
-  "authResetBackToSignIn": "Bumalik sa sign in",
+  "authResetBackToSignIn": "Back to sign in",
   "@authResetBackToSignIn": {
     "description": "Reset flow and too-many-attempts: link back to sign-in."
   },
-  "authResetWrongTitle": "Mali ang code. ",
+  "authResetWrongTitle": "Wrong code. ",
   "@authResetWrongTitle": {
     "description": "Reset code: bold start of the wrong-code note; keep the trailing space."
   },
-  "authResetAttemptsLeft": "{remaining} sa {total} subok na lang ang natitira.",
+  "authResetAttemptsLeft": "{remaining} of {total} tries left.",
   "@authResetAttemptsLeft": {
     "description": "Reset code: tries left on this code.",
     "placeholders": {
@@ -2174,7 +2174,7 @@
       }
     }
   },
-  "authResetAttemptsPerCode": "May {total} subok ka bawat code.",
+  "authResetAttemptsPerCode": "You have {total} tries per code.",
   "@authResetAttemptsPerCode": {
     "description": "Reset code: tries per code when the server named no count.",
     "placeholders": {
@@ -2183,11 +2183,11 @@
       }
     }
   },
-  "authResetExpiredTitle": "Nag-expire na ang code. ",
+  "authResetExpiredTitle": "The code has expired. ",
   "@authResetExpiredTitle": {
     "description": "Reset code: bold start of the expired note; keep the trailing space."
   },
-  "authResetExpiredBody": "Magpadala ng bago. May {count} subok ka ulit.",
+  "authResetExpiredBody": "Send a new one. You will have {count} tries on it.",
   "@authResetExpiredBody": {
     "description": "Reset code: send a new code; tries on it.",
     "placeholders": {
@@ -2196,45 +2196,45 @@
       }
     }
   },
-  "authResetUnavailableTitle": "Subukang muli. ",
+  "authResetUnavailableTitle": "Try again. ",
   "@authResetUnavailableTitle": {
     "description": "Reset code: bold start of the service-unavailable note; keep the trailing space."
   },
-  "authCodeServiceUnavailable": "Hindi available ang serbisyo ngayon. Subukang muli.",
+  "authCodeServiceUnavailable": "The service is not available right now. Try again.",
   "@authCodeServiceUnavailable": {
     "description": "Reset code and too-many-attempts: the code service is down. Same words as CodeAttemptView.unavailableCopy."
   },
-  "authResetExpiresIn": "Mag-e-expire sa {time}",
+  "authResetExpiresIn": "Expires in {time}",
   "@authResetExpiresIn": {
-    "description": "Reset code: countdown chip, e.g. 'Mag-e-expire sa 8:42'.",
+    "description": "Reset code: countdown chip, e.g. 'Expires in 8:42'.",
     "placeholders": {
       "time": {
         "type": "String"
       }
     }
   },
-  "authResetResend": "Ipadala muli",
+  "authResetResend": "Resend",
   "@authResetResend": {
     "description": "Reset code: resend button when it works."
   },
-  "authResetResendIn": "Ipadala muli sa {time}",
+  "authResetResendIn": "Resend in {time}",
   "@authResetResendIn": {
-    "description": "Reset code: resend button while waiting, e.g. 'Ipadala muli sa 0:42'.",
+    "description": "Reset code: resend button while waiting, e.g. 'Resend in 0:42'.",
     "placeholders": {
       "time": {
         "type": "String"
       }
     }
   },
-  "authResetMismatch": "Hindi tugma ang password. Pakiulit.",
+  "authResetMismatch": "The passwords do not match. Type it again.",
   "@authResetMismatch": {
     "description": "New password: the two passwords differ."
   },
-  "authResetNewPasswordTitle": "Gumawa ng bagong password",
+  "authResetNewPasswordTitle": "Create a new password",
   "@authResetNewPasswordTitle": {
     "description": "New password (02-12): page title."
   },
-  "authResetNewPasswordSubtitle": "Para sa {email}. Gamitin ito sa susunod mong pag-sign in.",
+  "authResetNewPasswordSubtitle": "For {email}. Use it the next time you sign in.",
   "@authResetNewPasswordSubtitle": {
     "description": "New password: whose password, and when it is used.",
     "placeholders": {
@@ -2243,55 +2243,55 @@
       }
     }
   },
-  "authRequestNewCode": "Humingi ng bagong code",
+  "authRequestNewCode": "Ask for a new code",
   "@authRequestNewCode": {
     "description": "New password (link expired) and too-many-attempts: ask for a new code."
   },
-  "authResetSavePassword": "I-save ang password",
+  "authResetSavePassword": "Save password",
   "@authResetSavePassword": {
     "description": "New password: main button."
   },
-  "authResetNotChangedTitle": "Hindi pa napalitan ang password. ",
+  "authResetNotChangedTitle": "The password was not changed. ",
   "@authResetNotChangedTitle": {
     "description": "New password: bold start of the save-failure note; keep the trailing space."
   },
-  "authResetLinkExpiredTitle": "Nag-expire na ang reset link mo. ",
+  "authResetLinkExpiredTitle": "Your reset link has expired. ",
   "@authResetLinkExpiredTitle": {
     "description": "New password (02-12b): bold start of the expired note; keep the trailing space."
   },
-  "authResetLinkExpiredBody": "Valid lang ito nang 15 minuto. Humingi ng bagong code para makapagpatuloy.",
+  "authResetLinkExpiredBody": "It is valid for 15 minutes only. Ask for a new code to continue.",
   "@authResetLinkExpiredBody": {
     "description": "New password (02-12b): the reset link lasts 15 minutes."
   },
-  "authResetNewPasswordLabel": "Bagong password *",
+  "authResetNewPasswordLabel": "New password *",
   "@authResetNewPasswordLabel": {
     "description": "New password: first field label (the star marks it required)."
   },
-  "authResetConfirmLabel": "Ulitin ang bagong password *",
+  "authResetConfirmLabel": "Repeat the new password *",
   "@authResetConfirmLabel": {
     "description": "New password: second field label."
   },
-  "authResetMatched": "Tugma ang password",
+  "authResetMatched": "Passwords match",
   "@authResetMatched": {
     "description": "New password: the two passwords match."
   },
-  "authResetShowPassword": "Ipakita",
+  "authResetShowPassword": "Show",
   "@authResetShowPassword": {
     "description": "New password: button that shows the password."
   },
-  "authResetHidePassword": "Itago",
+  "authResetHidePassword": "Hide",
   "@authResetHidePassword": {
     "description": "New password: button that hides the password."
   },
-  "authResetRuleLength": "Hindi bababa sa 8 character",
+  "authResetRuleLength": "At least 8 characters",
   "@authResetRuleLength": {
     "description": "New password: rule chip, at least 8 characters."
   },
-  "authResetRuleDigit": "May numero",
+  "authResetRuleDigit": "Has a number",
   "@authResetRuleDigit": {
     "description": "New password: rule chip, has a number."
   },
-  "authResetRuleLetter": "May letra",
+  "authResetRuleLetter": "Has a letter",
   "@authResetRuleLetter": {
     "description": "New password: rule chip, has a letter."
   },
@@ -2313,83 +2313,83 @@
       }
     }
   },
-  "authResetFailOffline": "Walang koneksyon. Ikonekta ang telepono at subukang muli.",
+  "authResetFailOffline": "No connection. Connect the phone and try again.",
   "@authResetFailOffline": {
     "description": "New password save failed: no connection."
   },
-  "authResetFailRateLimited": "Masyadong maraming subok. Maghintay nang ilang minuto bago subukang muli.",
+  "authResetFailRateLimited": "Too many tries. Wait a few minutes before trying again.",
   "@authResetFailRateLimited": {
     "description": "New password save failed: rate limited."
   },
-  "authResetFailLinkUsed": "Hindi na magagamit ang reset link na ito. Humingi ng bagong code.",
+  "authResetFailLinkUsed": "This reset link can no longer be used. Ask for a new code.",
   "@authResetFailLinkUsed": {
     "description": "New password save failed: the reset token is no longer valid."
   },
-  "authResetFailWeak": "Kailangan ng password na may 8 o higit pang titik, may letra at numero.",
+  "authResetFailWeak": "The password needs 8 or more characters, with a letter and a number.",
   "@authResetFailWeak": {
     "description": "New password save failed: the password is too weak."
   },
-  "authResetFailOther": "Hindi ito natapos ngayon. Subukang muli mamaya.",
+  "authResetFailOther": "This could not be finished now. Try again later.",
   "@authResetFailOther": {
     "description": "New password save failed: any other reason."
   },
-  "authResetDoneTitle": "Na-update na ang password mo",
+  "authResetDoneTitle": "Your password is updated",
   "@authResetDoneTitle": {
     "description": "Password updated (02-13): title."
   },
-  "authResetDoneBody": "Gamitin ang bagong password sa susunod mong pag-sign in sa Taytay LGUIDS.",
+  "authResetDoneBody": "Use the new password the next time you sign in to Taytay Social Welfare.",
   "@authResetDoneBody": {
     "description": "Password updated: what next."
   },
-  "authResetDoneSecurityTitle": "Para sa iyong seguridad. ",
+  "authResetDoneSecurityTitle": "For your security. ",
   "@authResetDoneSecurityTitle": {
     "description": "Password updated: bold start of the security note; keep the trailing space."
   },
-  "authResetDoneSecurityBody": "Kung hindi ikaw ang nagpalit ng password, tumawag sa Municipal Hall o pumunta sa MSWDO.",
+  "authResetDoneSecurityBody": "If you did not change the password, call the Municipal Hall or go to the MSWDO.",
   "@authResetDoneSecurityBody": {
     "description": "Password updated: what to do if the resident did not change it."
   },
-  "authResetDoneSignIn": "Mag-sign in",
+  "authResetDoneSignIn": "Sign in",
   "@authResetDoneSignIn": {
     "description": "Password updated: main button."
   },
-  "authHoldLeadReady": "Puwede ka nang humingi ng bagong code. Ipapadala namin ito sa ",
+  "authHoldLeadReady": "You can now ask for a new code. We will send it to ",
   "@authHoldLeadReady": {
     "description": "Too many attempts (02-14b): sentence start; the email follows in bold, then a full stop. Keep the trailing space."
   },
-  "authHoldLeadLocked": "Para protektahan ang account mo, pansamantala naming itinigil ang pagpapadala at pag-verify ng code para sa ",
+  "authHoldLeadLocked": "To protect your account, we have paused sending and checking codes for ",
   "@authHoldLeadLocked": {
     "description": "Too many attempts (02-14): sentence start; the email follows in bold, then a full stop. Keep the trailing space."
   },
-  "authHoldTitleReady": "Subukan ulit ngayon",
+  "authHoldTitleReady": "Try again now",
   "@authHoldTitleReady": {
     "description": "Too many attempts: title once the hold is over."
   },
-  "authHoldTitleLocked": "Masyadong maraming subok",
+  "authHoldTitleLocked": "Too many tries",
   "@authHoldTitleLocked": {
     "description": "Too many attempts: title while held."
   },
-  "authHoldSubtitleReady": "Puwede na ulit",
+  "authHoldSubtitleReady": "You can try again",
   "@authHoldSubtitleReady": {
     "description": "Too many attempts: line under the title once the hold is over."
   },
-  "authHoldSubtitleLocked": "Pansamantalang naka-lock",
+  "authHoldSubtitleLocked": "Locked for now",
   "@authHoldSubtitleLocked": {
     "description": "Too many attempts: line under the title while held."
   },
-  "authHoldWhyHeading": "Bakit ito nangyari?",
+  "authHoldWhyHeading": "Why did this happen?",
   "@authHoldWhyHeading": {
     "description": "Too many attempts: note heading."
   },
-  "authHoldWhyBody": "Masyadong maraming maling code o hiling ng bagong code sa maikling oras. Hindi mo kailangang gumawa ng bagong account.",
+  "authHoldWhyBody": "Too many wrong codes or requests for a new code in a short time. You do not need to make a new account.",
   "@authHoldWhyBody": {
     "description": "Too many attempts: why the hold happened."
   },
-  "authHoldSpokenReady": "Tapos na ang paghihintay. 00:00",
+  "authHoldSpokenReady": "The wait is over. 00:00",
   "@authHoldSpokenReady": {
     "description": "Too many attempts: screen-reader sentence once the wait is over."
   },
-  "authHoldSpokenWaiting": "Subukang muli sa {time}",
+  "authHoldSpokenWaiting": "Try again in {time}",
   "@authHoldSpokenWaiting": {
     "description": "Too many attempts: screen-reader sentence with the time left, e.g. 14:32.",
     "placeholders": {
@@ -2398,11 +2398,11 @@
       }
     }
   },
-  "authHoldClockReady": "Tapos na ang paghihintay",
+  "authHoldClockReady": "The wait is over",
   "@authHoldClockReady": {
     "description": "Too many attempts: label over the clock once the wait is over."
   },
-  "authHoldClockWaiting": "Subukang muli sa",
+  "authHoldClockWaiting": "Try again in",
   "@authHoldClockWaiting": {
     "description": "Too many attempts: label over the countdown (the time is shown below it)."
   },
@@ -2567,9 +2567,9 @@
   "@authWizardProgressLabel": {
     "description": "Create account: screen-reader name of the progress bar."
   },
-  "authWizardPersonalTitle": "Tungkol sa iyo",
+  "authWizardPersonalTitle": "About you",
   "@authWizardPersonalTitle": {
-    "description": "Create account, step 1: wave header title, written in Filipino by the design."
+    "description": "Create account, step 1: wave header title. The design wrote it in Filipino; English mode shows English since the 6 Dec 2026 standards round."
   },
   "authWizardPersonalSubtitle": "Basic details only. You can complete your Resident profile once your account is verified.",
   "@authWizardPersonalSubtitle": {
@@ -2591,9 +2591,9 @@
   "@authWizardAccountSubtitle": {
     "description": "Create account, account step subtitle."
   },
-  "authWizardCodeExpiredTitle": "Nag-expire na ang code",
+  "authWizardCodeExpiredTitle": "The code has expired",
   "@authWizardCodeExpiredTitle": {
-    "description": "Create account, email code expired (02-04b): title, written in Filipino by the design."
+    "description": "Create account, email code expired (02-04b): title. The design wrote it in Filipino; English mode shows English since the 6 Dec 2026 standards round."
   },
   "authWizardCodeExpiredSubtitle": "The code is valid for 10 minutes only. Send a new one to {address}.",
   "@authWizardCodeExpiredSubtitle": {

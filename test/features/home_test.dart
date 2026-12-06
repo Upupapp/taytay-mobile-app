@@ -862,7 +862,7 @@ void main() {
       await tester.tap(find.byKey(const Key('home-bell')));
       await tester.pumpAndSettle();
 
-      expect(find.text('Maligayang pagbabalik!'), findsOneWidget);
+      expect(find.text('Welcome back!'), findsOneWidget);
     });
 
     testWidgets('a signed-in bell opens the notification centre', (

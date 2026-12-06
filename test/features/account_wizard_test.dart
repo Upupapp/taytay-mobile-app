@@ -439,7 +439,7 @@ void main() {
     await goTo(tester, 'register');
     await _createAccount(tester);
 
-    expect(find.text('Tungkol sa iyo'), findsOneWidget);
+    expect(find.text('About you'), findsOneWidget);
     expect(find.text('That barangay was not found.'), findsOneWidget);
     expect(find.textContaining('Your details were not saved.'), findsOneWidget);
     expect(auth.calls, <String>['createAccount', 'saveRegistrationProfile']);
@@ -505,7 +505,7 @@ void main() {
     await tester.tap(find.text('Confirm email'));
     await tester.pumpAndSettle();
 
-    expect(find.text('Nag-expire na ang code'), findsOneWidget);
+    expect(find.text('The code has expired'), findsOneWidget);
     expect(find.text('Your data, protected'), findsNothing);
     expect(find.textContaining('debug'), findsNothing);
   });

@@ -387,7 +387,7 @@ void main() {
       }
       await tester.tap(find.text('Get started'));
       await tester.pumpAndSettle();
-      expect(find.text('Maligayang pagbabalik!'), findsOneWidget);
+      expect(find.text('Welcome back!'), findsOneWidget);
       expect(dependencies.launch.state, LaunchState.returning);
     });
 
@@ -481,7 +481,7 @@ void main() {
       // opened from — not stranded on a dialog or bounced to sign-in.
       expect(find.byType(Dialog), findsNothing);
       expect(find.byKey(const Key('profile-screen')), findsOneWidget);
-      expect(find.text('Maligayang pagbabalik!'), findsNothing);
+      expect(find.text('Welcome back!'), findsNothing);
     });
 
     testWidgets('the gate never grants access by itself', (tester) async {
@@ -580,7 +580,7 @@ void main() {
       );
       expect(find.textContaining('Incorrect email or password'), findsNothing);
       expect(find.text('Incorrect password'), findsNothing);
-      expect(find.text('Maligayang pagbabalik!'), findsOneWidget);
+      expect(find.text('Welcome back!'), findsOneWidget);
     });
 
     testWidgets('verification explains rather than collecting documents', (

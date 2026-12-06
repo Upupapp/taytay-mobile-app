@@ -166,7 +166,7 @@ void main() {
       await boot(tester, auth: auth);
       await goTo(tester, 'sign-in');
 
-      expect(find.text('Maligayang pagbabalik!'), findsOneWidget);
+      expect(find.text('Welcome back!'), findsOneWidget);
       expect(find.text('Email or mobile number'), findsOneWidget);
       expect(find.text('Password'), findsOneWidget);
       expect(find.text('Forgot password?'), findsOneWidget);
@@ -187,7 +187,7 @@ void main() {
 
       // Redesign P3a: the title and subtitle sit on the wave header
       // (SignIn.dc.html); the form and its links sit on the white page.
-      expect(find.text('Maligayang pagbabalik!'), findsOneWidget);
+      expect(find.text('Welcome back!'), findsOneWidget);
       expect(
         find.text('Sign in to your Taytay resident account.'),
         findsOneWidget,
@@ -406,7 +406,7 @@ void main() {
       expect(find.text('Send reset code'), findsOneWidget);
       await tester.tap(find.text('Back to sign in'));
       await tester.pumpAndSettle();
-      expect(find.text('Maligayang pagbabalik!'), findsOneWidget);
+      expect(find.text('Welcome back!'), findsOneWidget);
     });
 
     testWidgets('a guest can leave sign-in without an account', (tester) async {
@@ -441,13 +441,13 @@ void main() {
       await tester.pumpAndSettle();
       await tester.enterText(find.byType(TextField).at(0), 'Bagong1234');
       await tester.enterText(find.byType(TextField).at(1), 'Bagong1234');
-      await reveal(tester, find.text('I-save ang password'));
-      await tester.tap(find.text('I-save ang password'));
+      await reveal(tester, find.text('Save password'));
+      await tester.tap(find.text('Save password'));
       await tester.pumpAndSettle();
 
       expect(find.byKey(const Key('reset-save-failure')), findsOneWidget);
       expect(
-        find.textContaining('Walang koneksyon', findRichText: true),
+        find.textContaining('No connection', findRichText: true),
         findsOneWidget,
       );
     });
@@ -837,7 +837,7 @@ void main() {
 
       expect(tester.takeException(), isNull);
       expect(find.textContaining(', Ana!'), findsNothing);
-      expect(find.text('Maligayang pagbabalik!'), findsNothing);
+      expect(find.text('Welcome back!'), findsNothing);
     });
   });
 }
