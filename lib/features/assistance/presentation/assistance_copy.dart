@@ -47,7 +47,9 @@ abstract final class AssistanceCopy {
         null => s.statusUpdated,
       };
 
-  /// The console's tone for the status (TV-09).
+  /// The status's tone, as the server's lifecycle gives it
+  /// (`office-requests/lifecycle.ts`) and the console shows it (TV-09):
+  /// Expired is danger, like Rejected.
   static PillTone tone(AssistanceRequestStatus? status) => switch (status) {
     AssistanceRequestStatus.submitted ||
     AssistanceRequestStatus.scheduled => PillTone.blue,
@@ -58,10 +60,9 @@ abstract final class AssistanceCopy {
     AssistanceRequestStatus.approved ||
     AssistanceRequestStatus.released ||
     AssistanceRequestStatus.completed => PillTone.green,
-    AssistanceRequestStatus.rejected => PillTone.red,
-    AssistanceRequestStatus.cancelled ||
-    AssistanceRequestStatus.expired ||
-    null => PillTone.neutral,
+    AssistanceRequestStatus.rejected ||
+    AssistanceRequestStatus.expired => PillTone.red,
+    AssistanceRequestStatus.cancelled || null => PillTone.neutral,
   };
 
   /// What the resident is to do or know beside the status name: only for a
@@ -95,8 +96,9 @@ abstract final class AssistanceCopy {
     AssistanceStage.approved || AssistanceStage.released => BrandColors.green,
     AssistanceStage.needsMore ||
     AssistanceStage.documentsSent => BrandColors.goldInk,
-    AssistanceStage.notApproved => BrandColors.redInk,
-    AssistanceStage.cancelled || AssistanceStage.expired => BrandColors.muted,
+    AssistanceStage.notApproved ||
+    AssistanceStage.expired => BrandColors.redInk,
+    AssistanceStage.cancelled => BrandColors.muted,
   };
 
   /// The programme's name, or a neutral one when the API names none.

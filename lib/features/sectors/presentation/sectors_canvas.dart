@@ -160,7 +160,8 @@ class _Yours extends StatelessWidget {
               validUntil: _date(context, own.validUntil),
             ),
             status: own.lapsedOn(today) ? words.lapsed : words.recorded,
-            tone: own.lapsedOn(today) ? PillTone.gold : PillTone.green,
+            // An expired ID is danger, one tone per status (TV-09).
+            tone: own.lapsedOn(today) ? PillTone.red : PillTone.green,
             tile: BrandColors.green50,
             ink: BrandColors.green,
           ),
